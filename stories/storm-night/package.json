@@ -1,0 +1,14 @@
+{
+  "name": "storm-night",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "every-road check",
+    "build": "every-road build",
+    "dev": "every-road dev",
+    "record": "every-road record"
+  },
+  "devDependencies": {
+    "every-road": "github:Beo-Halfhand/every-road#v0.0.33"
+  }
+}

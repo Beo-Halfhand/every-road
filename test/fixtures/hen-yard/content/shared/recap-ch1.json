@@ -1,0 +1,7 @@
+{ "chapter": "ch1", "sections": [
+  { "label": "The gate", "lines": [ { "when": { "flag": "gate", "is": "held" }, "text": "You held the gate against the wind." }, { "text": "The gate got away from you." } ] },
+  { "label": "The red hen", "lines": [ { "when": { "flag": "hen", "is": "caught" }, "text": "You caught the red hen at the ditch." }, { "text": "The red hen got away." } ] },
+  { "label": "The pots", "lines": [ { "when": { "flag": "pot", "is": "middle" }, "text": "You found the chick under the middle pot." }, { "when": { "flag": "pot", "is": "left" }, "text": "You found a warm egg." }, { "text": "You found a snail." } ] },
+  { "label": "The rope", "lines": [ { "when": { "flag": "knot", "is": "twice" }, "text": "You tied the gate twice round." }, { "text": "You tied the gate once round." } ] },
+  { "label": "The lamp", "lines": [ { "when": { "flag": "lamp", "is": "on" }, "text": "You left the lamp on." }, { "text": "You put the lamp out." } ] }
+] }

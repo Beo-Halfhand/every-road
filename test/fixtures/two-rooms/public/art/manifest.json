@@ -1,0 +1,34 @@
+{
+  "style": "placeholder",
+  "items": {
+    "bg.door": {
+      "src": "bg-door.svg"
+    },
+    "bg.door-dark": {
+      "src": "bg-door-dark.svg"
+    },
+    "bg.hallway": {
+      "src": "bg-hallway.svg"
+    },
+    "bg.window": {
+      "src": "bg-window.svg"
+    },
+    "bg.kitchen": {
+      "src": "bg-kitchen.svg"
+    },
+    "bg.street": {
+      "src": "bg-street.svg"
+    },
+    "bg.door-day": {
+      "src": "bg-door-day.svg"
+    },
+    "portrait.you": {
+      "src": "portrait-you.svg",
+      "name": "You"
+    },
+    "portrait.neighbour": {
+      "src": "portrait-neighbour.svg",
+      "name": "Neighbour"
+    }
+  }
+}

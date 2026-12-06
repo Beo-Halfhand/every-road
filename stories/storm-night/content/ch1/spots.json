@@ -1,0 +1,15 @@
+{
+ "spots": [
+  {
+   "id": "vane",
+   "bg": "yard-dusk",
+   "scene": "scene1",
+   "x": 85,
+   "y": 46,
+   "r": 8,
+   "flag": "saw_vane",
+   "label": "The windmill",
+   "line": "The windmill is spinning so fast the blades blur. It only does that before a big one."
+  }
+ ]
+}

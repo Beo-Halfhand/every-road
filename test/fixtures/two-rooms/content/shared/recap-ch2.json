@@ -1,0 +1,3 @@
+{ "chapter": "ch2", "sections": [
+  { "label": "The gate", "lines": [ { "when": { "flag": "told", "is": "tell" }, "text": "She told you it was her." }, { "when": { "flag": "told", "is": "lie" }, "text": "She blamed the wind." }, { "text": "She said nothing." } ] }
+] }

@@ -1,0 +1,236 @@
+{
+ "id": "ch1",
+ "title": "The Night the Barn Got Loud",
+ "story": "story.ink",
+ "scenes": [
+  {
+   "id": "bedtime",
+   "title": "Bedtime"
+  },
+  {
+   "id": "noises",
+   "title": "Noises in the night"
+  },
+  {
+   "id": "dark",
+   "title": "The dark"
+  },
+  {
+   "id": "farmer",
+   "title": "The loudest noise"
+  }
+ ],
+ "points": [
+  {
+   "id": "place",
+   "scene": "bedtime",
+   "kind": "choice",
+   "title": "Where the barn is",
+   "road": "here",
+   "verb": "pick a place"
+  },
+  {
+   "id": "friends",
+   "scene": "bedtime",
+   "kind": "choice",
+   "title": "Who lives there",
+   "road": "these",
+   "verb": "choose who"
+  },
+  {
+   "id": "snore",
+   "scene": "noises",
+   "kind": "choice",
+   "title": "The snoring",
+   "road": "roll"
+  },
+  {
+   "id": "hiccups",
+   "scene": "noises",
+   "kind": "choice",
+   "title": "The hiccups",
+   "road": "boo"
+  },
+  {
+   "id": "dark",
+   "scene": "dark",
+   "kind": "choice",
+   "title": "Scared of the dark",
+   "road": "hug"
+  },
+  {
+   "id": "farmer",
+   "scene": "farmer",
+   "kind": "choice",
+   "title": "The farmer",
+   "road": "same"
+  }
+ ],
+ "games": {
+  "place": {
+   "pick": 1,
+   "vars": [
+    "place"
+   ],
+   "title": "Where is the barn?",
+   "start": "Choose a place",
+   "cards": [
+    {
+     "id": "barn-pond",
+     "name": "By the pond",
+     "art": "bg.barn-pond",
+     "sound": "plink",
+     "where": "by a little pond",
+     "bed": "in the soft grass",
+     "hush": "The pond went quiet.",
+     "noun": "pond",
+     "night": "night-pond"
+    },
+    {
+     "id": "barn-snow",
+     "name": "On a snowy hill",
+     "art": "bg.barn-snow",
+     "sound": "crunch",
+     "where": "on a snowy hill",
+     "bed": "in the soft snow",
+     "hush": "The snow went quiet.",
+     "noun": "hill",
+     "night": "night-snow"
+    },
+    {
+     "id": "barn-sea",
+     "name": "By the sea",
+     "art": "bg.barn-sea",
+     "sound": "swish",
+     "where": "in the dunes by the sea",
+     "bed": "in the soft sand",
+     "hush": "Even the waves went quiet.",
+     "noun": "beach",
+     "night": "night-sea"
+    },
+    {
+     "id": "barn-woods",
+     "name": "In the woods",
+     "art": "bg.barn-woods",
+     "sound": "rustle",
+     "where": "in a clearing in the woods",
+     "bed": "on the soft moss",
+     "hush": "The woods went quiet.",
+     "noun": "forest",
+     "night": "night-woods"
+    }
+   ]
+  },
+  "friends": {
+   "pick": 3,
+   "vars": [
+    "friend1",
+    "friend2",
+    "friend3"
+   ],
+   "title": "Who lives in the barn? Pick three friends.",
+   "start": "Choose three friends",
+   "go": "Off to bed!",
+   "cards": [
+    {
+     "id": "cow",
+     "name": "Daisy",
+     "art": "sticker.cow",
+     "sound": "moo",
+     "kind": "cow",
+     "snore": "MOOO-zzz… MOOO-zzz…",
+     "hic": "HIC! Moo! HIC! Moo!"
+    },
+    {
+     "id": "pig",
+     "name": "Pickles",
+     "art": "sticker.pig",
+     "sound": "oink",
+     "kind": "pig",
+     "snore": "OINK-shoo… OINK-shoo…",
+     "hic": "HIC! Oink! HIC! Oink!"
+    },
+    {
+     "id": "sheep",
+     "name": "Fluff",
+     "art": "sticker.sheep",
+     "sound": "baa",
+     "kind": "sheep",
+     "snore": "BAAA-zzz… BAAA-zzz…",
+     "hic": "HIC! Baa! HIC! Baa!"
+    },
+    {
+     "id": "goat",
+     "name": "Gus",
+     "art": "sticker.goat",
+     "sound": "meh",
+     "kind": "goat",
+     "snore": "MEHHH-zzz… MEHHH-zzz…",
+     "hic": "HIC! Meh! HIC! Meh!"
+    },
+    {
+     "id": "duck",
+     "name": "Dot",
+     "art": "sticker.duck",
+     "sound": "quack",
+     "kind": "duck",
+     "snore": "QUACK-zzz… QUACK-zzz…",
+     "hic": "HIC! Quack! HIC! Quack!"
+    },
+    {
+     "id": "hen",
+     "name": "Penny",
+     "art": "sticker.hen",
+     "sound": "cluck",
+     "kind": "hen",
+     "snore": "CLUCK-zzz… CLUCK-zzz…",
+     "hic": "HIC! Cluck! HIC! Cluck!"
+    },
+    {
+     "id": "dog",
+     "name": "Biscuit",
+     "art": "sticker.dog",
+     "sound": "woof",
+     "kind": "dog",
+     "snore": "WOOF-zzz… WOOF-zzz…",
+     "hic": "HIC! Woof! HIC! Woof!"
+    },
+    {
+     "id": "donkey",
+     "name": "Doug",
+     "art": "sticker.donkey",
+     "sound": "heehaw",
+     "kind": "donkey",
+     "snore": "HEE-HAW-zzz… HEE-HAW-zzz…",
+     "hic": "HIC! Hee-haw! HIC! Hee-haw!"
+    }
+   ]
+  }
+ },
+ "beats": [
+  {
+   "id": "bedtime",
+   "anchor": "said the moon",
+   "note": "bedtime: the friends shut their eyes"
+  },
+  {
+   "id": "snore",
+   "anchor": "was snoring",
+   "note": "the first noise"
+  },
+  {
+   "id": "goodnight",
+   "anchor": "Goodnight, barn",
+   "note": "the ending, on every road"
+  }
+ ],
+ "reads": [],
+ "recap": "content/shared/recap-ch1.json",
+ "end": {
+  "kicker": "The End",
+  "title": "Goodnight, barn.",
+  "next": "",
+  "hint": "Read it again with new friends, or a new place.",
+  "recapTitle": "What you did tonight"
+ }
+}

@@ -1,0 +1,124 @@
+{
+  "style": "chalk pastel on dark paper",
+  "items": {
+    "bg.yard-dusk": {
+      "src": "bg-yard-dusk.webp",
+      "pos": "82% 50%",
+      "alt": "A small ranch yard at dusk, seen from the porch: a low barn with one lit window, a wide wooden gate on a chain with an empty pen behind it, a windmill, dry grass bending in the wind."
+    },
+    "bg.yard-storm": {
+      "src": "bg-yard-storm.webp",
+      "pos": "82% 50%",
+      "alt": "The same yard as the storm arrives: almost dark, rain starting to slant, the grass flattened, the windmill spinning."
+    },
+    "bg.gate-storm": {
+      "src": "bg-gate-storm.webp",
+      "alt": "Close on the wide wooden gate at night, held shut by one straining chain, hard rain slanting across it."
+    },
+    "bg.gate-hold": {
+      "src": "bg-gate-hold.webp",
+      "alt": "The gate half torn open in the storm, lightning turning the sky white; a rancher braces it shut with an arm and a shoulder, the dog low beside them."
+    },
+    "bg.barn-night": {
+      "src": "bg-barn-night.webp",
+      "alt": "Inside the small barn at night: one hanging lantern, rain streaming past the open door, empty stalls with straw, a radio on a shelf."
+    },
+    "bg.yard-morning": {
+      "src": "bg-yard-morning.webp",
+      "pos": "82% 50%",
+      "alt": "The yard the morning after: low gold sun, everything wet, puddles, a broken branch on the ground, the windmill still."
+    },
+    "bg.gate-up": {
+      "src": "bg-gate-up.webp",
+      "alt": "The morning after: the gate still standing shut on its chain, mud and puddles in front of it."
+    },
+    "bg.gate-down": {
+      "src": "bg-gate-down.webp",
+      "alt": "The morning after: the gate torn off and lying flat in the mud, hoof prints pressed all over it, the pen behind it open."
+    },
+    "bg.creek-field": {
+      "src": "bg-creek-field.webp",
+      "alt": "A low field the morning after: the creek flooded over its banks, a stretch of wire fence knocked flat, deep hoof tracks in the mud."
+    },
+    "bg.field-calves": {
+      "src": "bg-field-calves.webp",
+      "alt": "A wide wet field at first light, gold mist; six brown and white calves scattered across the grass, a rancher walking out toward them with a dog."
+    },
+    "bg.field-horses": {
+      "src": "bg-field-horses.webp",
+      "alt": "A wide wet field at first light, gold mist; six horses scattered across the grass, a rancher walking out toward them, a dog running wide."
+    },
+    "bg.porch": {
+      "src": "bg-porch.webp",
+      "alt": "The house porch the morning after: wide steps down to a wet yard, a radio on the rail, a rancher sitting on the top step with the dog lying beside them."
+    },
+    "portrait.bo": {
+      "src": "portrait-bo.webp",
+      "name": "Bo"
+    },
+    "portrait.bo-mud": {
+      "src": "portrait-bo-mud.webp",
+      "name": "Bo"
+    },
+    "portrait.june": {
+      "src": "portrait-june.webp",
+      "name": "June"
+    },
+    "portrait.june-tired": {
+      "src": "portrait-june-tired.webp",
+      "name": "June"
+    },
+    "bg.bo-fence": {
+      "src": "bg-bo-fence.webp",
+      "pos": "60% 50%",
+      "alt": "Night, storm: the dog alone at the far fence across the dark yard, seen from behind, barking at the lightning, ears flat."
+    },
+    "bg.bo-ears": {
+      "src": "bg-bo-ears.webp",
+      "pos": "60% 50%",
+      "alt": "Night, storm: the dog at the far fence, seen from behind, his ears pricked straight up, listening."
+    },
+    "bg.bo-turn": {
+      "src": "bg-bo-turn.webp",
+      "pos": "60% 50%",
+      "alt": "Night, storm: the dog at the far fence, ears up, pushed in close."
+    },
+    "bg.gate-lost-horses": {
+      "src": "bg-gate-lost-horses.webp",
+      "alt": "Night, storm: the gateway empty, the broken gate hanging wide, six dark horses galloping out through the gap."
+    },
+    "bg.gate-lost-calves": {
+      "src": "bg-gate-lost-calves.webp",
+      "alt": "Night, storm: the gateway empty, the broken gate hanging wide, six calves running out through the gap."
+    },
+    "bg.ditch-made": {
+      "src": "bg-ditch-made.webp",
+      "alt": "Night, hard rain: a rancher seen from behind, safe on the far bank of a ditch of rushing water, a feed sack on one shoulder, the barn door lit ahead."
+    },
+    "bg.ditch-soaked": {
+      "src": "bg-ditch-soaked.webp",
+      "alt": "Night, hard rain: a rancher seen from behind, standing in a ditch of rushing brown water, holding a feed sack up out of it, the barn door lit ahead."
+    },
+    "bg.post-path": {
+      "src": "bg-post-path.webp",
+      "alt": "The morning after: wet ground at the corner of a fence, one round hole dug in the mud, empty, a strand of loose wire beside it."
+    },
+    "bg.creek-clues": {
+      "src": "bg-creek-clues.webp",
+      "alt": "A low field the morning after, the creek flooded in the middle distance, a wire fence running across; close up in the wet mud, marks that something left."
+    },
+    "bg.wire-post": {
+      "src": "bg-wire-post.webp",
+      "alt": "Close on one leaning old fence post standing in shallow floodwater, a snapped strand of wire hanging loose from it."
+    },
+    "bg.ditch-storm": {
+      "src": "bg-ditch-storm.webp",
+      "alt": "Night, hard rain: a ditch of fast brown water across the picture, and on the far bank a heap of feed sacks under the eave of a small shed.",
+      "pos": "56% 50%"
+    },
+    "bg.post-down": {
+      "src": "bg-post-down.webp",
+      "alt": "One heavy, weathered wooden fence post, lying on its side, whole from end to end."
+    }
+  }
+}

@@ -1,0 +1,75 @@
+2026-11-15T02:22:52.179Z bg-yard-dusk roll=31 1280x800 provider=local 76s
+2026-11-15T02:24:04.705Z bg-gate-storm roll=33 1280x800 provider=local 72s
+2026-11-15T02:25:18.505Z bg-gate-hold roll=34 1280x800 provider=local 74s
+2026-11-15T02:26:32.071Z bg-barn-night roll=35 1280x800 provider=local 74s
+2026-11-15T02:27:39.625Z bg-gate-up roll=37 1280x800 provider=local 68s
+2026-11-15T02:28:48.963Z bg-creek-field roll=39 1280x800 provider=local 69s
+2026-11-15T02:29:56.348Z bg-field-calves roll=40 1280x800 provider=local 67s
+2026-11-15T02:31:04.107Z bg-field-horses roll=41 1280x800 provider=local 68s
+2026-11-15T02:32:11.267Z bg-porch roll=42 1280x800 provider=local 67s
+2026-11-15T02:33:18.025Z portrait-bo roll=43 768x1024 provider=local 67s
+2026-11-15T02:34:11.644Z portrait-june roll=45 768x1024 provider=local 54s
+2026-11-15T02:34:51.981Z bg-yard-storm roll=32 1280x800 provider=local init=bg-yard-dusk strength=0.5 40s
+2026-11-15T02:35:48.735Z bg-yard-morning roll=36 1280x800 provider=local init=bg-yard-dusk strength=0.45 57s
+2026-11-15T02:36:45.778Z bg-gate-down roll=38 1280x800 provider=local init=bg-gate-up strength=0.4 57s
+2026-11-15T02:37:17.990Z portrait-bo-mud roll=44 768x1024 provider=local init=portrait-bo strength=0.5 32s
+2026-11-15T02:37:47.137Z portrait-june-tired roll=46 768x1024 provider=local init=portrait-june strength=0.5 29s
+2026-11-15T02:38:58.322Z bg-gate-storm roll=34 1280x800 provider=local 66s
+2026-11-15T02:40:19.529Z bg-gate-hold roll=35 1280x800 provider=local 81s
+2026-11-15T02:42:08.106Z bg-creek-field roll=40 1280x800 provider=local 78s
+2026-11-15T02:43:20.193Z bg-field-calves roll=41 1280x800 provider=local 72s
+2026-11-15T02:44:41.278Z bg-porch roll=43 1280x800 provider=local 81s
+2026-11-15T02:45:35.038Z portrait-bo roll=44 768x1024 provider=local 54s
+2026-11-15T02:46:07.408Z portrait-bo-mud roll=45 768x1024 provider=local init=portrait-bo strength=0.5 32s
+2026-11-15T02:47:22.405Z bg-gate-down roll=39 1280x800 provider=local 72s
+2026-11-15T02:48:23.445Z bg-yard-morning roll=37 1280x800 provider=local init=bg-yard-dusk strength=0.3 61s
+2026-11-15T02:49:09.148Z portrait-june-tired roll=47 768x1024 provider=local init=portrait-june strength=0.3 45s
+2026-11-15T02:50:22.473Z bg-gate-hold roll=36 1280x800 provider=local 73s
+2026-11-15T02:51:34.252Z bg-field-calves roll=42 1280x800 provider=local 71s
+2026-11-15T02:52:43.425Z bg-porch roll=44 1280x800 provider=local 69s
+2026-11-15T02:53:56.671Z bg-creek-field roll=41 1280x800 provider=local 73s
+2026-11-15T02:54:51.424Z portrait-bo roll=45 768x1024 provider=local 53s
+2026-11-15T02:55:35.288Z portrait-bo-mud roll=46 768x1024 provider=local init=portrait-bo strength=0.35 44s
+2026-11-15T02:56:44.981Z bg-field-horses roll=42 1280x800 provider=local 69s
+2026-11-16T00:51:36.153Z bg-bo-fence roll=51 1280x800 provider=local 64s
+2026-11-16T00:52:13.896Z bg-gate-gap roll=51 1280x800 provider=local init=bg-gate-storm strength=0.55 38s
+2026-11-16T00:52:45.887Z bg-post roll=51 512x1024 provider=local 32s
+2026-11-16T00:54:07.835Z bg-wire-post roll=51 1280x800 provider=local 82s
+2026-11-16T00:54:55.464Z bg-creek-clues roll=51 1280x800 provider=local init=bg-creek-field strength=0.5 47s
+2026-11-16T00:56:03.838Z bg-post-path roll=51 1280x800 provider=local 68s
+2026-11-16T00:57:14.217Z bg-ditch-made roll=51 1280x800 provider=local 70s
+2026-11-16T00:58:22.054Z bg-ditch-soaked roll=51 1280x800 provider=local 68s
+2026-11-16T00:59:22.077Z bg-bo-ears roll=51 1280x800 provider=local init=bg-bo-fence strength=0.45 60s
+2026-11-16T00:59:59.135Z bg-gate-gap roll=52 1280x800 provider=local init=bg-gate-storm strength=0.8 26s
+2026-11-16T01:01:12.777Z bg-ditch-made roll=52 1280x800 provider=local 73s
+2026-11-16T01:02:23.476Z bg-ditch-soaked roll=52 1280x800 provider=local 70s
+2026-11-16T01:03:32.560Z bg-post-path roll=52 1280x800 provider=local 69s
+2026-11-16T01:04:11.146Z bg-creek-clues roll=52 1280x800 provider=local init=bg-creek-field strength=0.68 38s
+2026-11-16T01:04:53.518Z bg-bo-turn roll=51 1280x800 provider=local init=bg-bo-fence strength=0.6 42s
+2026-11-16T01:05:32.072Z bg-gate-lost-horses roll=51 1280x800 provider=local init=bg-gate-gap strength=0.62 38s
+2026-11-16T01:06:12.268Z bg-gate-lost-calves roll=51 1280x800 provider=local init=bg-gate-gap strength=0.62 40s
+2026-11-16T01:08:24.528Z bg-gate-lost-horses roll=52 1280x800 provider=local 72s
+2026-11-16T01:11:04.070Z bg-gate-lost-calves roll=52 1280x800 provider=local 69s
+2026-11-16T01:12:11.235Z bg-ditch-made roll=53 1280x800 provider=local 67s
+2026-11-16T01:13:18.876Z bg-ditch-soaked roll=53 1280x800 provider=local 67s
+2026-11-16T01:14:14.110Z bg-bo-ears roll=52 1280x800 provider=local init=bg-bo-fence strength=0.45 55s
+2026-11-16T01:14:39.047Z bg-bo-turn roll=52 1280x800 provider=local init=bg-bo-fence strength=0.75 25s
+2026-11-16T01:17:17.664Z bg-post-path roll=53 1280x800 provider=local 68s
+2026-11-16T01:18:26.038Z bg-creek-clues roll=53 1280x800 provider=local 68s
+2026-11-16T02:17:21.690Z bg-gate-lost-horses roll=53 1280x800 provider=local 75s
+2026-11-16T02:18:41.603Z bg-gate-lost-calves roll=53 1280x800 provider=local 70s
+2026-11-16T02:20:02.459Z bg-ditch-soaked roll=54 1280x800 provider=local 71s
+2026-11-16T02:21:31.991Z bg-ditch-soaked roll=55 1280x800 provider=local 79s
+2026-11-16T02:23:00.525Z bg-ditch-soaked roll=56 1280x800 provider=local 78s
+2026-11-16T02:24:25.332Z bg-ditch-soaked roll=57 1280x800 provider=local 74s
+2026-11-16T02:25:49.582Z bg-ditch-made roll=54 1280x800 provider=local 74s
+2026-11-16T02:27:12.782Z bg-post-path roll=54 1280x800 provider=local 73s
+2026-11-16T02:28:37.820Z bg-creek-clues roll=54 1280x800 provider=local 75s
+2026-11-16T02:29:47.464Z bg-bo-ears roll=53 1280x800 provider=local init=bg-bo-fence strength=0.45 59s
+2026-11-16T02:31:00.598Z bg-bo-ears roll=54 1280x800 provider=local init=bg-bo-fence strength=0.45 63s
+2026-11-16T02:32:10.546Z bg-bo-ears roll=55 1280x800 provider=local init=bg-bo-fence strength=0.45 60s
+2026-11-16T02:33:23.502Z bg-bo-ears roll=56 1280x800 provider=local init=bg-bo-fence strength=0.45 63s
+2026-11-16T02:33:56.622Z bg-bo-turn roll=53 1280x800 provider=local init=bg-bo-fence strength=0.75 23s
+2026-11-16T02:36:02.880Z bg-bo-turn roll=54 1280x800 provider=local init=bg-bo-ears strength=0.55 42s
+2026-11-17T00:43:46.907Z bg-ditch-storm roll=61 1280x800 provider=local 85s
+2026-11-17T03:00:02.524Z bg-post-down roll=71 1280x800 provider=local 96s

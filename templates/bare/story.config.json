@@ -1,0 +1,14 @@
+{
+ "game": "__ID__",
+ "title": "__TITLE__",
+ "credit": "",
+ "author": "",
+ "narrator": "You",
+ "chapters": [
+  { "id": "ch1", "dir": "content/ch1", "release": "preview" }
+ ],
+ "features": { "saves": true, "choiceMap": true, "changes": false, "dev": true },
+ "agents": { "enabled": false, "seats": [], "crew": [], "outside": false },
+ "chain": { "enabled": false, "network": "none", "perChoice": false, "anchor": false },
+ "runs": { "authority": "browser" }
+}

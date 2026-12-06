@@ -1,0 +1,498 @@
+{
+ "v": 1,
+ "voice": "b",
+ "chapter": "ch2",
+ "engine": "Kokoro-82M af_heart x0.95",
+ "made": "2026-11-18",
+ "clips": {
+  "1jgwdw8z1r4": {
+   "ms": 3960,
+   "words": 14,
+   "screen": "2·1·1",
+   "kind": "line",
+   "text": "The storm has gone east. The whole yard shines wet in the low sun."
+  },
+  "06glexss6jq": {
+   "ms": 3450,
+   "words": 12,
+   "screen": "2·1·1",
+   "kind": "line",
+   "text": "Pip puts her head over her stall door and asks for breakfast."
+  },
+  "0uherogmxvl": {
+   "ms": 3190,
+   "words": 13,
+   "screen": "2·1·1",
+   "kind": "line",
+   "text": "Out in their field stand the six calves you left out all night."
+  },
+  "1m280vnk684": {
+   "ms": 2790,
+   "words": 9,
+   "screen": "2·1·1",
+   "kind": "line",
+   "text": "Pip's stall is empty, and the door hangs open."
+  },
+  "0cshi53vntx": {
+   "ms": 3450,
+   "words": 13,
+   "screen": "2·1·1",
+   "kind": "line",
+   "text": "Out in their field stand the six horses you left out all night."
+  },
+  "0cgwgpdhon4": {
+   "ms": 5910,
+   "words": 20,
+   "screen": "2·1·2",
+   "kind": "line",
+   "text": "The yard gate is still shut, tied with its broken chain. The horses in the pen are wet and cross."
+  },
+  "0w0hbnswmxd": {
+   "ms": 2390,
+   "words": 8,
+   "screen": "2·1·2",
+   "kind": "line",
+   "text": "Morning! You still in one piece over there?"
+  },
+  "0pbud2erpxh": {
+   "ms": 3680,
+   "words": 13,
+   "screen": "2·1·2",
+   "kind": "line",
+   "text": "Your old mare walked into my yard at two this morning. I'm soaked."
+  },
+  "18kwy33gtxx": {
+   "ms": 5840,
+   "words": 20,
+   "screen": "2·1·2",
+   "kind": "line",
+   "text": "The yard gate is still shut, tied with its broken chain. The calves in the pen are wet and cross."
+  },
+  "05kay2l4imj": {
+   "ms": 5300,
+   "words": 20,
+   "screen": "2·1·3",
+   "kind": "line",
+   "text": "Her voice comes from the radio, but it is not on your belt. It fell off somewhere in the yard."
+  },
+  "0u5pf7q8jtn": {
+   "ms": 2680,
+   "words": 10,
+   "screen": "2·1·3",
+   "kind": "line",
+   "text": "Her voice seems to come from one of three places."
+  },
+  "1blmugovomm": {
+   "ms": 990,
+   "words": 3,
+   "screen": "2·1·3",
+   "kind": "ask",
+   "text": "Look in one."
+  },
+  "0kocl1cbygr": {
+   "ms": 2510,
+   "words": 9,
+   "screen": "2·1·3",
+   "kind": "line",
+   "text": "Bo is staring hard at one of three places."
+  },
+  "1b4ra3jiym3": {
+   "ms": 3480,
+   "words": 12,
+   "screen": "2·1·4",
+   "kind": "line",
+   "text": "The radio is in the trough, still talking. You shake it dry."
+  },
+  "2a7jubpcoph": {
+   "ms": 4660,
+   "words": 17,
+   "screen": "2·1·4",
+   "kind": "line",
+   "text": "The corner post is down across the path. Leave it, and you trip on it all day."
+  },
+  "00bcaoy5dfi": {
+   "ms": 3210,
+   "words": 11,
+   "screen": "2·1·4",
+   "kind": "line",
+   "text": "You whistle for Bo. Nothing. He has been out all night."
+  },
+  "25uavqe9e2i": {
+   "ms": 2320,
+   "words": 9,
+   "screen": "2·1·4",
+   "kind": "ask",
+   "text": "Lift the post. Swing it up to the line."
+  },
+  "1rf2l1wjpop": {
+   "ms": 3730,
+   "words": 12,
+   "screen": "2·1·4",
+   "kind": "line",
+   "text": "Only a cross wet hen. Then June speaks again, from the trough."
+  },
+  "1vc4ntyqxif": {
+   "ms": 2220,
+   "words": 7,
+   "screen": "2·1·4",
+   "kind": "line",
+   "text": "Bo stands beside it, ready to help."
+  },
+  "1ugtm74xbtq": {
+   "ms": 3180,
+   "words": 10,
+   "screen": "2·1·4",
+   "kind": "line",
+   "text": "Only your hat. Then June speaks again, from the trough."
+  },
+  "12b2hzgohm1": {
+   "ms": 3740,
+   "words": 16,
+   "screen": "2·1·5",
+   "kind": "line",
+   "text": "You get it up and back into its hole, and stamp the mud down round it."
+  },
+  "180tmcumo4w": {
+   "ms": 7980,
+   "words": 28,
+   "screen": "2·1·5",
+   "kind": "line",
+   "text": "The horses are calling for breakfast. Half the feed went in the ditch last night. Down by the creek, the fence is down, and more could get out."
+  },
+  "278f6425ntl": {
+   "ms": 960,
+   "words": 2,
+   "screen": "2·1·5",
+   "kind": "ask",
+   "text": "What first?"
+  },
+  "1euhoxgx2uo": {
+   "ms": 7970,
+   "words": 28,
+   "screen": "2·1·5",
+   "kind": "line",
+   "text": "The calves are calling for breakfast. Half the feed went in the ditch last night. Down by the creek, the fence is down, and more could get out."
+  },
+  "1ngl9acpqgc": {
+   "ms": 5510,
+   "words": 19,
+   "screen": "2·1·5",
+   "kind": "line",
+   "text": "The horses are calling for breakfast. Down by the creek, the fence is down, and more could get out."
+  },
+  "2avsv9jsnly": {
+   "ms": 5440,
+   "words": 19,
+   "screen": "2·1·5",
+   "kind": "line",
+   "text": "The calves are calling for breakfast. Down by the creek, the fence is down, and more could get out."
+  },
+  "26sg5wxwjmf": {
+   "ms": 3480,
+   "words": 13,
+   "screen": "2·2·1",
+   "kind": "line",
+   "text": "You leave the feed. The fence is the job that will not wait."
+  },
+  "0ucj5apk4nq": {
+   "ms": 4170,
+   "words": 14,
+   "screen": "2·2·1",
+   "kind": "line",
+   "text": "Down at the creek, the water is over its banks. The wire fence sags."
+  },
+  "07fypy1oatp": {
+   "ms": 2170,
+   "words": 9,
+   "screen": "2·2·1",
+   "kind": "line",
+   "text": "The mud tells you what happened in the night."
+  },
+  "1of5wfca5qk": {
+   "ms": 1730,
+   "words": 6,
+   "screen": "2·2·1",
+   "kind": "line",
+   "text": "They get half each, and grumble."
+  },
+  "0typg6k9ktj": {
+   "ms": 3190,
+   "words": 11,
+   "screen": "2·2·1",
+   "kind": "line",
+   "text": "You feed the horses, and the yard goes quiet at once."
+  },
+  "0jljae00oue": {
+   "ms": 3040,
+   "words": 11,
+   "screen": "2·2·1",
+   "kind": "line",
+   "text": "You feed the calves, and the yard goes quiet at once."
+  },
+  "1b41q9dfnmw": {
+   "ms": 3110,
+   "words": 9,
+   "screen": "2·2·2",
+   "kind": "line",
+   "text": "Behind you, the horses are still shouting for breakfast."
+  },
+  "2gdwq68rin1": {
+   "ms": 2560,
+   "words": 10,
+   "screen": "2·2·2",
+   "kind": "line",
+   "text": "Three signs in the mud tell you about the night."
+  },
+  "1ril0gzyf2r": {
+   "ms": 2260,
+   "words": 7,
+   "screen": "2·2·2",
+   "kind": "line",
+   "text": "Behind you, the yard has gone quiet."
+  },
+  "2cy61nikbnc": {
+   "ms": 3060,
+   "words": 9,
+   "screen": "2·2·2",
+   "kind": "line",
+   "text": "Behind you, the calves are still shouting for breakfast."
+  },
+  "0kasvl50gvz": {
+   "ms": 7010,
+   "words": 21,
+   "screen": "2·2·3",
+   "kind": "line",
+   "text": "One post leans in the flood, and the wire has snapped. Once round is quick. Twice round takes longer, and holds."
+  },
+  "18zgivrpgl5": {
+   "ms": 2340,
+   "words": 8,
+   "screen": "2·2·3",
+   "kind": "ask",
+   "text": "Mend the wire. Wrap it round the post."
+  },
+  "0mz3uxufvr6": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "2·2·4",
+   "kind": "line",
+   "text": "One twist. It will hold, if nothing leans on it."
+  },
+  "112zseu7jmo": {
+   "ms": 5060,
+   "words": 19,
+   "screen": "2·2·4",
+   "kind": "line",
+   "text": "The sun comes up over the hill. The birds start up all at once, and the mist turns gold."
+  },
+  "1lvq3gwa3bp": {
+   "ms": 1200,
+   "words": 4,
+   "screen": "2·2·4",
+   "kind": "line",
+   "text": "Now for the calves."
+  },
+  "03dnbgmrdl7": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "2·2·4",
+   "kind": "line",
+   "text": "Twice round and pulled tight. It would hold a bull."
+  },
+  "26ls077zi13": {
+   "ms": 1290,
+   "words": 4,
+   "screen": "2·2·4",
+   "kind": "line",
+   "text": "Now for the horses."
+  },
+  "0tx03e3gffu": {
+   "ms": 9050,
+   "words": 29,
+   "screen": "2·2·5",
+   "kind": "line",
+   "text": "The six calves are spread across the wet field. And there is Bo, muddy to the ears, walking slow circles round them. He has been with them all night."
+  },
+  "0c3gcf592fi": {
+   "ms": 1940,
+   "words": 6,
+   "screen": "2·2·5",
+   "kind": "ask",
+   "text": "Bring them in. Tap each one."
+  },
+  "1jtcl7brzts": {
+   "ms": 5880,
+   "words": 19,
+   "screen": "2·2·5",
+   "kind": "line",
+   "text": "The six calves are spread across the wet field. Bo is already running wide round them, waiting for you."
+  },
+  "06qaf4fvtyy": {
+   "ms": 9050,
+   "words": 29,
+   "screen": "2·2·5",
+   "kind": "line",
+   "text": "The six horses are spread across the wet field. And there is Bo, muddy to the ears, walking slow circles round them. He has been with them all night."
+  },
+  "2dai9xd6iqq": {
+   "ms": 6060,
+   "words": 19,
+   "screen": "2·2·5",
+   "kind": "line",
+   "text": "The six horses are spread across the wet field. Bo is already running wide round them, waiting for you."
+  },
+  "1rtg70rrfv2": {
+   "ms": 3970,
+   "words": 15,
+   "screen": "2·2·6",
+   "kind": "line",
+   "text": "You get two of the six together. Bo brings the rest in his own time."
+  },
+  "10ezkaz741r": {
+   "ms": 6590,
+   "words": 24,
+   "screen": "2·2·6",
+   "kind": "line",
+   "text": "By the time the sun is high, every one is with the herd. They lean on your one twist of wire. It holds, just."
+  },
+  "0sdxrobvzkh": {
+   "ms": 4310,
+   "words": 15,
+   "screen": "2·2·6",
+   "kind": "line",
+   "text": "You get five of the six together. The last ones follow Bo, one by one."
+  },
+  "2fem4a6eh6k": {
+   "ms": 3010,
+   "words": 13,
+   "screen": "2·2·6",
+   "kind": "line",
+   "text": "By the time the sun is high, every one is with the herd."
+  },
+  "0xe3qjm9bny": {
+   "ms": 3320,
+   "words": 12,
+   "screen": "2·2·6",
+   "kind": "line",
+   "text": "You get all six together. Bo lies down in the mud, done."
+  },
+  "0i57lpw0trl": {
+   "ms": 1100,
+   "words": 3,
+   "screen": "2·2·6",
+   "kind": "line",
+   "text": "Not one lost."
+  },
+  "1cqpqjqzevr": {
+   "ms": 4160,
+   "words": 14,
+   "screen": "2·2·6",
+   "kind": "line",
+   "text": "Not one lost. They lean on your one twist of wire. It holds, just."
+  },
+  "1g505i5gqvu": {
+   "ms": 5010,
+   "words": 18,
+   "screen": "2·2·7",
+   "kind": "line",
+   "text": "They are tired, and so are you. The creek path is slow and easy. The road is quick."
+  },
+  "2a2z329d1st": {
+   "ms": 1080,
+   "words": 3,
+   "screen": "2·2·7",
+   "kind": "ask",
+   "text": "Which way home?"
+  },
+  "2ftl5o1buxu": {
+   "ms": 2950,
+   "words": 11,
+   "screen": "2·3·1",
+   "kind": "line",
+   "text": "You walk them home along the creek, slow, in the sun."
+  },
+  "2fccsc2zhav": {
+   "ms": 4270,
+   "words": 16,
+   "screen": "2·3·1",
+   "kind": "line",
+   "text": "Back at the house, you sit down on the porch step. Bo lies down beside you."
+  },
+  "02dau0e09lj": {
+   "ms": 2280,
+   "words": 9,
+   "screen": "2·3·1",
+   "kind": "line",
+   "text": "The wind in the grass is only wind again."
+  },
+  "1tqymvcpz0w": {
+   "ms": 3910,
+   "words": 14,
+   "screen": "2·3·1",
+   "kind": "line",
+   "text": "You walk them home up the road, past the mailbox the wind knocked flat."
+  },
+  "13218gyvr7j": {
+   "ms": 1780,
+   "words": 6,
+   "screen": "2·3·2",
+   "kind": "line",
+   "text": "Coffee's on, if you want some."
+  },
+  "14ygb3i0z1c": {
+   "ms": 1530,
+   "words": 6,
+   "screen": "2·3·2",
+   "kind": "ask",
+   "text": "Do you go over to June's?"
+  },
+  "1y0th70pizj": {
+   "ms": 2070,
+   "words": 7,
+   "screen": "2·3·2",
+   "kind": "line",
+   "text": "Coffee's on. Come and get your mare."
+  },
+  "0b2s6revsqk": {
+   "ms": 1830,
+   "words": 8,
+   "screen": "2·3·3",
+   "kind": "line",
+   "text": "You get up, and Bo gets up too."
+  },
+  "08hdu3m88xb": {
+   "ms": 3240,
+   "words": 13,
+   "screen": "2·3·3",
+   "kind": "line",
+   "text": "Last night you thought it would all still be out there come morning."
+  },
+  "1pclo8md32h": {
+   "ms": 1850,
+   "words": 7,
+   "screen": "2·3·3",
+   "kind": "line",
+   "text": "It was. And you brought it home."
+  },
+  "1ddeghuly2o": {
+   "ms": 2960,
+   "words": 12,
+   "screen": "2·3·3",
+   "kind": "line",
+   "text": "You stay on the step. Bo puts his head on your boot."
+  },
+  "1bdba2akr3w": {
+   "ms": 4070,
+   "words": 15,
+   "screen": "2·3·3",
+   "kind": "line",
+   "text": "It was. And you brought it home, all but Pip, who is eating June's hay."
+  }
+ },
+ "total": {
+  "clips": 69,
+  "words": 872,
+  "ms": 249610,
+  "bytes": 1625518
+ }
+}

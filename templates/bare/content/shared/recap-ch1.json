@@ -1,0 +1,13 @@
+{
+ "what": "The Chapter 1 end card. Sentences only, never numbers. For each section the first line whose condition holds is shown.",
+ "chapter": "ch1",
+ "sections": [
+  {
+   "label": "The door",
+   "lines": [
+    { "when": { "flag": "answer", "is": "open" }, "text": "You opened it, and found nobody." },
+    { "text": "You waited, and the knocking stopped." }
+   ]
+  }
+ ]
+}

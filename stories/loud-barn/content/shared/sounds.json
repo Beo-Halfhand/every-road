@@ -1,0 +1,125 @@
+{
+ "what": "The night under every page is the place the child picked (a recorded bed for the pond, the snowy hill, the sea and the woods, each with its own small stirs; none has an animal in it), and each animal's own sound: a sticker or a card plays it when it is tapped, and its noise is heard on its own page.",
+ "beds": {
+  "pond": {
+   "file": "night-pond",
+   "gain": 0.5
+  },
+  "snow": {
+   "file": "night-snow",
+   "gain": 0.5
+  },
+  "sea": {
+   "file": "night-sea",
+   "gain": 0.5
+  },
+  "woods": {
+   "file": "night-woods",
+   "gain": 0.5
+  }
+ },
+ "kinds": {
+  "evening": [
+   "pond"
+  ],
+  "night": [
+   "pond"
+  ],
+  "night-pond": [
+   "pond"
+  ],
+  "night-snow": [
+   "snow"
+  ],
+  "night-sea": [
+   "sea"
+  ],
+  "night-woods": [
+   "woods"
+  ]
+ },
+ "kindFade": {
+  "evening": 0.6,
+  "night": 1,
+  "night-pond": 1,
+  "night-snow": 1,
+  "night-sea": 1,
+  "night-woods": 1
+ },
+ "cues": {
+  "moo": {
+   "file": "cow-moo",
+   "gain": 0.85
+  },
+  "oink": {
+   "file": "pig-oink",
+   "gain": 0.8
+  },
+  "baa": {
+   "file": "sheep-baa",
+   "gain": 0.8
+  },
+  "meh": {
+   "file": "goat-meh",
+   "gain": 0.8
+  },
+  "quack": {
+   "file": "duck-quack",
+   "gain": 0.8
+  },
+  "cluck": {
+   "file": "hen-cluck",
+   "gain": 0.8
+  },
+  "woof": {
+   "file": "dog-woof",
+   "gain": 0.8
+  },
+  "heehaw": {
+   "file": "donkey-heehaw",
+   "gain": 0.75
+  }
+ },
+ "stirs": {
+  "night-pond": [
+   {
+    "cue": "plink",
+    "every": [
+     7,
+     14
+    ],
+    "gain": 0.3
+   }
+  ],
+  "night-snow": [
+   {
+    "cue": "gust",
+    "every": [
+     12,
+     22
+    ],
+    "gain": 0.18
+   }
+  ],
+  "night-sea": [
+   {
+    "cue": "swish",
+    "every": [
+     8,
+     15
+    ],
+    "gain": 0.28
+   }
+  ],
+  "night-woods": [
+   {
+    "cue": "rustle",
+    "every": [
+     9,
+     17
+    ],
+    "gain": 0.3
+   }
+  ]
+ }
+}

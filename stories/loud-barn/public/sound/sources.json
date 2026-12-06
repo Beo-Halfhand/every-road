@@ -1,0 +1,116 @@
+{
+ "sounds": [
+  {
+   "file": "pig-oink",
+   "title": "Grumpy pig, with the mouth #1",
+   "by": "Joseph Sardin",
+   "source": "https://bigsoundbank.com/sound-1658-grumpy-pig-1.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "the first 1.6 seconds; mono; high-pass below 90 Hz; short fades; levelled to about -17 LUFS. A pig done by mouth: right for a cartoon pig. Not yet heard by a person: picked by its loudness envelope."
+  },
+  {
+   "file": "sheep-baa",
+   "title": "Sheep #4",
+   "by": "Joseph Sardin",
+   "source": "https://bigsoundbank.com/sheep-4-s2346.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "the whole bleat (0.9 s); mono; high-pass below 90 Hz; short fades; levelled to about -17 LUFS. Not yet heard by a person: picked by its loudness envelope."
+  },
+  {
+   "file": "goat-meh",
+   "title": "Dwarf goat bleating",
+   "by": "Joseph Sardin",
+   "source": "https://bigsoundbank.com/dwarf-goat-bleating-s0880.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "one bleat, 1 second from 0:03; mono; high-pass below 90 Hz; short fades; +9 dB with a limiter. Not yet heard by a person: picked by its loudness envelope."
+  },
+  {
+   "file": "duck-quack",
+   "title": "Ducks",
+   "by": "Joseph Sardin",
+   "source": "https://bigsoundbank.com/detail-0276-ducks.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "1.5 seconds from 0:00.3; mono; high-pass below 90 Hz; short fades; levelled to about -17 LUFS. Not yet heard by a person: picked by its loudness envelope."
+  },
+  {
+   "file": "hen-cluck",
+   "title": "Hen, imitated to the mouth #1",
+   "by": "Joseph Sardin",
+   "source": "https://bigsoundbank.com/hen-imitated-to-the-mouth-1-s2203.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "the first 1.6 seconds of clucks; mono; high-pass below 90 Hz; short fades; levelled to about -17 LUFS. Not yet heard by a person: picked by its loudness envelope."
+  },
+  {
+   "file": "donkey-heehaw",
+   "title": "Donkey, braying #2",
+   "by": "Joseph Sardin",
+   "source": "https://bigsoundbank.com/donkey-braying-2-s1550.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "the first 3 seconds; mono; high-pass below 90 Hz; short fades; levelled to about -17 LUFS. Not yet heard by a person: picked by its loudness envelope."
+  },
+  {
+   "file": "cow-moo",
+   "title": "Cow moos",
+   "by": "Joseph Sardin",
+   "source": "https://bigsoundbank.com/cow-moos-s0546.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "the same cue Storm Night uses (calf-low): see that story's sources.json. Not yet heard by a person: picked by its loudness envelope."
+  },
+  {
+   "file": "dog-woof",
+   "title": "Old dog barking #1",
+   "by": "Joseph Sardin",
+   "source": "https://bigsoundbank.com/old-dog-barking-1-s2352.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "the same cue Storm Night uses (dog-bark): see that story's sources.json. Not yet heard by a person: picked by its loudness envelope."
+  },
+  {
+   "file": "night-pond",
+   "bed": "pond",
+   "title": "Brooklet",
+   "by": "Joseph Sardin",
+   "source": "https://bigsoundbank.com/UPLOAD/mp3/0864.mp3",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "26 s cut, 2 s loop crossfade, gain only; cut from 31 s; -23.8 LUFS, true peak -8.5 dB. Steadiest source found: loudness varies under 1 dB over the cut, no events, no tonal lines or 2-8 kHz chirps on the spectrogram. BUT it is a small stream (tagged Cascade), not a pond edge; the BigSoundBank pond sounds are frogs or splashes, and the marina lapping recording (id 1444) has frequent clicks and thumps. Confidence it is calm enough: fairly high. Confidence it feels like a pond: low to medium, it will sound like trickling or babbling water. Not yet heard by a person: picked by its title and its spectrogram."
+  },
+  {
+   "file": "night-snow",
+   "bed": "snow",
+   "title": "Wind in Tall Grass",
+   "by": "Joseph Sardin (assumed, not confirmed on the page)",
+   "source": "https://bigsoundbank.com/UPLOAD/mp3/0908.mp3",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "26 s cut, low-pass 4 kHz (two passes) to remove faint grass-rustle and possible insect-like bursts at 6-10 kHz, 2 s loop crossfade, +20.6 dB gain (source is very quiet, -43 dB RMS); cut from 61 s; -24.0 LUFS, true peak -8.0 dB. Only open-field wind on the site that is not whistling or a storm; no snow-wind recording exists there (searches for snow only give footsteps). After the low-pass the cut is a soft low hush with one gentle swell near 10 s, no whistle line. Confidence: medium. It is grass wind, so a listener may hear it as a field rather than snow, and the large gain raises the recording's own noise floor. Not yet heard by a person: picked by its title and its spectrogram."
+  },
+  {
+   "file": "night-sea",
+   "bed": "sea",
+   "title": "Small waves and beach #1",
+   "by": "not recorded",
+   "source": "https://bigsoundbank.com/UPLOAD/mp3/1446.mp3",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "26 s cut, 2 s loop crossfade, gain only; cut from 91 s; -23.8 LUFS, true peak -6.4 dB. Title and description match exactly, and it is the smoothest of the four beach recordings tried (1445, 1447, 1448, 1046 were louder, spikier or had low thumps). The chosen cut has a steady swell rhythm about every 3-4 s, no isolated clicks or high-frequency events, no tonal lines, no gull-like chirps. Confidence: high. Not yet heard by a person: picked by its title and its spectrogram."
+  },
+  {
+   "file": "night-woods",
+   "bed": "woods",
+   "title": "Wind in shrub",
+   "by": "Joseph Sardin (assumed, not confirmed on the page)",
+   "source": "https://bigsoundbank.com/UPLOAD/mp3/0907.mp3",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-17",
+   "note": "26 s cut, 2 s loop crossfade, +9.4 dB gain; cut from 150 s; -23.9 LUFS, true peak -6.4 dB. Gentle leaf rustle over a low wind bed; this cut has no chirps or tonal lines (a few tiny clicks near 3.5 s and 13 s, about 20 dB under the bed). The forest recording (id 0904, Wind in the Trees) was rejected: its spectrogram shows distant bird-like tonal chirps at 4-8 kHz. Confidence: medium to high. It is a shrub in the countryside rather than a forest, and nothing says it was recorded at night. Not yet heard by a person: picked by its title and its spectrogram."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="__THEME_COLOR__">
+<meta name="robots" content="noindex, nofollow">
+<title>__TITLE__: sound audition</title>
+<meta name="description" content="The recordings the game plays under each kind of scene. Not linked from the game.">
+<link rel="icon" href="__ICON__">
+<link rel="stylesheet" href="../style.css">
+<!--THEME-->
+<style>
+  .aud { max-width: 760px; margin: 0 auto; padding: 28px 16px 64px; font-family: var(--ui); }
+  .aud h1 { font: 600 clamp(1.5rem, 5vw, 2.1rem)/1.2 var(--prose); margin: 6px 0 10px; }
+  .aud h2 { font-size: 1.15rem; margin: 34px 0 4px; color: var(--lamp); }
+  .aud p { line-height: 1.55; }
+  .aud .where { color: var(--dim); margin: 0 0 12px; font-size: .95rem; }
+  .aud .back { color: var(--dim); }
+  .cand { border: 1px solid rgba(var(--text-rgb), .14); border-radius: 12px; padding: 14px; margin: 12px 0; background: rgba(var(--text-rgb), .03); }
+  .cand.on { border-color: var(--lamp); }
+  .cand h3 { font-size: 1rem; margin: 0 0 4px; overflow-wrap: anywhere; }
+  .cand .meta { font-size: .85rem; color: var(--dim); margin: 2px 0 8px; overflow-wrap: anywhere; }
+  .cand .meta a { color: inherit; }
+  .cand audio { width: 100%; margin: 6px 0 8px; }
+  .cand label { display: flex; gap: 10px; align-items: center; min-height: 44px; cursor: pointer; }
+  .cand input { width: 22px; height: 22px; accent-color: var(--lamp); flex: none; }
+  .tag { display: inline-block; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; border: 1px solid currentColor; border-radius: 99px; padding: 1px 8px; margin-left: 6px; color: var(--dim); }
+  #picks { font-family: var(--mono); font-size: .9rem; background: rgba(var(--text-rgb), .06); padding: 12px; border-radius: 10px; overflow-wrap: anywhere; white-space: pre-wrap; }
+  .aud button { min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid rgba(var(--text-rgb), .3); background: transparent; color: inherit; font: inherit; cursor: pointer; }
+</style>
+</head>
+<body class="mapbody">
+<main class="aud">
+  <a class="back" href="../">← __TITLE__</a>
+  <h1>Pick each sound bed by ear</h1>
+  <p>Each bed is a loop that plays under a kind of scene. Press play to hear it loop the way the game does. Tick one per bed and the game <strong>on this device</strong> uses it straight away, so you can hear it in place. The picks at the bottom are what to write into <code>content/shared/sounds.json</code>.</p>
+  <p class="where">This page is not linked from the game. Levels here are the raw files; in the game each bed sits lower.</p>
+  <div id="beds"></div>
+  <h2>Your picks</h2>
+  <p id="picks">Nothing picked yet: the game uses its own.</p>
+  <p><button id="clear" type="button">Clear picks on this device</button></p>
+</main>
+<script id="bedData" type="application/json">__BEDS_JSON__</script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('bedData').textContent), KEY = D.game + '-beds', picks = {};
+  try { picks = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
+  var root = document.getElementById('beds');
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function show() {
+    var keys = Object.keys(picks);
+    document.getElementById('picks').textContent = keys.length ? keys.map(function (k) { return k + ': ' + picks[k]; }).join('\n') : 'Nothing picked yet: the game uses its own.';
+    document.querySelectorAll('.cand').forEach(function (c) { c.classList.toggle('on', (picks[c.dataset.bed] || c.dataset.def) === c.dataset.file); });
+  }
+  function save() { try { if (Object.keys(picks).length) localStorage.setItem(KEY, JSON.stringify(picks)); else localStorage.removeItem(KEY); } catch (e) {} show(); }
+  D.beds.forEach(function (b) {
+    root.append(el('h2', '', b.name)); root.append(el('p', 'where', b.kinds.length ? 'Plays under: ' + b.kinds.join(', ') + '.' : 'No sound kind plays it yet.'));
+    b.files.forEach(function (s) {
+      var c = el('div', 'cand'); c.dataset.bed = b.name; c.dataset.file = s.file; c.dataset.def = b.file;
+      var h = el('h3', '', s.file + (s.title ? ' · ' + s.title : '')); if (b.file === s.file) h.append(el('span', 'tag', 'in the game'));
+      c.append(h);
+      var m = el('p', 'meta'); m.append((s.by ? 'by ' + s.by + ' · ' : '') + (s.licence || 'no licence row') + (s.checked ? ' · checked ' + s.checked : ''));
+      if (s.source) { m.append(' · '); var a = el('a', '', 'source'); a.href = s.source; a.rel = 'noopener'; m.append(a); }
+      c.append(m);
+      var au = el('audio'); au.controls = true; au.preload = 'none'; au.loop = true; au.src = '../sound/' + s.file + s.ext;
+      au.addEventListener('play', function () { document.querySelectorAll('audio').forEach(function (o) { if (o !== au) o.pause(); }); });
+      c.append(au);
+      var l = el('label'); var r = el('input'); r.type = 'radio'; r.name = 'bed-' + b.name; r.checked = (picks[b.name] || b.file) === s.file;
+      r.addEventListener('change', function () { if (s.file === b.file) delete picks[b.name]; else picks[b.name] = s.file; save(); });
+      l.append(r); l.append(el('span', '', 'Use this one in the game on this device')); c.append(l);
+      root.append(c);
+    });
+  });
+  document.getElementById('clear').addEventListener('click', function () { picks = {}; document.querySelectorAll('.cand input').forEach(function (r) { r.checked = r.closest('.cand').dataset.def === r.closest('.cand').dataset.file; }); save(); });
+  show();
+})();
+</script>
+</body>
+</html>

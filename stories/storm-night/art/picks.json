@@ -1,0 +1,114 @@
+{
+ "bg-yard-dusk": {
+  "roll": 31,
+  "date": "2026-11-14"
+ },
+ "bg-yard-storm": {
+  "roll": 32,
+  "date": "2026-11-14"
+ },
+ "bg-gate-storm": {
+  "roll": 34,
+  "date": "2026-11-14"
+ },
+ "bg-gate-hold": {
+  "roll": 36,
+  "date": "2026-11-14"
+ },
+ "bg-barn-night": {
+  "roll": 35,
+  "date": "2026-11-14"
+ },
+ "bg-yard-morning": {
+  "roll": 37,
+  "date": "2026-11-14"
+ },
+ "bg-gate-up": {
+  "roll": 37,
+  "date": "2026-11-14"
+ },
+ "bg-gate-down": {
+  "roll": 39,
+  "date": "2026-11-14"
+ },
+ "bg-creek-field": {
+  "roll": 41,
+  "date": "2026-11-14"
+ },
+ "bg-field-calves": {
+  "roll": 42,
+  "date": "2026-11-14"
+ },
+ "bg-field-horses": {
+  "roll": 42,
+  "date": "2026-11-14"
+ },
+ "bg-porch": {
+  "roll": 44,
+  "date": "2026-11-14"
+ },
+ "portrait-bo": {
+  "roll": 45,
+  "date": "2026-11-14"
+ },
+ "portrait-bo-mud": {
+  "roll": 46,
+  "date": "2026-11-14"
+ },
+ "portrait-june": {
+  "roll": 45,
+  "date": "2026-11-14"
+ },
+ "portrait-june-tired": {
+  "roll": 47,
+  "date": "2026-11-14"
+ },
+ "bg-bo-fence": {
+  "roll": 51,
+  "date": "2026-11-15"
+ },
+ "bg-bo-ears": {
+  "roll": 56,
+  "date": "2026-11-15"
+ },
+ "bg-bo-turn": {
+  "roll": 54,
+  "date": "2026-11-15"
+ },
+ "bg-gate-lost-horses": {
+  "roll": 53,
+  "date": "2026-11-15"
+ },
+ "bg-gate-lost-calves": {
+  "roll": 53,
+  "date": "2026-11-15"
+ },
+ "bg-ditch-made": {
+  "roll": 54,
+  "date": "2026-11-15"
+ },
+ "bg-ditch-soaked": {
+  "roll": 57,
+  "date": "2026-11-15"
+ },
+ "bg-post-path": {
+  "roll": 54,
+  "date": "2026-11-15"
+ },
+ "bg-creek-clues": {
+  "roll": 54,
+  "date": "2026-11-15"
+ },
+ "bg-wire-post": {
+  "roll": 51,
+  "date": "2026-11-15"
+ },
+ "bg-ditch-storm": {
+  "roll": 61,
+  "date": "2026-11-16"
+ },
+ "bg-post-down": {
+  "roll": 71,
+  "date": "2026-11-16"
+ }
+}

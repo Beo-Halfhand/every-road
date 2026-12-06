@@ -1,0 +1,80 @@
+{
+ "chapter": "ch2",
+ "sections": [
+  {
+   "label": "The radio",
+   "lines": [
+    {
+     "when": {
+      "flag": "found",
+      "is": "first"
+     },
+     "text": "You found the radio first time, in the trough."
+    },
+    {
+     "text": "You looked in the wrong place first, then found the radio in the trough."
+    }
+   ]
+  },
+  {
+   "label": "The post",
+   "lines": [
+    {
+     "when": {
+      "flag": "lifted",
+      "is": "up"
+     },
+     "text": "You lifted the fallen post back into its hole."
+    },
+    {
+     "text": "You let the fallen post drop. It can wait."
+    }
+   ]
+  },
+  {
+   "label": "The wire",
+   "lines": [
+    {
+     "when": {
+      "flag": "wire",
+      "is": "twice"
+     },
+     "text": "You twisted the wire twice round."
+    },
+    {
+     "text": "You twisted the wire once round."
+    }
+   ]
+  },
+  {
+   "label": "The round-up",
+   "lines": [
+    {
+     "when": {
+      "flag": "herd",
+      "is": 6
+     },
+     "text": "You brought all six in, every one."
+    },
+    {
+     "text": "You brought some in, and Bo brought the rest."
+    }
+   ]
+  },
+  {
+   "label": "The end of the morning",
+   "lines": [
+    {
+     "when": {
+      "flag": "ending",
+      "is": "go"
+     },
+     "text": "You went over to June's for coffee."
+    },
+    {
+     "text": "You stayed on the porch step with Bo."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="__THEME_COLOR__">
+<meta name="robots" content="noindex, nofollow">
+<title>__TITLE__: pick a voice</title>
+<meta name="description" content="The opening screens read in each voice the story may be narrated in. Not linked from the game.">
+<link rel="icon" href="__ICON__">
+<link rel="stylesheet" href="../style.css">
+<!--THEME-->
+<style>
+  .vx { max-width: 1040px; margin: 0 auto; padding: 24px 16px 72px; font-family: var(--ui); color: var(--text); }
+  .vx a { color: var(--lamp); }
+  .vx .back { color: var(--dim); text-decoration: none; font-size: .95rem; }
+  .vx h1 { font: 600 clamp(1.55rem, 6vw, 2.2rem)/1.15 var(--prose); margin: 14px 0 10px; }
+  .vx h2 { font: 600 1.2rem/1.25 var(--ui); margin: 40px 0 6px; }
+  .vx p { line-height: 1.55; margin: 0 0 12px; max-width: 64ch; }
+  .vx .dim { color: var(--dim); }
+  .voices { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 22px 0 8px; }
+  @media (min-width: 760px) { .voices { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .voice { border: 1px solid rgba(var(--text-rgb), .16); border-radius: 14px; padding: 16px; background: rgba(var(--text-rgb), .035); display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .voice.on { border-color: var(--lamp); box-shadow: 0 0 0 1px var(--lamp) inset; }
+  .voice .head { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .voice .letter { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font: 700 1.3rem/1 var(--prose); background: rgba(var(--lamp-rgb), .16); color: var(--lamp); }
+  .voice h3 { margin: 0; font: 600 1.05rem/1.25 var(--ui); overflow-wrap: anywhere; }
+  .voice .eng { margin: 2px 0 0; font-size: .82rem; color: var(--dim); overflow-wrap: anywhere; }
+  .play { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 52px; padding: 0 14px; border-radius: 12px; border: 0; background: var(--lamp); color: var(--on-accent); font: 700 1rem/1.1 var(--ui); cursor: pointer; }
+  .play[aria-pressed="true"] { background: transparent; color: var(--lamp); box-shadow: 0 0 0 2px var(--lamp) inset; }
+  .play svg { flex: none; }
+  .now { min-height: 2.6em; margin: 0; font-size: .9rem; line-height: 1.3; color: var(--dim); overflow-wrap: anywhere; }
+  .listen { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-underline-offset: 4px; }
+  .lines { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 10px; }
+  .line { border-top: 1px solid rgba(var(--text-rgb), .12); padding: 12px 0 2px; }
+  .line.on .words { color: var(--text); }
+  .line .sid { font: 600 .78rem/1 var(--mono); color: var(--dim); letter-spacing: .04em; }
+  .line .words { margin: 6px 0 10px; font: 1.08rem/1.5 var(--prose); color: rgba(var(--text-rgb), .82); max-width: 62ch; }
+  .line .words.ask { font-family: var(--ui); font-weight: 600; font-size: 1rem; }
+  .abc { display: flex; gap: 8px; flex-wrap: wrap; }
+  .abc button { min-width: 64px; min-height: 44px; padding: 0 12px; border-radius: 10px; border: 1px solid rgba(var(--text-rgb), .3); background: transparent; color: var(--text); font: 600 .95rem/1 var(--ui); cursor: pointer; }
+  .abc button[aria-pressed="true"] { border-color: var(--lamp); color: var(--lamp); }
+  .how { margin-top: 44px; padding-top: 16px; border-top: 1px solid rgba(var(--text-rgb), .12); font-size: .92rem; color: var(--dim); }
+  .how p { max-width: 70ch; }
+  @media (prefers-reduced-motion: no-preference) { .voice, .play { transition: border-color .2s, box-shadow .2s, background .2s; } }
+</style>
+</head>
+<body class="mapbody">
+<main class="vx">
+  <a class="back" href="../">← __TITLE__</a>
+  <h1>Pick a voice to read the story</h1>
+  <p>The first three screens of Chapter 1, read in three voices. Play each one, then say which: A, B or C. Only these screens are recorded; the rest of the story is recorded in the voice you pick.</p>
+  <p class="dim">Headphones or the phone's speaker both work. Each play stops the one before it.</p>
+  <div class="voices" id="voices"></div>
+  <h2>The same line in each voice</h2>
+  <p class="dim">Tap a letter to hear that line in that voice.</p>
+  <ol class="lines" id="lines"></ol>
+  <div class="how" id="how"></div>
+</main>
+<script id="voiceData" type="application/json">__VOICES_JSON__</script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('voiceData').textContent);
+  // Two ways to play a clip. An <audio> element first (on an iPhone it plays with the silent switch on); where the
+  // browser will not play the file that way, the same clip through Web Audio, as the game plays it. The Web Audio
+  // context is started inside the tap, so the second way is allowed on a phone too.
+  var player = new Audio(); player.preload = 'auto';
+  var AC = window.AudioContext || window.webkitAudioContext, actx = null, src = null, bufs = {}, useWA = false;
+  function wake() { try { if (!actx && AC) actx = new AC(); if (actx && actx.state === 'suspended') actx.resume(); } catch (e) {} }
+  function decode(url) { if (!bufs[url]) bufs[url] = fetch(url).then(function (r) { return r.arrayBuffer(); }).then(function (ab) { return new Promise(function (res, rej) { actx.decodeAudioData(ab, res, rej); }); }); return bufs[url]; }
+  function quiet() { player.pause(); player.onended = null; player.onerror = null; if (src) { src.onended = null; try { src.stop(); } catch (e) {} src = null; } }
+  function sound(url, ended, failed) {
+    var viaWA = function () {
+      if (!actx) { failed(); return; }
+      decode(url).then(function (buf) { quiet(); src = actx.createBufferSource(); src.buffer = buf; src.connect(actx.destination); src.onended = ended; src.start(); }, failed);
+    };
+    if (useWA) { viaWA(); return; }
+    player.onended = ended; player.src = url;
+    var p = player.play(); if (p && p.catch) p.catch(function (e) { if (e && e.name === 'AbortError') return; useWA = true; viaWA(); });
+  }
+  var playing = null;   // { voice, list, i, all }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  var ICON_PLAY = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2.5v13l11-6.5z" fill="currentColor"/></svg>';
+  var ICON_STOP = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect x="4" y="4" width="10" height="10" rx="1.5" fill="currentColor"/></svg>';
+  var secs = function (ms) { return Math.round(ms / 1000) + ' s'; };
+  function mark() {
+    document.querySelectorAll('.voice').forEach(function (c) {
+      var on = !!playing && playing.voice === c.dataset.voice && playing.all;
+      c.classList.toggle('on', !!playing && playing.voice === c.dataset.voice);
+      var b = c.querySelector('.play'); b.setAttribute('aria-pressed', String(on));
+      b.innerHTML = (on ? ICON_STOP : ICON_PLAY) + '<span>' + (on ? 'Stop' : 'Play the opening (' + secs(b.dataset.ms) + ')') + '</span>';
+      var now = c.querySelector('.now'); var it = on ? playing.list[playing.i] : null;
+      now.textContent = it ? it.screen + ': ' + it.text : '';
+    });
+    var cur = playing ? playing.list[playing.i] : null;
+    document.querySelectorAll('.line').forEach(function (l) { l.classList.toggle('on', !!cur && cur.key === l.dataset.key); });
+    document.querySelectorAll('.abc button').forEach(function (b) { b.setAttribute('aria-pressed', String(!!cur && !!playing && playing.voice === b.dataset.voice && cur.key === b.dataset.key)); });
+  }
+  function stop() { quiet(); playing = null; mark(); }
+  function playList(voice, list, all) {
+    stop(); if (!list.length) return; wake();
+    var me = playing = { voice: voice, list: list, i: 0, all: all };
+    var next = function () {
+      if (playing !== me) return;
+      if (me.i + 1 >= me.list.length) { stop(); return; }
+      me.i++; setTimeout(function () { if (playing === me) go(); }, 320);   // the game's own gap between two paragraphs
+    };
+    var go = function () { sound(me.list[me.i].url, next, function () { if (playing === me) stop(); }); mark(); };
+    go();
+  }
+  var root = document.getElementById('voices');
+  D.voices.forEach(function (v) {
+    var c = el('section', 'voice'); c.dataset.voice = v.id; c.setAttribute('aria-label', 'Voice ' + v.id.toUpperCase());
+    var head = el('div', 'head'); head.append(el('div', 'letter', v.id.toUpperCase()));
+    var t = el('div'); t.append(el('h3', '', v.label)); t.append(el('p', 'eng', v.engine)); head.append(t); c.append(head);
+    var b = el('button', 'play'); b.type = 'button'; b.dataset.ms = v.ms;
+    b.addEventListener('click', function () { if (playing && playing.voice === v.id && playing.all) stop(); else playList(v.id, v.clips, true); });
+    c.append(b); c.append(el('p', 'now'));
+    var a = el('a', 'listen', 'Hear it in the story'); a.href = '../?voice=' + encodeURIComponent(v.id) + '&go=listen'; c.append(a);
+    root.append(c);
+  });
+  var lines = document.getElementById('lines');
+  (D.lines || []).forEach(function (ln) {
+    var li = el('li', 'line'); li.dataset.key = ln.key;
+    li.append(el('span', 'sid', ln.screen + (ln.kind === 'ask' ? ' · the question' : '')));
+    li.append(el('p', 'words' + (ln.kind === 'ask' ? ' ask' : ''), ln.text));
+    var row = el('div', 'abc');
+    D.voices.forEach(function (v) {
+      var it = v.clips.filter(function (x) { return x.key === ln.key; })[0]; if (!it) return;
+      var b = el('button', '', v.id.toUpperCase()); b.type = 'button'; b.dataset.voice = v.id; b.dataset.key = ln.key;
+      b.setAttribute('aria-label', 'Voice ' + v.id.toUpperCase() + ': ' + v.label + ', ' + secs(it.ms));
+      b.addEventListener('click', function () { playList(v.id, [it], false); });
+      row.append(b);
+    });
+    li.append(row); lines.append(li);
+  });
+  var how = document.getElementById('how');
+  how.append(el('p', '', 'How these were made: ' + D.how));
+  how.append(el('p', '', 'In the game the music and the sounds of the place step back while the voice speaks, and the words come in with it. "Hear it in the story" opens Chapter 1 as a side trip read in that voice: your saved run is not touched, and the voice stops after these three screens.'));
+  mark();
+})();
+</script>
+</body>
+</html>

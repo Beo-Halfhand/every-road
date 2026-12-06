@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<defs><radialGradient id="g" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#2a2620"/><stop offset="1" stop-color="#0b0b0d"/></radialGradient></defs>
+<rect width="1280" height="800" fill="url(#g)"/>
+<rect x="40" y="40" width="1200" height="720" fill="none" stroke="#3a352e" stroke-width="2" stroke-dasharray="10 10"/>
+<text x="640" y="380" text-anchor="middle" font-family="Georgia, serif" font-size="56" fill="#8f877a">neighbour</text>
+<text x="640" y="440" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" letter-spacing="4" fill="#5d574e">PLACEHOLDER PICTURE</text>
+</svg>

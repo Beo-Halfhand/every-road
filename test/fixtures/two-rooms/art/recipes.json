@@ -1,0 +1,169 @@
+{
+ "style": "Painted illustration, gouache texture, visible brushstrokes, soft painterly light, a muted palette of blues and warm ambers.",
+ "styleName": "painted",
+ "people": {
+  "you@1": "a woman of about thirty, short dark curly hair, brown skin, a grey wool cardigan over a white shirt",
+  "neighbour@1": "an older woman of about sixty, long grey hair in a loose braid, pale freckled skin, a green raincoat"
+ },
+ "never": [
+  "text",
+  "letters",
+  "signature",
+  "watermark"
+ ],
+ "local": {
+  "minFreeGB": 20
+ },
+ "items": [
+  {
+   "key": "bg-door",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 7,
+   "subject": "the inside of a small wooden front door at night seen from a narrow hallway, a lit candle on a side table, rain streaking a little window beside the door, nobody there, deep blue night tones against warm candle light"
+  },
+  {
+   "key": "bg-door-dark",
+   "kind": "bg",
+   "from": "bg-door",
+   "steps": [
+    {
+     "light": {
+      "b": 0.5,
+      "c": 1.1,
+      "s": 0.7
+     }
+    },
+    {
+     "tint": {
+      "rgb": [
+       30,
+       50,
+       100
+      ],
+      "amount": 0.25
+     }
+    },
+    {
+     "vignette": 0.7
+    }
+   ]
+  },
+  {
+   "key": "bg-hallway",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 7,
+   "subject": "a dark narrow hallway in an old house at night, the only light a rainy window at the far end, faint blue light on wooden floorboards, nobody there, deep blue night tones against warm candle light"
+  },
+  {
+   "key": "bg-window",
+   "kind": "bg",
+   "from": "bg-hallway",
+   "steps": [
+    {
+     "crop": [
+      640,
+      120,
+      640,
+      400
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bg-kitchen",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 7,
+   "subject": "a small warm cottage kitchen in the early morning, a kettle on a stove, a window with grey morning light, a chair pulled out from a wooden table, nobody there"
+  },
+  {
+   "key": "bg-street",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 7,
+   "subject": "a wet village lane in the early morning after rain, two small houses side by side with low garden gates, puddles, soft grey light, nobody there",
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1152,
+      720
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bg-door-day",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 7,
+   "subject": "the inside of a small wooden front door with a little window beside it, seen from a narrow hallway in bright morning daylight, warm sunlight on the floorboards, a burnt-down candle on a side table, nobody there"
+  },
+  {
+   "key": "portrait-you",
+   "kind": "portrait",
+   "size": [
+    768,
+    1024
+   ],
+   "roll": 3,
+   "people": [
+    "you@1"
+   ],
+   "name": "You",
+   "subject": "chest-up portrait in a dim hallway at night lit by one candle, looking toward a door, calm and wary",
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      768,
+      976
+     ]
+    }
+   ]
+  },
+  {
+   "key": "portrait-neighbour",
+   "kind": "portrait",
+   "size": [
+    768,
+    1024
+   ],
+   "roll": 3,
+   "people": [
+    "neighbour@1"
+   ],
+   "name": "Neighbour",
+   "subject": "chest-up portrait in a cottage kitchen in morning light, a cup of tea in her hands, a small knowing smile",
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      768,
+      976
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "spots": [
+  {
+   "id": "hooves",
+   "bg": "creek-clues",
+   "scene": "scene2",
+   "need": true,
+   "x": 24,
+   "y": 86,
+   "r": 8,
+   "label": "Hoof prints",
+   "line": "Hoof prints, all going one way: out through the gap and up the hill."
+  },
+  {
+   "id": "paws-bo",
+   "bg": "creek-clues",
+   "scene": "scene2",
+   "need": true,
+   "when": {
+    "flag": "bo",
+    "is": "out"
+   },
+   "x": 57,
+   "y": 91,
+   "r": 8,
+   "label": "Paw prints",
+   "line": "Bo's paw prints, round and round the herd. He kept them together all night.",
+   "as": "paws"
+  },
+  {
+   "id": "paws-fox",
+   "bg": "creek-clues",
+   "scene": "scene2",
+   "need": true,
+   "when": {
+    "flag": "bo",
+    "is": "barn"
+   },
+   "x": 57,
+   "y": 91,
+   "r": 8,
+   "label": "Paw prints",
+   "line": "A fox's paw prints, round and round. It never got close.",
+   "as": "paws"
+  },
+  {
+   "id": "gap",
+   "bg": "creek-clues",
+   "scene": "scene2",
+   "need": true,
+   "x": 81,
+   "y": 70,
+   "r": 8,
+   "label": "The gap",
+   "line": "One post down, and the wire hanging loose. That is where they walked out."
+  }
+ ]
+}

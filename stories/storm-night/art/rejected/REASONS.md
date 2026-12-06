@@ -1,0 +1,45 @@
+- 2026-11-14 · bg-gate-storm roll 33: a black calf stands behind the gate: on the horses road the words say horses; now the gate and chain only
+- 2026-11-14 · bg-gate-hold roll 34: drift: a hat instead of the hood, the bandana at the neck not the left wrist, and two dogs
+- 2026-11-14 · bg-creek-field roll 39: the creek is clear and low and the fence is standing; the words say high brown water and a fence down
+- 2026-11-14 · bg-field-calves roll 40: the calves came out as deer
+- 2026-11-14 · bg-porch roll 42: drift: a hat instead of the hood, no bandana on the wrist; and a signature in the corner
+- 2026-11-14 · portrait-bo roll 43: flaw missing: both ears stand up; he looks like a greyhound, not a stocky cattle dog
+- 2026-11-14 · portrait-bo-mud roll 44: made from the first portrait-bo, which was thrown away
+- 2026-11-14 · bg-gate-down roll 38: the gate is still standing (made from the standing gate, too much of it kept); the words say it lies flat; paw prints, not hooves
+- 2026-11-14 · bg-yard-morning roll 36: still a storm sky: the morning words say the storm has gone and the yard shines in low sun
+- 2026-11-14 · portrait-june-tired roll 46: the same face as the evening one: nothing shows the night out in the rain
+- 2026-11-14 · bg-gate-hold roll 35: drift again: two dogs, and the red is at the belt, not the left wrist (the dog now comes only from his passport)
+- 2026-11-14 · bg-field-calves roll 41: a second person in the far field, and a hat instead of the hood
+- 2026-11-14 · bg-porch roll 43: drift: a hat instead of the hood; a signature in the corner
+- 2026-11-14 · bg-creek-field roll 40: the fence stands and the creek is clear: the words say the fence went down in a flood
+- 2026-11-14 · portrait-bo roll 44: flaw missing again: both ears up (the model will not draw a folded ear); the passport's flaw is now an eye patch
+- 2026-11-14 · portrait-bo-mud roll 45: no mud shows, and made from the thrown-away portrait-bo
+- 2026-11-14 · bg-field-horses roll 41: made from Bo's old passport (the torn ear); his passport changed, so every picture of him is made again from the new words
+- 2026-11-15 · bg-gate-gap roll 51: the gate is still there: img2img at 0.55 kept the gate shut, and the tug needs the gateway empty behind its swinging halves
+- 2026-11-15 · bg-ditch-made roll 51: blank output: a flat purple picture (11 KB), nothing drawn
+- 2026-11-15 · bg-ditch-soaked roll 51: blank output: a flat purple picture (11 KB), nothing drawn
+- 2026-11-15 · bg-post-path roll 51: a short post is already standing in the hole; the lift needs the hole empty
+- 2026-11-15 · bg-creek-clues roll 51: the three signs are not there to find: only small marks, no paw ring, no clear gap
+- 2026-11-15 · bg-gate-lost-horses roll 51: the gate is still shut (made from the gateway picture, which kept its gate); drawn again from words alone
+- 2026-11-15 · bg-gate-lost-calves roll 51: the gate is still shut (made from the gateway picture, which kept its gate); drawn again from words alone
+- 2026-11-15 · bg-ditch-made roll 52: blank output again: a flat purple picture (11 KB), nothing drawn
+- 2026-11-15 · bg-ditch-soaked roll 52: a second person stands in the barn doorway, and the water is only to the shins
+- 2026-11-15 · bg-bo-ears roll 51: blank output: a flat purple picture (11 KB), nothing drawn
+- 2026-11-15 · bg-bo-turn roll 51: his head turns up toward the sky, not back toward you: no turn to read
+- 2026-11-15 · bg-post-path roll 52: two posts are standing in the hole; the lift needs the hole empty
+- 2026-11-15 · bg-creek-clues roll 52: from the creek picture at 0.68 the three signs still do not show; drawn again from words alone
+- 2026-11-15 · bg-gate-lost-horses roll 52: blank output: a flat picture (about 11 KB), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-gate-lost-calves roll 52: blank output: a flat picture (about 11 KB), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-ditch-soaked roll 53: blank output: a flat picture (about 11 KB), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-ditch-soaked roll 54: blank output: a flat picture (11683 bytes), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-ditch-soaked roll 55: blank output: a flat picture (11683 bytes), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-ditch-soaked roll 56: blank output: a flat picture (11683 bytes), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-ditch-made roll 53: blank output: a flat picture (about 11 KB), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-post-path roll 53: blank output: a flat picture (about 11 KB), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-creek-clues roll 53: blank output: a flat picture (about 11 KB), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-bo-ears roll 52: blank output: a flat picture (about 11 KB), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-bo-ears roll 53: blank output: a flat picture (11660 bytes), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-bo-ears roll 54: blank output: a flat picture (11662 bytes), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-bo-ears roll 55: blank output: a flat picture (11662 bytes), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-bo-turn roll 52: blank output: a flat picture (about 11 KB), nothing drawn (another render was running at the same time)
+- 2026-11-15 · bg-bo-turn roll 53: his head turns up toward the sky, not back toward you, and he stands in a different place from the other two frames, so the picture jumps; made again from the ears frame

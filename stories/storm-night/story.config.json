@@ -1,0 +1,53 @@
+{
+ "game": "storm-night",
+ "title": "Storm Night",
+ "credit": "A story by Beo Halfhand, made with Every Road",
+ "author": "Beo Halfhand",
+ "narrator": "You",
+ "chapters": [
+  { "id": "ch1", "dir": "content/ch1", "release": "preview" },
+  { "id": "ch2", "dir": "content/ch2", "release": "preview" }
+ ],
+ "content": { "minigames": ["timed", "tap", "hold", "grip", "trace", "dice", "runes", "gather", "whistle", "tug", "lift"] },
+ "features": { "saves": true, "choiceMap": true, "changes": false, "dev": true, "carryNotices": false, "demo": true },
+ "demo": {
+  "intro": "A story game made with Every Road. You can make one from your own story.",
+  "pill": "Build your own story",
+  "make": "make/"
+ },
+ "plain": { "strict": true },
+ "agents": { "enabled": true, "seats": ["together", "watch"], "crew": [], "outside": true },
+ "chain": { "enabled": false, "network": "none", "perChoice": false, "anchor": false },
+ "runs": { "authority": "worker" },
+ "description": "A storm is an hour off. Get the animals in and hold the gate. A short story game in two chapters: what you do tonight shows in the morning.",
+ "gateNote": "Sound on. Headphones help. About ten minutes.",
+ "theme": {
+  "colors": {
+   "ink": "#111821",
+   "panel": "#17212d",
+   "rule": "#2a3644",
+   "text": "#efe7d6",
+   "dim": "#a3a9b1",
+   "accent": "#e8a23c",
+   "accentDeep": "#b97a1f",
+   "signal": "#c9ad7c",
+   "surface": "#1a2533",
+   "surfaceHi": "#22303f",
+   "onAccent": "#16110a",
+   "note": "#e6d3a3",
+   "warn": "#d9603b"
+  },
+  "particles": true
+ },
+ "narration": {
+  "voice": "b",
+  "voices": {
+   "a": { "label": "An older man, low and slow", "engine": "kokoro", "voice": "am_onyx", "speed": 0.85, "lang": "a" },
+   "b": { "label": "A warm woman's voice", "engine": "kokoro", "voice": "af_heart", "speed": 0.95, "lang": "a" },
+   "c": { "label": "A younger man, dry and plain", "engine": "kokoro", "voice": "am_puck", "speed": 1.0, "lang": "a" }
+  },
+  "samples": { "screens": ["1·1·1", "1·1·2", "1·1·3"], "voices": ["a", "b", "c"] }
+ },
+ "workers": { "preview": "every-road-preview", "live": "storm-night" },
+ "sites": { "preview": "https://every-road-preview.halfhand.workers.dev" }
+}

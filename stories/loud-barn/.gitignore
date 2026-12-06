@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+dist-public/
+.wrangler/
+.env*
+.DS_Store
+# This is the engine's sample story, so its planning files (BIBLE.md, bible/, plans/, cast/) are committed for people
+# to read. Renders and rejected rolls stay on disk, not in git; the recipes, the reasons and the generation log are kept.
+art/render/
+art/rejected/*.png
+art/sheet.*
+art/social/

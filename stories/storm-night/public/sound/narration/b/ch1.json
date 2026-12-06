@@ -1,0 +1,372 @@
+{
+ "v": 1,
+ "voice": "b",
+ "chapter": "ch1",
+ "engine": "Kokoro-82M af_heart x0.95",
+ "made": "2026-11-18",
+ "clips": {
+  "25ij22uoeum": {
+   "ms": 5340,
+   "words": 20,
+   "screen": "1·1·1",
+   "kind": "line",
+   "text": "The sky to the west has gone as dark as a bruise. The storm is an hour off, maybe less."
+  },
+  "1h4bggzj79q": {
+   "ms": 1920,
+   "words": 7,
+   "screen": "1·1·1",
+   "kind": "line",
+   "text": "The wind is already in the grass."
+  },
+  "25l9dgm4pwx": {
+   "ms": 4010,
+   "words": 14,
+   "screen": "1·1·2",
+   "kind": "line",
+   "text": "Six horses are in the top field. Six calves are down by the creek."
+  },
+  "1b2hko6o5kk": {
+   "ms": 4790,
+   "words": 19,
+   "screen": "1·1·2",
+   "kind": "line",
+   "text": "You have one pair of hands and one old dog. You will not get them all in before dark."
+  },
+  "1p0sd0kgdyj": {
+   "ms": 5680,
+   "words": 21,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "There is time to bring in one field before the rain. Whatever you leave out spends the night in the storm."
+  },
+  "0bf31c2m97j": {
+   "ms": 1530,
+   "words": 6,
+   "screen": "1·1·3",
+   "kind": "ask",
+   "text": "Which do you bring in first?"
+  },
+  "0cn2yxv5nz5": {
+   "ms": 3050,
+   "words": 12,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "You bring the horses down and shut them in the yard pen."
+  },
+  "1oeews69jzq": {
+   "ms": 5550,
+   "words": 17,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "Bo, your old dog, trots round the barn. Your radio crackles: June, your neighbour down the road."
+  },
+  "03tdy2gjc5c": {
+   "ms": 2670,
+   "words": 10,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "Storm's nearly on us. Did you get them all in?"
+  },
+  "24lh25qz5el": {
+   "ms": 2700,
+   "words": 12,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "You walk the calves up and shut them in the yard pen."
+  },
+  "002blvnam8g": {
+   "ms": 2810,
+   "words": 10,
+   "screen": "1·1·5",
+   "kind": "line",
+   "text": "You have not. Now two things go wrong at once."
+  },
+  "0rc0uy6lxir": {
+   "ms": 8050,
+   "words": 29,
+   "screen": "1·1·5",
+   "kind": "line",
+   "text": "Pip, the old mare you keep by the house, has her head caught in the wire. And the hay shed door bangs open. The rain will soak the hay."
+  },
+  "27gxmcc03pj": {
+   "ms": 1880,
+   "words": 6,
+   "screen": "1·1·5",
+   "kind": "ask",
+   "text": "There is time for one. Which?"
+  },
+  "23qnf3uosf7": {
+   "ms": 3130,
+   "words": 13,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "You work the wire off her neck and lead her into her stall."
+  },
+  "1152jtw4xzd": {
+   "ms": 4050,
+   "words": 14,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "Then the wind changes. You hear it coming across the fields like a train."
+  },
+  "1yjs79vlcd6": {
+   "ms": 2660,
+   "words": 9,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "The first rain hits your face like thrown gravel."
+  },
+  "0130cx09gvh": {
+   "ms": 3960,
+   "words": 14,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "You wait one breath too long. Pip pulls free and runs into the dark."
+  },
+  "2fsiwnvdak5": {
+   "ms": 4050,
+   "words": 14,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "You bolt the shed door. When you turn, Pip has pulled free and gone."
+  },
+  "0phx8ia9fzj": {
+   "ms": 3810,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Bo has run out to the far fence. He is barking at the thunder."
+  },
+  "0wmoropzx1g": {
+   "ms": 2690,
+   "words": 10,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Once the rain really comes, he will not hear you."
+  },
+  "0opaf7bq4c2": {
+   "ms": 1810,
+   "words": 5,
+   "screen": "1·2·2",
+   "kind": "ask",
+   "text": "Whistle him back. Drag up."
+  },
+  "09x5trl6foj": {
+   "ms": 3800,
+   "words": 12,
+   "screen": "1·2·3",
+   "kind": "line",
+   "text": "You whistle, high and sharp. Bo comes flat out across the yard."
+  },
+  "27tb3ordvd3": {
+   "ms": 1340,
+   "words": 5,
+   "screen": "1·2·3",
+   "kind": "line",
+   "text": "Then you see the gate."
+  },
+  "1s6h0x4q71h": {
+   "ms": 4980,
+   "words": 16,
+   "screen": "1·2·3",
+   "kind": "line",
+   "text": "The gate chain is pulled tight as a wire. The horses press against it, eyes white."
+  },
+  "1g7bdxwcwxa": {
+   "ms": 5160,
+   "words": 17,
+   "screen": "1·2·3",
+   "kind": "line",
+   "text": "A short whistle, half lost in the wind. Bo hears it the second time and trots back."
+  },
+  "0v7d1q8c2an": {
+   "ms": 4940,
+   "words": 16,
+   "screen": "1·2·3",
+   "kind": "line",
+   "text": "The gate chain is pulled tight as a wire. The calves press against it, eyes white."
+  },
+  "05v33s8165a": {
+   "ms": 4780,
+   "words": 16,
+   "screen": "1·2·4",
+   "kind": "line",
+   "text": "The wind hits the yard all at once. The chain snaps, and the gate swings wide."
+  },
+  "1kpwc5wke0f": {
+   "ms": 2440,
+   "words": 8,
+   "screen": "1·2·4",
+   "kind": "line",
+   "text": "Bo is right there, low, barking them back."
+  },
+  "1o3n42yobmh": {
+   "ms": 1670,
+   "words": 6,
+   "screen": "1·2·4",
+   "kind": "line",
+   "text": "You throw yourself at the gate."
+  },
+  "16xyo7p7tkf": {
+   "ms": 2660,
+   "words": 10,
+   "screen": "1·2·4",
+   "kind": "ask",
+   "text": "Hold the gate. Push it to the post, and hold."
+  },
+  "29ap8q4zsid": {
+   "ms": 5350,
+   "words": 18,
+   "screen": "1·2·5",
+   "kind": "line",
+   "text": "You hold it with your shoulder until the gust drops. Then you loop the broken chain round twice."
+  },
+  "134dbk9zv5a": {
+   "ms": 3480,
+   "words": 11,
+   "screen": "1·2·6",
+   "kind": "line",
+   "text": "One more job. The ditch below the barn is filling fast."
+  },
+  "14pfi6xturc": {
+   "ms": 5300,
+   "words": 21,
+   "screen": "1·2·6",
+   "kind": "line",
+   "text": "The feed for the morning is on the far side. Run, and you might make it. Or you might go in."
+  },
+  "019v0vojorh": {
+   "ms": 930,
+   "words": 3,
+   "screen": "1·2·6",
+   "kind": "ask",
+   "text": "Run for it."
+  },
+  "1ix9lyb34hp": {
+   "ms": 2990,
+   "words": 12,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Your boot slips, and you go in. Half the feed is soaked."
+  },
+  "1fqqlly8tlr": {
+   "ms": 3860,
+   "words": 12,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "In the barn, rain roars on the tin roof. Your radio crackles."
+  },
+  "0fopkbbl0ja": {
+   "ms": 4220,
+   "words": 13,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "This is nothing. Back in sixty-one, the wind took my whole roof off."
+  },
+  "1zteomy9d89": {
+   "ms": 3340,
+   "words": 13,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "You make it there and back, the feed sack dry on your shoulder."
+  },
+  "1y17zutrywe": {
+   "ms": 4640,
+   "words": 17,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "I found it in the creek the next day, upside down, with my cat asleep on top."
+  },
+  "0t3eaklo35d": {
+   "ms": 7600,
+   "words": 23,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "June's story ends, and the rain is only rain again. Outside, the hay shed door still bangs. Bo is shaking by the door."
+  },
+  "19mgd68xmnx": {
+   "ms": 4810,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "June's story ends, and the rain is only rain again. Bo is shaking by the door."
+  },
+  "1liqb1drs2j": {
+   "ms": 5400,
+   "words": 21,
+   "screen": "1·3·3",
+   "kind": "line",
+   "text": "Your wet clothes steam. The calves you left out are out in this. Bo looks at the door, then at you."
+  },
+  "15gjwy81yjs": {
+   "ms": 3570,
+   "words": 12,
+   "screen": "1·3·3",
+   "kind": "line",
+   "text": "Out there, he could keep them together. In here, he stays dry."
+  },
+  "2d7z9edl57r": {
+   "ms": 2470,
+   "words": 11,
+   "screen": "1·3·3",
+   "kind": "ask",
+   "text": "Bo wants to go out to them. Do you let him?"
+  },
+  "1zq7a0dirbt": {
+   "ms": 5460,
+   "words": 21,
+   "screen": "1·3·3",
+   "kind": "line",
+   "text": "Your wet clothes steam. The horses you left out are out in this. Bo looks at the door, then at you."
+  },
+  "1tjacyiunuj": {
+   "ms": 4030,
+   "words": 17,
+   "screen": "1·3·3",
+   "kind": "line",
+   "text": "The calves you left out are out in this. Bo looks at the door, then at you."
+  },
+  "2dv7ilprcg0": {
+   "ms": 4150,
+   "words": 17,
+   "screen": "1·3·3",
+   "kind": "line",
+   "text": "The horses you left out are out in this. Bo looks at the door, then at you."
+  },
+  "28vim754fbb": {
+   "ms": 3150,
+   "words": 13,
+   "screen": "1·3·4",
+   "kind": "line",
+   "text": "You open the door a crack, and Bo is gone into the rain."
+  },
+  "0ng0yhcknnx": {
+   "ms": 2950,
+   "words": 11,
+   "screen": "1·3·4",
+   "kind": "line",
+   "text": "You sit up with the lantern until the worst has passed."
+  },
+  "02zr3yt9de4": {
+   "ms": 3290,
+   "words": 13,
+   "screen": "1·3·4",
+   "kind": "line",
+   "text": "Whatever is out there tonight will still be out there in the morning."
+  },
+  "1yk0dil029f": {
+   "ms": 3280,
+   "words": 11,
+   "screen": "1·3·4",
+   "kind": "line",
+   "text": "You shut the door. Bo sighs and leans against your leg."
+  }
+ },
+ "total": {
+  "clips": 51,
+  "words": 688,
+  "ms": 192180,
+  "bytes": 1246108
+ }
+}

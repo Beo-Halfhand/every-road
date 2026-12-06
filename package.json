@@ -1,0 +1,43 @@
+{
+  "name": "every-road",
+  "version": "0.0.33",
+  "description": "A story engine: turn your own story into a playable choice game with chapters, choices that carry, a choice map, saves, art and sound.",
+  "type": "module",
+  "bin": {
+    "every-road": "bin/every-road.mjs"
+  },
+  "files": [
+    "bin",
+    "engine",
+    "lib",
+    "site",
+    "rules",
+    "templates",
+    "worker",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "smoke": "node test/browser-smoke.mjs",
+    "browser": "node test/browser-release.mjs && node test/browser-dev.mjs && node test/browser-checks.mjs",
+    "stress": "node test/stress-back.mjs",
+    "release-check": "node lib/release-check.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "inkjs": "2.4.0"
+  },
+  "license": "Apache-2.0",
+  "author": "Beo Halfhand",
+  "repository": "github:Beo-Halfhand/every-road",
+  "private": true,
+  "optionalDependencies": {
+    "playwright": "1.65.0",
+    "sharp": "0.35.5"
+  }
+}

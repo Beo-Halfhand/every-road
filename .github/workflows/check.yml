@@ -1,0 +1,42 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - name: engine tests (no browser)
+        run: npm test
+      - name: a bare story builds and passes every check
+        run: |
+          node bin/every-road.mjs init "$RUNNER_TEMP/bare" --title "Bare"
+          cd "$RUNNER_TEMP/bare"
+          node "$GITHUB_WORKSPACE/bin/every-road.mjs" record --because "first record"
+          node "$GITHUB_WORKSPACE/bin/every-road.mjs" check
+      - name: the sample story (Storm Night) passes every check
+        run: |
+          cd stories/storm-night
+          node ../../bin/every-road.mjs check
+      - name: the kids sample (The Night the Barn Got Loud) passes every check, the kids check among them
+        run: |
+          cd stories/loud-barn
+          node ../../bin/every-road.mjs check
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40   # about 17 minutes on a good day: two test stories, every browser check on each
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npx playwright install --with-deps --only-shell chromium
+      - name: smoke (two chapters, Copy my map, a re-themed story)
+        run: npm run smoke
+      - name: promote and an old save; the dev tools; every browser check on the two test stories
+        run: npm run browser

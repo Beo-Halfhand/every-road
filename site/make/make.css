@@ -1,0 +1,17 @@
+/* Demo mode's page (rule D1): what the pill opens. Plain, in the game's own colours and type. */
+body.makebody { min-height: 100%; background: var(--ink); }
+.makepage { box-sizing: border-box; max-width: 640px; margin: 0 auto; padding: calc(22px + env(safe-area-inset-top)) 20px calc(36px + env(safe-area-inset-bottom)); color: var(--text); }
+.make-back { display: inline-flex; align-items: center; min-height: 44px; font: 600 14px/1.2 var(--ui); color: var(--lamp); text-decoration: none; }
+.make-back:hover, .make-back:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.make-kicker { margin: 18px 0 6px; font: 700 12px/1.4 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--signal); }
+.make-title { margin: 0 0 14px; font: 700 clamp(28px, 7vw, 40px)/1.1 var(--prose); letter-spacing: -.01em; color: var(--text); text-wrap: balance; }
+.make-lede { margin: 0 0 8px; font: 500 18px/1.5 var(--prose); color: var(--text); text-wrap: pretty; }
+.make-sub { margin: 30px 0 10px; font: 700 12px/1.3 var(--ui); letter-spacing: .16em; text-transform: uppercase; color: var(--lamp); }
+.make-p { margin: 0 0 10px; font: 500 16px/1.5 var(--prose); color: var(--text); }
+.make-list, .make-steps { margin: 0; padding: 0 0 0 1.2em; font: 500 16px/1.5 var(--prose); color: var(--text); }
+.make-list li, .make-steps li { margin: 0 0 8px; padding-left: 2px; text-wrap: pretty; }
+.make-steps li::marker { font: 700 15px/1 var(--ui); color: var(--lamp); }
+.make-list b, .make-steps b { font-weight: 700; }
+.make-go { display: flex; align-items: center; justify-content: center; min-height: 52px; margin: 34px 0 20px; border-radius: 8px; border: 1px solid rgba(var(--lamp-rgb), .5); background: rgba(var(--lamp-rgb), .06); color: var(--text); font: 700 14px/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; text-decoration: none; }
+.make-go:hover, .make-go:focus-visible { background: rgba(var(--lamp-rgb), .14); border-color: var(--lamp); }
+.makepage .credit { text-align: center; }

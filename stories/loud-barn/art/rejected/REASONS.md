@@ -1,0 +1,4 @@
+- 2026-11-17 · bg-barn-pond roll 101: a daylight-white sky and a duck in the pond: the story is at night, with no animals in the picture
+- 2026-11-17 · bg-barn-snow roll 111: a daylight-white sky: the story is at night
+- 2026-11-17 · bg-barn-sea roll 121: a daylight-white sky and a signature scribble in the corner: the story is at night
+- 2026-11-17 · bg-barn-woods roll 131: a daylight-white sky: the story is at night

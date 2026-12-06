@@ -1,0 +1,98 @@
+{
+ "game": "loud-barn",
+ "edition": "kids",
+ "title": "The Night the Barn Got Loud",
+ "credit": "A picture book by Beo Halfhand, made with Every Road",
+ "author": "Beo Halfhand",
+ "narrator": "You",
+ "chapters": [
+  {
+   "id": "ch1",
+   "dir": "content/ch1",
+   "release": "preview"
+  }
+ ],
+ "content": {
+  "minigames": [
+   "cast"
+  ]
+ },
+ "features": {
+  "saves": true,
+  "choiceMap": false,
+  "changes": false,
+  "dev": true,
+  "carryNotices": false,
+  "demo": false
+ },
+ "plain": {
+  "maxSentenceWords": 16,
+  "strict": true,
+  "allow": [
+   "lullaby"
+  ]
+ },
+ "agents": {
+  "enabled": false,
+  "seats": [],
+  "crew": [],
+  "outside": false
+ },
+ "chain": {
+  "enabled": false,
+  "network": "none",
+  "perChoice": false,
+  "anchor": false
+ },
+ "runs": {
+  "authority": "browser"
+ },
+ "sound": {
+  "default": "silence"
+ },
+ "description": "A bedtime picture book to play together. Pick where the barn is and who lives in it, then help everybody get to sleep.",
+ "gateNote": "Read it aloud together. Sound on.",
+ "theme": {
+  "colors": {
+   "ink": "#141a2e",
+   "panel": "#1a2240",
+   "rule": "#2f3a62",
+   "text": "#fbf3e2",
+   "dim": "#b4b8cc",
+   "accent": "#ffc65c",
+   "accentDeep": "#e0a43a",
+   "signal": "#a8d8ff",
+   "surface": "#212b4e",
+   "surfaceHi": "#2b3762",
+   "onAccent": "#2a1c04",
+   "note": "#ffe2a8",
+   "warn": "#ff8a6b"
+  },
+  "fonts": {
+   "prose": "ui-rounded, \"SF Pro Rounded\", \"Avenir Next\", \"Nunito\", \"Trebuchet MS\", system-ui, sans-serif",
+   "ui": "ui-rounded, \"SF Pro Rounded\", \"Avenir Next\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+  },
+  "particles": false,
+  "sky": true
+ },
+ "workers": {
+  "preview": "every-road-kids-preview",
+  "live": "loud-barn"
+ },
+ "sites": {
+  "preview": "https://every-road-kids-preview.halfhand.workers.dev"
+ },
+ "narration": {
+  "voice": "b",
+  "roads": 3000,
+  "voices": {
+   "b": {
+    "label": "A warm woman's voice",
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 0.95,
+    "lang": "a"
+   }
+  }
+ }
+}

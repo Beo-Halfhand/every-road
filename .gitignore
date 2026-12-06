@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+.wrangler/
+.env*
+.DS_Store
+*.log
+dist-public/
+test/fixtures/*/content/archive/*.json
+test/fixtures/*/fixtures/
+test/fixtures/*/art/render/
+test/fixtures/*/art/sheet.*
+test/fixtures/*/art/social/
+test/fixtures/*/public/social-card.jpg
+!stories/*/art/rolls.log

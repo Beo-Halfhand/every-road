@@ -1,0 +1,93 @@
+{
+ "chapter": "ch1",
+ "sections": [
+  {
+   "label": "The snoring",
+   "lines": [
+    {
+     "when": {
+      "flag": "snore",
+      "is": "roll"
+     },
+     "text": "You rolled the snorer over."
+    },
+    {
+     "when": {
+      "flag": "snore",
+      "is": "pillow"
+     },
+     "text": "A pillow on a snoring nose."
+    },
+    {
+     "text": "You whispered, “Shhh.”"
+    }
+   ]
+  },
+  {
+   "label": "The hiccups",
+   "lines": [
+    {
+     "when": {
+      "flag": "hics",
+      "is": "water"
+     },
+     "text": "A whole bucket of water."
+    },
+    {
+     "when": {
+      "flag": "hics",
+      "is": "boo"
+     },
+     "text": "Everybody shouted “BOO!”"
+    },
+    {
+     "text": "Hold your breath and count to ten."
+    }
+   ]
+  },
+  {
+   "label": "The dark",
+   "lines": [
+    {
+     "when": {
+      "flag": "dark",
+      "is": "lamp"
+     },
+     "text": "You lit the little lamp."
+    },
+    {
+     "when": {
+      "flag": "dark",
+      "is": "stars"
+     },
+     "text": "You counted the stars."
+    },
+    {
+     "text": "A great big hug."
+    }
+   ]
+  },
+  {
+   "label": "The farmer",
+   "lines": [
+    {
+     "when": {
+      "flag": "farmer",
+      "is": "same"
+     },
+     "text": "You did what worked before."
+    },
+    {
+     "when": {
+      "flag": "farmer",
+      "is": "sing"
+     },
+     "text": "You sang the farmer a lullaby."
+    },
+    {
+     "text": "Earmuffs for everybody."
+    }
+   ]
+  }
+ ]
+}

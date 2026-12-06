@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" class="game">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="__THEME_COLOR__">
+<meta name="robots" content="noindex, nofollow">
+<title>__TITLE__</title>
+<meta name="description" content="__DESCRIPTION__">
+<meta name="author" content="__AUTHOR__">
+<meta property="og:title" content="__TITLE__">
+<meta property="og:description" content="__DESCRIPTION__">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="__TITLE__">
+<meta property="og:url" content="__SITE__/">
+<!--CARD-->
+<link rel="icon" href="__ICON__">
+<link rel="stylesheet" href="style.css">
+<!--THEME-->
+</head>
+<body>
+<main id="app" class="app" data-mode="gate">
+
+  <div id="stage" class="stage">
+    <div class="bgwrap" id="bgwrap">
+      <div class="bg" id="bgA" aria-hidden="true"></div>
+      <div class="bg" id="bgB" aria-hidden="true"></div>
+      <div id="spots" class="spots"></div>
+    </div>
+    <canvas id="particles" class="particles" aria-hidden="true"></canvas>
+    <div id="flash" class="flash" aria-hidden="true"></div>
+    <div class="shade" aria-hidden="true"></div>
+    <p id="spotline" class="spotline" role="status" hidden></p>
+  </div>
+
+  <figure id="portrait" class="portrait" aria-hidden="true">
+    <div class="portrait-img" id="portraitImg"></div>
+    <figcaption id="portraitName"></figcaption>
+  </figure>
+
+  <figure id="pov" class="pov" hidden>
+    <div class="pov-img" id="povImg" aria-hidden="true"></div>
+    <figcaption id="povName"></figcaption>
+  </figure>
+
+  <p id="sidetag" class="sidetag" hidden>Side trip · your saved run is kept</p>
+  <a id="demoPill" class="demopill" href="make/" target="_blank" rel="noopener" hidden><span id="demoPillText">Build your own story</span> <span aria-hidden="true">↗</span></a>
+  <div class="tools">
+    <button id="recenterBtn" class="tool recenter" type="button" hidden aria-label="Put the window back in its place">Recenter</button>
+    <button id="peekBtn" class="tool peek" type="button" aria-pressed="false" aria-label="Peek: hold to see the whole picture" title="Peek (hold)"><span aria-hidden="true">👁</span><span class="peekword" aria-hidden="true">Peek</span></button>
+    <button id="muteBtn" class="tool mute" type="button" aria-pressed="false" aria-label="Sound is on. Turn it off"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="spk" d="M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z"/><path class="wave" d="M15.2 9.2a4 4 0 0 1 0 5.6M17.6 6.9a7.2 7.2 0 0 1 0 10.2"/><path class="slash" d="M15 9.5l5 5M20 9.5l-5 5"/></svg></button>
+    <button id="settingsBtn" class="tool" type="button" aria-haspopup="dialog" aria-label="Settings"><span aria-hidden="true">⚙</span><span class="tool-word"> Settings</span></button>
+  </div>
+
+  <section id="panel" class="panel" aria-live="polite">
+    <p id="crumb" class="crumb"></p>
+    <p id="ctx" class="ctx"></p>
+    <p id="speaker" class="speaker" hidden></p>
+    <p id="text" class="text"></p>
+    <div id="choicebox" class="choicebox" hidden>
+      <div id="demoNote" class="demonote" role="note" hidden><div id="demoNoteText" class="demonote-lines"></div><button type="button" id="demoNoteX" class="demonote-x" aria-label="Hide this note">×</button></div>
+      <p id="ask" class="ask"></p>
+      <div id="timer" class="timer" hidden><div id="timerbar" class="timerbar"></div></div>
+      <div id="choices" class="choices"></div>
+    </div>
+    <button id="more" class="more" type="button">Continue <span aria-hidden="true">▸</span></button>
+  </section>
+
+  <section id="povcard" class="povcard" hidden role="dialog" aria-modal="true" aria-labelledby="povcardName" aria-describedby="povcardLine" tabindex="-1">
+    <div class="povcard-inner">
+      <p id="povcardKicker" class="povcard-kicker"></p>
+      <h2 id="povcardTitle" class="povcard-title"></h2>
+      <div id="povcardImg" class="povcard-img" aria-hidden="true"></div>
+      <p id="povcardName" class="povcard-name"></p>
+      <p id="povcardLine" class="povcard-line"></p>
+      <p class="povcard-hint">Tap to begin <span aria-hidden="true">▸</span></p>
+    </div>
+  </section>
+
+  <section id="gate" class="gate">
+    <div class="gate-lamp" aria-hidden="true"></div>
+    <div class="gate-inner">
+      <h1 class="gate-title">__TITLE__</h1>
+      <p id="demoIntro" class="gate-intro" hidden></p>
+      <button id="begin" class="gate-btn" type="button">Tap to begin</button>
+      <p id="slotSum" class="gate-sum"></p>
+      <div class="gate-row">
+        <button id="chaptersBtn" class="gate-alt" type="button">Chapters</button>
+        <button id="slotBtn" class="gate-alt" type="button">Save slot: Run 1</button>
+        <button id="restart" class="gate-alt" type="button" hidden>Start over</button>
+      </div>
+      <p id="news" class="gate-news" hidden></p>
+      <p class="gate-note">__GATE_NOTE__</p>
+      <!--KIDS-->
+    </div>
+    <p id="gateFoot" class="gate-foot">__CREDIT__</p>
+    <!--AGENTS-->
+  </section>
+
+  <section id="end" class="end" hidden>
+    <div class="end-inner">
+      <p id="endKicker" class="end-kicker"></p>
+      <h1 id="endTitle" class="end-title"></h1>
+      <p id="endNext" class="end-next"></p>
+      <button id="nextChapter" class="again next" type="button" hidden>Continue to Chapter 2</button>
+      <section id="demoRoads" class="democard" hidden aria-labelledby="demoRoadsTitle">
+        <h2 id="demoRoadsTitle" class="democard-title">Your roads</h2>
+        <ul id="demoRoadsList" class="democard-list"></ul>
+        <a id="demoRoadsMap" class="democard-link" href="map/?run=local">See them on your choice map <span aria-hidden="true">→</span></a>
+      </section>
+      <h2 id="recapTitle" class="end-sub">What you carry with you</h2>
+      <ul id="recap" class="recap"></ul>
+      <section id="demoMake" class="democard make" hidden aria-labelledby="demoMakeTitle">
+        <h2 id="demoMakeTitle" class="democard-title">Now make yours</h2>
+        <ol class="democard-steps">
+          <li><b>Bring your story.</b> One page is enough: who, where, what goes wrong.</li>
+          <li><b>Plan it with your AI.</b> A plan for each chapter. Nothing is written until you sign it.</li>
+          <li><b>Play it on an unlisted preview.</b> The engine checks every road, on phones and desktops, before anything goes public.</li>
+        </ol>
+        <a id="demoMakeLink" class="democard-go" href="make/" target="_blank" rel="noopener"><span id="demoMakeText">Build your own story</span> <span aria-hidden="true">↗</span></a>
+      </section>
+      <button id="backRun" class="again next" type="button" hidden>Back to your run</button>
+      <button id="again" class="again" type="button">Replay Chapter 1</button>
+      <p id="againNote" class="end-hint"></p>
+      <p id="endHint" class="end-hint"></p>
+      <a id="mapLink" class="maplink" href="map/?run=local">See your choice map <span aria-hidden="true">→</span></a>
+      <p class="end-links"><button id="endChapters" class="linkbtn" type="button">Chapters</button><!--CHANGES_LINK--></p>
+      <p class="credit">__CREDIT__</p>
+    </div>
+  </section>
+
+  <section id="settings" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="sheet-card">
+      <h2 id="settingsTitle">Settings</h2>
+      <div class="sheet-body">
+      <div class="sheet-row">
+        <span>Sound</span>
+        <div class="segs" id="setSound"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
+      </div>
+      <div class="sheet-row" id="narrRow" hidden>
+        <span>Narration</span>
+        <div class="segs" id="setNarr"><button type="button" data-v="on">On</button><button type="button" data-v="off">Off</button></div>
+      </div>
+      <div class="sheet-row" id="narrSpeedRow" hidden>
+        <span>Voice speed</span>
+        <div class="segs segs-speed" id="setNarrSpeed"><button type="button" data-v="1">1×</button><button type="button" data-v="1.25">1.25×</button><button type="button" data-v="1.5">1.5×</button><button type="button" data-v="2">2×</button></div>
+      </div>
+      <div class="sheet-row" id="voiceVolRow" hidden>
+        <span>Voice volume</span>
+        <div class="segs" id="setVoiceVol"><button type="button" data-v="0.4">Quiet</button><button type="button" data-v="0.7">Medium</button><button type="button" data-v="1">Full</button></div>
+      </div>
+      <div class="sheet-row">
+        <span id="volumeLabel">Volume</span>
+        <div class="segs" id="setVolume"><button type="button" data-v="0.4">Quiet</button><button type="button" data-v="0.7">Medium</button><button type="button" data-v="1">Full</button></div>
+      </div>
+      <div class="sheet-row">
+        <span>Text speed</span>
+        <div class="segs" id="setSpeed"><button type="button" data-v="slow">Slow</button><button type="button" data-v="normal">Normal</button><button type="button" data-v="fast">Fast</button></div>
+      </div>
+      <div class="sheet-row">
+        <span>Timing</span>
+        <div class="segs" id="setTiming"><button type="button" data-v="normal">Normal</button><button type="button" data-v="relaxed">Relaxed</button></div>
+      </div>
+      <div class="sheet-row" id="demoRow" hidden>
+        <span>Demo notes</span>
+        <div class="segs" id="setDemo"><button type="button" data-v="on">Show</button><button type="button" data-v="off">Hide</button></div>
+      </div>
+      <div class="sheet-row">
+        <span>Chapters</span>
+        <button type="button" id="setChapters" class="sheet-link">Open the list</button>
+      </div>
+      <div class="sheet-row">
+        <span>Save slot</span>
+        <button type="button" id="setSaves" class="sheet-link"><span id="setSlotName">Run 1</span> · change</button>
+      </div>
+      <div class="sheet-row" id="restartRow">
+        <span id="setChapter">Chapter 1</span>
+        <button type="button" id="setRestart" class="sheet-link">Restart chapter</button>
+      </div>
+      <div id="restartConfirm" class="sheet-confirm" hidden>
+        <p id="restartText">Go back to the first line of Chapter 1? Your place and your choices will be lost.</p>
+        <div class="sheet-two"><button type="button" id="restartYes" class="sheet-btn warn">Restart</button><button type="button" id="restartNo" class="sheet-btn">Keep my place</button></div>
+      </div>
+      <p class="sheet-note">Your place is saved on this device as you play.</p>
+      </div>
+      <div class="sheet-foot"><button type="button" id="setClose" class="sheet-btn primary">Back to the story</button></div>
+    </div>
+  </section>
+</main>
+<script src="game.js" defer></script>
+</body>
+</html>

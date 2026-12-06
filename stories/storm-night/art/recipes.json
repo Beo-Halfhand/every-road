@@ -1,0 +1,573 @@
+{
+ "style": "Soft chalk pastel drawing on dark blue paper, dusty blended textures, glowing warm light against cold shadow, loose expressive marks, simple strong shapes.",
+ "styleName": "chalk pastel on dark paper",
+ "never": [
+  "text",
+  "letters",
+  "signature",
+  "watermark",
+  "border",
+  "frame"
+ ],
+ "local": {
+  "minFreeGB": 20
+ },
+ "items": [
+  {
+   "key": "bg-yard-dusk",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 31,
+   "subject": "a small ranch yard at dusk seen wide from the house porch, a low wooden barn on the left with one warm lit window, a wide wooden yard gate on a chain in the middle distance with an empty holding pen behind it, a tall farm windmill on the right, dry grass bending in a strong wind, a huge dark storm front filling the western sky with one thin band of last light at the horizon, nobody there, no animals",
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1280,
+      770
+     ]
+    }
+   ],
+   "pos": "82% 50%",
+   "alt": "A small ranch yard at dusk, seen from the porch: a low barn with one lit window, a wide wooden gate on a chain with an empty pen behind it, a windmill, dry grass bending in the wind."
+  },
+  {
+   "key": "bg-yard-storm",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 32,
+   "subject": "the same small ranch yard as the storm arrives, almost dark, rain beginning to slant across, the dry grass flattened by the wind, the barn window lit, the windmill blurred and spinning, nobody there, no animals",
+   "init": "bg-yard-dusk",
+   "strength": 0.5,
+   "pos": "82% 50%",
+   "alt": "The same yard as the storm arrives: almost dark, rain starting to slant, the grass flattened, the windmill spinning."
+  },
+  {
+   "key": "bg-gate-storm",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 34,
+   "subject": "close on a wide wooden ranch gate held shut by one straining chain at night, hard rain slanting across it, only the gate and the chain in view, no animals visible, one lit barn window far behind, nobody there",
+   "fix": [
+    {
+     "crop": [
+      24,
+      16,
+      1232,
+      768
+     ]
+    }
+   ],
+   "alt": "Close on the wide wooden gate at night, held shut by one straining chain, hard rain slanting across it."
+  },
+  {
+   "key": "bg-gate-hold",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 36,
+   "subject": "a wide wooden ranch gate torn half open in a violent storm at night, lightning turning the whole sky white, driving rain, a rancher bracing the gate shut with the left arm raised high against the post and one shoulder against the rails, and crouched low at the rancher's feet, barking",
+   "people": [
+    "you",
+    "bo"
+   ],
+   "alt": "The gate half torn open in the storm, lightning turning the sky white; a rancher braces it shut with an arm and a shoulder, the dog low beside them."
+  },
+  {
+   "key": "bg-barn-night",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 35,
+   "subject": "inside a small wooden barn at night, one hanging oil lantern giving warm light, rain streaming past the open door, empty stalls with straw, a small radio on a shelf by the door, a tin roof above, nobody there, no animals",
+   "alt": "Inside the small barn at night: one hanging lantern, rain streaming past the open door, empty stalls with straw, a radio on a shelf."
+  },
+  {
+   "key": "bg-yard-morning",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 37,
+   "subject": "the same small ranch yard the morning after a storm, early gold sun low on the right, everything wet and shining, puddles across the yard, a broken branch on the ground, the windmill still, a clear washed pale sky, nobody there, no animals",
+   "init": "bg-yard-dusk",
+   "strength": 0.3,
+   "pos": "82% 50%",
+   "alt": "The yard the morning after: low gold sun, everything wet, puddles, a broken branch on the ground, the windmill still."
+  },
+  {
+   "key": "bg-gate-up",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 37,
+   "subject": "the morning after a storm, a wide wooden ranch gate still standing shut on its chain, mud and puddles in front of it, low gold sun, a wet holding pen behind it, nobody there, no animals",
+   "alt": "The morning after: the gate still standing shut on its chain, mud and puddles in front of it."
+  },
+  {
+   "key": "bg-gate-down",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 39,
+   "subject": "the morning after a storm, a wide wooden ranch gate torn off its hinges and lying flat on the ground in the mud, hoof prints of cattle and horses pressed all over the fallen gate, its two posts still standing empty, puddles, low gold sun, an open holding pen behind, nobody there, no animals",
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1200,
+      750
+     ]
+    }
+   ],
+   "alt": "The morning after: the gate torn off and lying flat in the mud, hoof prints pressed all over it, the pen behind it open."
+  },
+  {
+   "key": "bg-creek-field",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 41,
+   "subject": "a low field the morning after a storm, a wide creek flooded over its banks with muddy brown water, in the foreground a stretch of wire fence knocked flat into the mud with its posts lying down, deep hoof tracks pressed in the mud, mist lifting, low gold sun, nobody there, no animals",
+   "alt": "A low field the morning after: the creek flooded over its banks, a stretch of wire fence knocked flat, deep hoof tracks in the mud."
+  },
+  {
+   "key": "bg-field-calves",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 42,
+   "subject": "a wide wet field at first light, the low sun turning the mist gold, six young brown and white cattle calves scattered across the grass, one rancher walking out toward them from the left with the coat's hood pulled up over the head and no hat, and beside the rancher, nobody else anywhere",
+   "people": [
+    "you",
+    "bo"
+   ],
+   "fix": [
+    {
+     "crop": [
+      320,
+      60,
+      960,
+      600
+     ]
+    }
+   ],
+   "alt": "A wide wet field at first light, gold mist; six brown and white calves scattered across the grass, a rancher walking out toward them with a dog."
+  },
+  {
+   "key": "bg-field-horses",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 42,
+   "subject": "a wide wet field at first light, the low sun turning the mist gold, six horses scattered across the grass, a rancher walking out toward them from the left, a dog running wide around them",
+   "people": [
+    "you",
+    "bo"
+   ],
+   "alt": "A wide wet field at first light, gold mist; six horses scattered across the grass, a rancher walking out toward them, a dog running wide."
+  },
+  {
+   "key": "bg-porch",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 44,
+   "subject": "a wooden ranch house porch the morning after a storm, wide steps down to a wet yard, a small radio on the porch rail, a rancher sitting on the top step with the coat's hood pulled up over the head and no hat, the left arm resting on one knee, and lying beside them on the step, a clear gold morning, dry grass moving in a light wind beyond",
+   "people": [
+    "you",
+    "bo"
+   ],
+   "alt": "The house porch the morning after: wide steps down to a wet yard, a radio on the rail, a rancher sitting on the top step with the dog lying beside them."
+  },
+  {
+   "key": "portrait-bo",
+   "kind": "portrait",
+   "size": [
+    768,
+    1024
+   ],
+   "roll": 45,
+   "subject": "a close-up head and shoulders portrait of a dog looking up, warm lamp light from one side, a plain dark background",
+   "people": [
+    "bo"
+   ],
+   "name": "Bo"
+  },
+  {
+   "key": "portrait-bo-mud",
+   "kind": "portrait",
+   "size": [
+    768,
+    1024
+   ],
+   "roll": 46,
+   "subject": "a close-up head and shoulders portrait of a tired muddy dog looking up, his face and chest smeared with wet brown mud, early gold morning light from one side, a plain dark background",
+   "people": [
+    "bo@mud"
+   ],
+   "name": "Bo",
+   "init": "portrait-bo",
+   "strength": 0.35,
+   "fix": [
+    {
+     "tint": {
+      "rgb": [
+       110,
+       78,
+       45
+      ],
+      "amount": 0.3
+     }
+    },
+    {
+     "light": {
+      "b": 0.92,
+      "s": 0.85
+     }
+    }
+   ]
+  },
+  {
+   "key": "portrait-june",
+   "kind": "portrait",
+   "size": [
+    768,
+    1024
+   ],
+   "roll": 45,
+   "subject": "a head and shoulders portrait of a woman talking into a hand radio by a dark kitchen window at night, warm lamp light on her face, a plain dark background",
+   "people": [
+    "june"
+   ],
+   "name": "June"
+  },
+  {
+   "key": "portrait-june-tired",
+   "kind": "portrait",
+   "size": [
+    768,
+    1024
+   ],
+   "roll": 47,
+   "subject": "a head and shoulders portrait of a tired woman talking into a hand radio, pale early morning light on her face, a plain dark background",
+   "people": [
+    "june@tired"
+   ],
+   "name": "June",
+   "init": "portrait-june",
+   "strength": 0.3,
+   "fix": [
+    {
+     "light": {
+      "b": 1.08,
+      "s": 0.7
+     }
+    },
+    {
+     "tint": {
+      "rgb": [
+       205,
+       215,
+       232
+      ],
+      "amount": 0.12
+     }
+    }
+   ]
+  },
+  {
+   "key": "bg-bo-fence",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 51,
+   "subject": "at night in a storm, a dog standing alone at a far wooden fence across a dark wet yard, seen from behind and a little to one side and filling the middle of the picture, barking up at the lightning, its head turned away toward the storm and its ears flat back in the wind, hard rain slanting across, nobody else",
+   "people": [
+    "bo"
+   ],
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1200,
+      750
+     ]
+    }
+   ],
+   "pos": "60% 50%",
+   "alt": "Night, storm: the dog alone at the far fence across the dark yard, seen from behind, barking at the lightning, ears flat."
+  },
+  {
+   "key": "bg-bo-ears",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 56,
+   "subject": "at night in a storm, a dog standing alone at a far wooden fence across a dark wet yard, seen from behind and a little to one side, its ears pricked straight up, listening, its head still toward the storm, hard rain slanting across, nobody else",
+   "people": [
+    "bo"
+   ],
+   "init": "bg-bo-fence",
+   "strength": 0.45,
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1200,
+      750
+     ]
+    }
+   ],
+   "pos": "60% 50%",
+   "alt": "Night, storm: the dog at the far fence, seen from behind, his ears pricked straight up, listening."
+  },
+  {
+   "key": "bg-bo-turn",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 54,
+   "subject": "at night in a storm, a dog standing at a far wooden fence across a dark wet yard, seen from behind, its head turned back over its shoulder to look round at the viewer, one eye and its face in profile, ears up, hard rain slanting across, nobody else",
+   "people": [
+    "bo"
+   ],
+   "init": "bg-bo-ears",
+   "strength": 0.55,
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1200,
+      750
+     ]
+    }
+   ],
+   "pos": "60% 50%",
+   "alt": "Night, storm: the dog at the far fence, ears up, pushed in close."
+  },
+  {
+   "key": "bg-gate-lost-horses",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 53,
+   "subject": "at night in a violent storm, close on an empty wooden ranch gateway between two tall posts, the broken gate swung wide open and hanging off its chain, six dark horses galloping out through the gap into the dark field beyond, lightning, hard rain slanting, nobody there",
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1200,
+      750
+     ]
+    }
+   ],
+   "alt": "Night, storm: the gateway empty, the broken gate hanging wide, six dark horses galloping out through the gap."
+  },
+  {
+   "key": "bg-gate-lost-calves",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 53,
+   "subject": "at night in a violent storm, close on an empty wooden ranch gateway between two tall posts, the broken gate swung wide open and hanging off its chain, six young brown and white calves running out through the gap into the dark field beyond, lightning, hard rain slanting, nobody there",
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1200,
+      750
+     ]
+    }
+   ],
+   "alt": "Night, storm: the gateway empty, the broken gate hanging wide, six calves running out through the gap."
+  },
+  {
+   "key": "bg-ditch-storm",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 61,
+   "subject": "at night in hard slanting rain, a narrow ditch full of fast brown floodwater running across the middle of the picture from left to right, wet muddy grass on the near bank in the foreground, and on the far bank a low heap of full feed sacks under the eave of a small open shed, a faint warm lantern glow on the sacks, nobody there, no animals",
+   "alt": "Night, hard rain: a ditch of fast brown water across the picture, and on the far bank a heap of feed sacks under the eave of a small shed.",
+   "fix": [
+    {
+     "crop": [
+      400,
+      230,
+      880,
+      550
+     ]
+    }
+   ],
+   "pos": "56% 50%"
+  },
+  {
+   "key": "bg-ditch-made",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 54,
+   "subject": "at night in hard rain, a rancher seen from behind standing safe on the far bank of a narrow ditch full of rushing brown water, a heavy feed sack carried on one shoulder, the warm lantern light of an open barn door far ahead with nobody in it, nobody else",
+   "people": [
+    "you"
+   ],
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1200,
+      750
+     ]
+    }
+   ],
+   "alt": "Night, hard rain: a rancher seen from behind, safe on the far bank of a ditch of rushing water, a feed sack on one shoulder, the barn door lit ahead."
+  },
+  {
+   "key": "bg-ditch-soaked",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 57,
+   "subject": "at night in hard rain, a rancher seen from behind standing waist deep in a narrow ditch of rushing brown water, both arms up holding a heavy feed sack over the head, the warm lantern light of an open barn door far ahead with nobody in it, nobody else",
+   "people": [
+    "you"
+   ],
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1200,
+      750
+     ]
+    }
+   ],
+   "alt": "Night, hard rain: a rancher seen from behind, standing in a ditch of rushing brown water, holding a feed sack up out of it, the barn door lit ahead."
+  },
+  {
+   "key": "bg-post-path",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 54,
+   "subject": "the morning after a storm, looking down at wet muddy ground at the corner of a fence, one dark round hole dug in the mud in the middle of the picture, empty, puddles and small stones round it, a strand of loose wire on the ground, early gold sun, nothing standing in the hole, nobody there, no animals",
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1200,
+      750
+     ]
+    }
+   ],
+   "alt": "The morning after: wet ground at the corner of a fence, one round hole dug in the mud, empty, a strand of loose wire beside it."
+  },
+  {
+   "key": "bg-post-down",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 71,
+   "subject": "one single heavy weathered grey wooden fence post lying flat on its side, perfectly horizontal across the middle of the picture, seen from the side, the whole post from one sawn end to the other, both ends in view with clear empty space to the left and right of it, isolated on plain flat dark blue paper, nothing else at all, no ground, no shadow, no wire, no nails",
+   "alt": "One heavy, weathered wooden fence post, lying on its side, whole from end to end."
+  },
+  {
+   "key": "bg-creek-clues",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 54,
+   "subject": "a low field the morning after a storm under a dark sky with a low gold sun, a creek flooded over its banks in the middle distance, a wire fence running from the left across to the far right, and close up in the foreground, large and clear in the wet mud, three signs: on the left a trail of deep horse hoof prints all heading one way, in the middle a ring of small dog paw prints going round in a circle, and on the right a gap in the fence where one post lies flat in the mud with its wire hanging, mist, nobody there, no animals",
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1200,
+      750
+     ]
+    }
+   ],
+   "alt": "A low field the morning after, the creek flooded in the middle distance, a wire fence running across; close up in the wet mud, marks that something left."
+  },
+  {
+   "key": "bg-wire-post",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 51,
+   "subject": "close on one leaning old wooden fence post standing in shallow brown floodwater the morning after a storm, the post filling the middle of the picture from top to bottom, a snapped strand of wire hanging loose from it, mist, low gold sun, nobody there, no animals",
+   "fix": [
+    {
+     "crop": [
+      0,
+      0,
+      1200,
+      750
+     ]
+    }
+   ],
+   "alt": "Close on one leaning old fence post standing in shallow floodwater, a snapped strand of wire hanging loose from it."
+  }
+ ]
+}

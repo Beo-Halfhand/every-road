@@ -1,0 +1,50 @@
+{
+ "bg-barn-pond": {
+  "roll": 102,
+  "date": "2026-11-17"
+ },
+ "bg-barn-snow": {
+  "roll": 112,
+  "date": "2026-11-17"
+ },
+ "bg-barn-sea": {
+  "roll": 122,
+  "date": "2026-11-17"
+ },
+ "bg-barn-woods": {
+  "roll": 132,
+  "date": "2026-11-17"
+ },
+ "sticker-cow": {
+  "roll": 201,
+  "date": "2026-11-17"
+ },
+ "sticker-pig": {
+  "roll": 211,
+  "date": "2026-11-17"
+ },
+ "sticker-sheep": {
+  "roll": 221,
+  "date": "2026-11-17"
+ },
+ "sticker-goat": {
+  "roll": 231,
+  "date": "2026-11-17"
+ },
+ "sticker-duck": {
+  "roll": 241,
+  "date": "2026-11-17"
+ },
+ "sticker-hen": {
+  "roll": 251,
+  "date": "2026-11-17"
+ },
+ "sticker-dog": {
+  "roll": 261,
+  "date": "2026-11-17"
+ },
+ "sticker-donkey": {
+  "roll": 271,
+  "date": "2026-11-17"
+ }
+}

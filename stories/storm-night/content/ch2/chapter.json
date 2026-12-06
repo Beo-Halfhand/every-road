@@ -1,0 +1,380 @@
+{
+ "id": "ch2",
+ "title": "What Held",
+ "story": "story.ink",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "The yard, morning"
+  },
+  {
+   "id": "scene2",
+   "title": "The creek"
+  },
+  {
+   "id": "scene3",
+   "title": "The porch"
+  }
+ ],
+ "points": [
+  {
+   "id": "radio",
+   "scene": "scene1",
+   "kind": "interaction",
+   "title": "The lost radio",
+   "road": "trough",
+   "verb": "look"
+  },
+  {
+   "id": "post",
+   "scene": "scene1",
+   "kind": "interaction",
+   "title": "The fallen post",
+   "road": "lift",
+   "verb": "lift"
+  },
+  {
+   "id": "job",
+   "scene": "scene1",
+   "kind": "choice",
+   "title": "What first",
+   "road": "fence"
+  },
+  {
+   "id": "wire",
+   "scene": "scene2",
+   "kind": "interaction",
+   "title": "The wire",
+   "road": "twice",
+   "verb": "twist"
+  },
+  {
+   "id": "herd",
+   "scene": "scene2",
+   "kind": "interaction",
+   "title": "The round-up",
+   "road": "all",
+   "verb": "round up"
+  },
+  {
+   "id": "way",
+   "scene": "scene2",
+   "kind": "choice",
+   "title": "The way home",
+   "road": "creek"
+  },
+  {
+   "id": "coffee",
+   "scene": "scene3",
+   "kind": "choice",
+   "title": "June's coffee",
+   "road": "go"
+  }
+ ],
+ "games": {
+  "radio": {
+   "glint": "trough",
+   "noun": "place",
+   "faces": {
+    "woodpile": "A wet hen",
+    "trough": "The radio",
+    "steps": "Your hat"
+   }
+  },
+  "wire": {
+   "art": "wire-post",
+   "hint": "Wrap the wire round the post. Stop at once round, or keep going for twice.",
+   "start": "Take the wire",
+   "routes": [
+    {
+     "id": "once",
+     "label": "Once round",
+     "side": "below",
+     "path": [
+      [
+       35,
+       74
+      ],
+      [
+       40.6,
+       66.5
+      ],
+      [
+       44.5,
+       68
+      ],
+      [
+       48.5,
+       67
+      ],
+      [
+       44.5,
+       64.5,
+       1
+      ],
+      [
+       40.5,
+       63.5,
+       1
+      ],
+      [
+       44.4,
+       65.5
+      ],
+      [
+       48.4,
+       64.5
+      ]
+     ]
+    },
+    {
+     "id": "twice",
+     "label": "Twice round",
+     "from": "once",
+     "path": [
+      [
+       48.4,
+       64.5
+      ],
+      [
+       44.3,
+       62,
+       1
+      ],
+      [
+       40.3,
+       61,
+       1
+      ],
+      [
+       44.2,
+       63
+      ],
+      [
+       48.3,
+       62
+      ],
+      [
+       58,
+       57
+      ]
+     ]
+    }
+   ]
+  },
+  "herd": {
+   "items": 6,
+   "seconds": 14,
+   "noun": "one",
+   "start": "Go",
+   "hint": "Tap each one when its ring lights.",
+   "flag": "herd",
+   "bands": [
+    {
+     "upTo": 2,
+     "id": "few"
+    },
+    {
+     "upTo": 5,
+     "id": "most"
+    },
+    {
+     "upTo": 6,
+     "id": "all"
+    }
+   ],
+   "targets": {
+    "field-horses": [
+     [
+      15.8,
+      42,
+      5.2,
+      16
+     ],
+     [
+      28.5,
+      42,
+      6,
+      16
+     ],
+     [
+      37,
+      42.5,
+      3.6,
+      13
+     ],
+     [
+      45.4,
+      44,
+      3.2,
+      11
+     ],
+     [
+      51.4,
+      43,
+      3.4,
+      13
+     ],
+     [
+      59.8,
+      42,
+      5,
+      17
+     ]
+    ],
+    "field-calves": [
+     [
+      15.5,
+      50,
+      5,
+      18
+     ],
+     [
+      22,
+      48.5,
+      4.5,
+      12
+     ],
+     [
+      26.5,
+      49,
+      5.5,
+      20
+     ],
+     [
+      32,
+      49.5,
+      5.5,
+      17
+     ],
+     [
+      45,
+      49.5,
+      9,
+      20
+     ],
+     [
+      85,
+      73,
+      6.5,
+      20
+     ]
+    ]
+   }
+  },
+  "post": {
+   "art": "post-path",
+   "thing": "post-down",
+   "thingBox": [
+    9.4,
+    38.2,
+    90.8,
+    60.2
+   ],
+   "pivot": [
+    59,
+    66
+   ],
+   "length": 54,
+   "from": 78,
+   "start": "Lift",
+   "hint": "Take hold of the post and swing it up to the line.",
+   "hole": [
+    42,
+    44,
+    76,
+    78
+   ],
+   "rim": 77.5,
+   "sink": 8,
+   "target": "Stand it here",
+   "turn": -90,
+   "intro": "The post is down. Swing it up and stand it in its hole."
+  }
+ },
+ "beats": [
+  {
+   "id": "gone-east",
+   "anchor": "The storm has gone east",
+   "note": "the morning, on every road"
+  },
+  {
+   "id": "the-radio",
+   "anchor": "It is not on your belt",
+   "note": "the lost radio"
+  },
+  {
+   "id": "the-creek",
+   "anchor": "Down at the creek",
+   "note": "a new scene"
+  },
+  {
+   "id": "gold",
+   "anchor": "the mist turns gold",
+   "note": "the sound builds"
+  },
+  {
+   "id": "home",
+   "anchor": "Back at the house",
+   "note": "the porch"
+  },
+  {
+   "id": "answer",
+   "anchor": "It was. And you brought it home",
+   "note": "the answer to Chapter 1's last line"
+  }
+ ],
+ "reads": [
+  {
+   "value": "first",
+   "from": "ch1:first",
+   "scenes": [
+    "scene1",
+    "scene2"
+   ],
+   "changes": "screen one: which six stand out in the far field; the pen; the round-up"
+  },
+  {
+   "value": "mare",
+   "from": "ch1:mare",
+   "scenes": [
+    "scene1",
+    "scene3"
+   ],
+   "changes": "screen one: Pip in her stall or gone; June's face and words; her last call"
+  },
+  {
+   "value": "gate",
+   "from": "ch1:gate",
+   "scenes": [
+    "scene1"
+   ],
+   "changes": "screen two: the gate still shut on its broken chain, or hanging broken off its post"
+  },
+  {
+   "value": "bo",
+   "from": "ch1:bo",
+   "scenes": [
+    "scene1",
+    "scene2"
+   ],
+   "changes": "the post, and the round-up: Bo at your side, or out with the herd all night"
+  },
+  {
+   "value": "wash",
+   "from": "ch1:wash",
+   "scenes": [
+    "scene1",
+    "scene2"
+   ],
+   "changes": "the feed: half of it went in the ditch, so the morning's feed is half rations"
+  }
+ ],
+ "recap": "content/shared/recap-ch2.json",
+ "end": {
+  "kicker": "End of Chapter 2",
+  "title": "The morning after.",
+  "next": "",
+  "hint": "Play Chapter 1 the other way, and come back."
+ }
+}

@@ -1,0 +1,6602 @@
+{
+ "v": 1,
+ "voice": "b",
+ "chapter": "ch1",
+ "engine": "Kokoro-82M af_heart x0.95",
+ "made": "2026-11-18",
+ "clips": {
+  "1uhi5x1i9mc": {
+   "ms": 1110,
+   "words": 4,
+   "screen": "1·1·1",
+   "kind": "ask",
+   "text": "Where is the barn?"
+  },
+  "1cly5nmplvg": {
+   "ms": 5780,
+   "words": 22,
+   "screen": "1·1·1",
+   "kind": "line",
+   "text": "Once upon a time there was a barn. It had a big door, and a little window that glowed in the dark."
+  },
+  "214p4hn0iub": {
+   "ms": 1300,
+   "words": 5,
+   "screen": "1·1·2",
+   "kind": "ask",
+   "text": "Who lives in the barn?"
+  },
+  "0a8u4qfdg9y": {
+   "ms": 4060,
+   "words": 15,
+   "screen": "1·1·2",
+   "kind": "line",
+   "text": "The barn stood on a snowy hill. And in the barn lived three good friends."
+  },
+  "22dlr2ptzpz": {
+   "ms": 4460,
+   "words": 17,
+   "screen": "1·1·2",
+   "kind": "line",
+   "text": "The barn stood in the dunes by the sea. And in the barn lived three good friends."
+  },
+  "2a4grbo49ca": {
+   "ms": 4480,
+   "words": 17,
+   "screen": "1·1·2",
+   "kind": "line",
+   "text": "The barn stood in a clearing in the woods. And in the barn lived three good friends."
+  },
+  "19w6i3c005e": {
+   "ms": 4200,
+   "words": 15,
+   "screen": "1·1·2",
+   "kind": "line",
+   "text": "The barn stood by a little pond. And in the barn lived three good friends."
+  },
+  "21oy3c6rnvb": {
+   "ms": 3220,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Pickles the pig. And Fluff the sheep."
+  },
+  "29daucjw4j8": {
+   "ms": 2280,
+   "words": 9,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "The sun went down, and up came the moon."
+  },
+  "14adozaa1in": {
+   "ms": 1600,
+   "words": 4,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "“Bedtime!” said the moon."
+  },
+  "1e8lomgshu8": {
+   "ms": 3190,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Biscuit the dog. And Daisy the cow."
+  },
+  "2cpxf68l84b": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Biscuit the dog. And Gus the goat."
+  },
+  "0owh6eyened": {
+   "ms": 3060,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Dot the duck. And Biscuit the dog."
+  },
+  "07p0s1bfbip": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Dot the duck. And Pickles the pig."
+  },
+  "0fbe3syzrgc": {
+   "ms": 2980,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Dot the duck. And Penny the hen."
+  },
+  "0ed3ruihejf": {
+   "ms": 2890,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Gus the goat. And Daisy the cow."
+  },
+  "0o07zla5wzs": {
+   "ms": 2850,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Gus the goat. And Penny the hen."
+  },
+  "0ch75u4f3cu": {
+   "ms": 2800,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Gus the goat. And Doug the donkey."
+  },
+  "1y7lrdnrydk": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Fluff the sheep. And Dot the duck."
+  },
+  "21i4b401gsg": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Gus the goat. And Biscuit the dog."
+  },
+  "2d11ewd9ox9": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Pickles the pig. And Gus the goat."
+  },
+  "1i7n255n9i0": {
+   "ms": 3040,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Fluff the sheep. And Penny the hen."
+  },
+  "24d83bvr50x": {
+   "ms": 3220,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Fluff the sheep. And Pickles the pig."
+  },
+  "04a7afsg3z2": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Daisy the cow. And Gus the goat."
+  },
+  "1bdpxshwqte": {
+   "ms": 3250,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Daisy the cow. And Biscuit the dog."
+  },
+  "26ve8v72uml": {
+   "ms": 3150,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Daisy the cow. And Fluff the sheep."
+  },
+  "0rgggemh5jj": {
+   "ms": 2860,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Doug the donkey. And Dot the duck."
+  },
+  "2ex2pjyvmov": {
+   "ms": 3090,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Doug the donkey. And Daisy the cow."
+  },
+  "0ooc4p2mmen": {
+   "ms": 2990,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Doug the donkey. And Gus the goat."
+  },
+  "0vn9t5pd6ww": {
+   "ms": 2960,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Biscuit the dog. And Doug the donkey."
+  },
+  "29th0z5cfu5": {
+   "ms": 3090,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Biscuit the dog. And Gus the goat."
+  },
+  "0smyfsx8qm0": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Biscuit the dog. And Penny the hen."
+  },
+  "1vjby97fkry": {
+   "ms": 3090,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Penny the hen. And Fluff the sheep."
+  },
+  "1nbwfdw43a6": {
+   "ms": 2950,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Penny the hen. And Dot the duck."
+  },
+  "1tpogvmo3u0": {
+   "ms": 3040,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Dot the duck. And Daisy the cow."
+  },
+  "1qecx0uhsyo": {
+   "ms": 3040,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Gus the goat. And Fluff the sheep."
+  },
+  "1b1ooj3cheh": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Gus the goat. And Doug the donkey."
+  },
+  "08irrmae6um": {
+   "ms": 2940,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Gus the goat. And Pickles the pig."
+  },
+  "04zu59n5pyn": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Fluff the sheep. And Penny the hen."
+  },
+  "1mqnh4j3qeo": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Fluff the sheep. And Daisy the cow."
+  },
+  "05ws26fenbw": {
+   "ms": 3190,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Pickles the pig. And Doug the donkey."
+  },
+  "0aqvpu2cb6a": {
+   "ms": 3040,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Fluff the sheep. And Gus the goat."
+  },
+  "2g1sk96a2vi": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Fluff the sheep. And Biscuit the dog."
+  },
+  "1tvp5oper9e": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Daisy the cow. And Dot the duck."
+  },
+  "0iaud0ermkd": {
+   "ms": 3200,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Daisy the cow. And Doug the donkey."
+  },
+  "13w3miai39r": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Doug the donkey. And Fluff the sheep."
+  },
+  "0q4n1svrsm4": {
+   "ms": 3070,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Doug the donkey. And Pickles the pig."
+  },
+  "03zev0rjtjr": {
+   "ms": 2880,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Biscuit the dog. And Dot the duck."
+  },
+  "2b3fs2x1wx2": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Biscuit the dog. And Daisy the cow."
+  },
+  "1eo3ba42anm": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Penny the hen. And Doug the donkey."
+  },
+  "27ua87xz0j4": {
+   "ms": 3090,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Penny the hen. And Fluff the sheep."
+  },
+  "16kdfnvmkbf": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Dot the duck. And Penny the hen."
+  },
+  "1wxebblyt4g": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Gus the goat. And Daisy the cow."
+  },
+  "1f0r9h51me1": {
+   "ms": 2950,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Gus the goat. And Dot the duck."
+  },
+  "0awtwza8v0x": {
+   "ms": 2830,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Gus the goat. And Doug the donkey."
+  },
+  "0ch8nd01phl": {
+   "ms": 2980,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Fluff the sheep. And Gus the goat."
+  },
+  "227d11wgunf": {
+   "ms": 3010,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Fluff the sheep. And Biscuit the dog."
+  },
+  "1qeurx5nwx4": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Pickles the pig. And Fluff the sheep."
+  },
+  "1wypmsidrz5": {
+   "ms": 3200,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Pickles the pig. And Penny the hen."
+  },
+  "09dkb58ymiw": {
+   "ms": 3140,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Fluff the sheep. And Daisy the cow."
+  },
+  "0jcy63raxx3": {
+   "ms": 2980,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Daisy the cow. And Dot the duck."
+  },
+  "0oz3gobq7cb": {
+   "ms": 3260,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Pickles the pig. And Biscuit the dog."
+  },
+  "247mvi5brs8": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Daisy the cow. And Fluff the sheep."
+  },
+  "0ngdtfq9zij": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Doug the donkey. And Gus the goat."
+  },
+  "0wt7hty9c5h": {
+   "ms": 3190,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Doug the donkey. And Daisy the cow."
+  },
+  "10rzh9iiu99": {
+   "ms": 3050,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Biscuit the dog. And Doug the donkey."
+  },
+  "1via6j9lbyu": {
+   "ms": 3150,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Biscuit the dog. And Pickles the pig."
+  },
+  "12cus1f1xp7": {
+   "ms": 2890,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Biscuit the dog. And Penny the hen."
+  },
+  "06957jr3a75": {
+   "ms": 3060,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Penny the hen. And Daisy the cow."
+  },
+  "1dwz146jj66": {
+   "ms": 2960,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Penny the hen. And Dot the duck."
+  },
+  "130axhkdah0": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Penny the hen. And Doug the donkey."
+  },
+  "1wylmbde3sc": {
+   "ms": 2880,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Dot the duck. And Gus the goat."
+  },
+  "0ji88m0vuca": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Gus the goat. And Penny the hen."
+  },
+  "243nknu48sq": {
+   "ms": 3170,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Gus the goat. And Pickles the pig."
+  },
+  "09zij1x797h": {
+   "ms": 2840,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Fluff the sheep. And Dot the duck."
+  },
+  "1cjx90axqnr": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Fluff the sheep. And Daisy the cow."
+  },
+  "1ndcgktt2pp": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Pickles the pig. And Doug the donkey."
+  },
+  "0hrrbw4dn3x": {
+   "ms": 3240,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Pickles the pig. And Biscuit the dog."
+  },
+  "1p0o12h1mz2": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Daisy the cow. And Fluff the sheep."
+  },
+  "1xwf9dg65cq": {
+   "ms": 3140,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Pickles the pig. And Penny the hen."
+  },
+  "1bdz478kag0": {
+   "ms": 3170,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Biscuit the dog. And Fluff the sheep."
+  },
+  "06d809e8dul": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Doug the donkey. And Dot the duck."
+  },
+  "2eor861qulq": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Doug the donkey. And Pickles the pig."
+  },
+  "1vrqf5n205o": {
+   "ms": 2940,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Biscuit the dog. And Gus the goat."
+  },
+  "25pfau25s6y": {
+   "ms": 2960,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Biscuit the dog. And Fluff the sheep."
+  },
+  "27vzkwm8hq7": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Penny the hen. And Biscuit the dog."
+  },
+  "1hqbkpcilew": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Dot the duck. And Pickles the pig."
+  },
+  "111fzlzjrgz": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Gus the goat. And Fluff the sheep."
+  },
+  "0jssrvg8kr8": {
+   "ms": 3260,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Fluff the sheep. And Pickles the pig."
+  },
+  "0lekq1cexwm": {
+   "ms": 2980,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Fluff the sheep. And Biscuit the dog."
+  },
+  "0up7330bjdj": {
+   "ms": 2980,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Pickles the pig. And Daisy the cow."
+  },
+  "1zunjpaw36n": {
+   "ms": 3080,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Pickles the pig. And Penny the hen."
+  },
+  "1w8onmpxgp9": {
+   "ms": 3000,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Daisy the cow. And Dot the duck."
+  },
+  "0hnzczhe258": {
+   "ms": 3190,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Daisy the cow. And Biscuit the dog."
+  },
+  "1vxi8wg2qd8": {
+   "ms": 3190,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Pickles the pig. And Gus the goat."
+  },
+  "1ymigzjhdbs": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Doug the donkey. And Dot the duck."
+  },
+  "1qylojki8hx": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Biscuit the dog. And Daisy the cow."
+  },
+  "0aed1r1g42m": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Doug the donkey. And Fluff the sheep."
+  },
+  "1twr50zv7sk": {
+   "ms": 2980,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Biscuit the dog. And Doug the donkey."
+  },
+  "1sh8q8rnxzj": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Biscuit the dog. And Pickles the pig."
+  },
+  "1cximza1y88": {
+   "ms": 2940,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Biscuit the dog. And Penny the hen."
+  },
+  "1zca61dlx83": {
+   "ms": 2920,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Penny the hen. And Daisy the cow."
+  },
+  "19viwi8v7rp": {
+   "ms": 2930,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Penny the hen. And Dot the duck."
+  },
+  "0fdko6hbs7k": {
+   "ms": 3040,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Penny the hen. And Doug the donkey."
+  },
+  "15kv5mso5lo": {
+   "ms": 2830,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Dot the duck. And Gus the goat."
+  },
+  "046vh051tj7": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Dot the duck. And Biscuit the dog."
+  },
+  "1hgotly7ay0": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Gus the goat. And Pickles the pig."
+  },
+  "0zfiyfiwcrn": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Fluff the sheep. And Dot the duck."
+  },
+  "0ywyrnhuzem": {
+   "ms": 3200,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Fluff the sheep. And Doug the donkey."
+  },
+  "2es6gv997jz": {
+   "ms": 2940,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Fluff the sheep. And Gus the goat."
+  },
+  "1kicxv51e5k": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Pickles the pig. And Biscuit the dog."
+  },
+  "1hemyuvz6jv": {
+   "ms": 3000,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Pickles the pig. And Fluff the sheep."
+  },
+  "0876gmd9m3p": {
+   "ms": 3190,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Daisy the cow. And Pickles the pig."
+  },
+  "2gmpa6bnfjp": {
+   "ms": 3150,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Daisy the cow. And Doug the donkey."
+  },
+  "1h3dd5g7s7t": {
+   "ms": 3150,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Doug the donkey. And Fluff the sheep."
+  },
+  "26kgmavcv3w": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Biscuit the dog. And Dot the duck."
+  },
+  "25xw95ez2q3": {
+   "ms": 3040,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Penny the hen. And Gus the goat."
+  },
+  "109ocix3jsy": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Biscuit the dog. And Fluff the sheep."
+  },
+  "1ufccuece9e": {
+   "ms": 2900,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Penny the hen. And Biscuit the dog."
+  },
+  "16mqbjmnzc7": {
+   "ms": 3040,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Penny the hen. And Pickles the pig."
+  },
+  "05rlpo94do0": {
+   "ms": 2910,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Dot the duck. And Daisy the cow."
+  },
+  "1yzgz8k8xqe": {
+   "ms": 2900,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Dot the duck. And Doug the donkey."
+  },
+  "1b97p5pt4fa": {
+   "ms": 3260,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Fluff the sheep. And Pickles the pig."
+  },
+  "22ddzahvrdl": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Fluff the sheep. And Penny the hen."
+  },
+  "150ehxjc8th": {
+   "ms": 3250,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Pickles the pig. And Daisy the cow."
+  },
+  "2dbqeekshpv": {
+   "ms": 2920,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Pickles the pig. And Dot the duck."
+  },
+  "0c89fng1lj2": {
+   "ms": 3010,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Pickles the pig. And Doug the donkey."
+  },
+  "0rb65iqfyqq": {
+   "ms": 2840,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Daisy the cow. And Dot the duck."
+  },
+  "0uf0qu0odvv": {
+   "ms": 3000,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Daisy the cow. And Biscuit the dog."
+  },
+  "1iuf4ut9wrq": {
+   "ms": 3010,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Doug the donkey. And Dot the duck."
+  },
+  "22gufvbjwpx": {
+   "ms": 3170,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Doug the donkey. And Biscuit the dog."
+  },
+  "1f2ie6l5ufb": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Doug the donkey. And Gus the goat."
+  },
+  "0q5u413p4xc": {
+   "ms": 2990,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Penny the hen. And Dot the duck."
+  },
+  "1rppkadfhwc": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Penny the hen. And Pickles the pig."
+  },
+  "1zr5mfkoh97": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Biscuit the dog. And Gus the goat."
+  },
+  "2dsk4rsum63": {
+   "ms": 2920,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Dot the duck. And Daisy the cow."
+  },
+  "1pb81b238e7": {
+   "ms": 2930,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Penny the hen. And Fluff the sheep."
+  },
+  "0rnwmwd9o6r": {
+   "ms": 2860,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Penny the hen. And Doug the donkey."
+  },
+  "1bnombs2uoe": {
+   "ms": 3050,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Dot the duck. And Pickles the pig."
+  },
+  "0ced4c24myo": {
+   "ms": 2960,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Dot the duck. And Biscuit the dog."
+  },
+  "0nlhiy8jdrr": {
+   "ms": 2950,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Gus the goat. And Penny the hen."
+  },
+  "05je4u0689q": {
+   "ms": 3250,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Fluff the sheep. And Biscuit the dog."
+  },
+  "1gsv9af82ty": {
+   "ms": 3180,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Fluff the sheep. And Gus the goat."
+  },
+  "1ynaz99d4hk": {
+   "ms": 3200,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Pickles the pig. And Penny the hen."
+  },
+  "0xo1j1l6afu": {
+   "ms": 3050,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Pickles the pig. And Fluff the sheep."
+  },
+  "0yrt3hakwcn": {
+   "ms": 2930,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Pickles the pig. And Penny the hen."
+  },
+  "047crhaanm0": {
+   "ms": 3010,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Daisy the cow. And Pickles the pig."
+  },
+  "1ewifauu6ev": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Daisy the cow. And Doug the donkey."
+  },
+  "0lo5mbydk99": {
+   "ms": 3140,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Doug the donkey. And Fluff the sheep."
+  },
+  "0qs3u1wkymb": {
+   "ms": 3060,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Doug the donkey. And Penny the hen."
+  },
+  "1zsikjlhj30": {
+   "ms": 3220,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Doug the donkey. And Pickles the pig."
+  },
+  "1y67cdsarmn": {
+   "ms": 3090,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Penny the hen. And Gus the goat."
+  },
+  "0yy53pxi6yl": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Penny the hen. And Doug the donkey."
+  },
+  "1qffmiawp4g": {
+   "ms": 2830,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Dot the duck. And Biscuit the dog."
+  },
+  "0wm2tjs4sco": {
+   "ms": 2890,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Penny the hen. And Daisy the cow."
+  },
+  "0qp2fe3w3du": {
+   "ms": 2800,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Penny the hen. And Dot the duck."
+  },
+  "1bpk4lftns1": {
+   "ms": 2860,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Dot the duck. And Doug the donkey."
+  },
+  "0z063ri7i26": {
+   "ms": 2860,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Dot the duck. And Gus the goat."
+  },
+  "0l5sgxdoqtg": {
+   "ms": 2980,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Dot the duck. And Biscuit the dog."
+  },
+  "0d901wp0pnc": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Gus the goat. And Fluff the sheep."
+  },
+  "06r3jj7dqky": {
+   "ms": 3260,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Pickles the pig. And Daisy the cow."
+  },
+  "1f8r5g2tzmx": {
+   "ms": 3170,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Pickles the pig. And Gus the goat."
+  },
+  "1ss1i4se35l": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Pickles the pig. And Doug the donkey."
+  },
+  "220z9j9popt": {
+   "ms": 2990,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Daisy the cow. And Fluff the sheep."
+  },
+  "19sgwt24dz2": {
+   "ms": 3000,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Daisy the cow. And Biscuit the dog."
+  },
+  "0nnr5mvgbqq": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Daisy the cow. And Pickles the pig."
+  },
+  "03drlt63fqy": {
+   "ms": 2980,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Doug the donkey. And Dot the duck."
+  },
+  "1re1vlsp4sd": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Doug the donkey. And Biscuit the dog."
+  },
+  "0upgk7dbswi": {
+   "ms": 3140,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Doug the donkey. And Gus the goat."
+  },
+  "01zf9muif85": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Biscuit the dog. And Penny the hen."
+  },
+  "0vvbyoi57ej": {
+   "ms": 3180,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Penny the hen. And Pickles the pig."
+  },
+  "0tomd6lpwj9": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Dot the duck. And Daisy the cow."
+  },
+  "1aaoel2kjf1": {
+   "ms": 2720,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Dot the duck. And Fluff the sheep."
+  },
+  "0eu2hk2ecgp": {
+   "ms": 2860,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Penny the hen. And Doug the donkey."
+  },
+  "24yb9z1w3u4": {
+   "ms": 2910,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Gus the goat. And Pickles the pig."
+  },
+  "12dt0n4n01e": {
+   "ms": 2960,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Dot the duck. And Biscuit the dog."
+  },
+  "164hrqullqp": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Dot the duck. And Daisy the cow."
+  },
+  "1a5b6lqeo45": {
+   "ms": 2850,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Gus the goat. And Dot the duck."
+  },
+  "1vm4dl82u13": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Gus the goat. And Doug the donkey."
+  },
+  "1hgeswxsyul": {
+   "ms": 3190,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Pickles the pig. And Penny the hen."
+  },
+  "0a6ehq9oi4h": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Pickles the pig. And Dot the duck."
+  },
+  "2d95yp4ubto": {
+   "ms": 3000,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Daisy the cow. And Doug the donkey."
+  },
+  "1ra6qdc2i20": {
+   "ms": 2890,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Daisy the cow. And Gus the goat."
+  },
+  "0dydqri56kc": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Doug the donkey. And Pickles the pig."
+  },
+  "1pu1il0qne5": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Doug the donkey. And Daisy the cow."
+  },
+  "0xplf99d2i2": {
+   "ms": 3070,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Biscuit the dog. And Doug the donkey."
+  },
+  "1c9x3ibw2ud": {
+   "ms": 2740,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Dot the duck. And Gus the goat."
+  },
+  "10salxo01xv": {
+   "ms": 2850,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Dot the duck. And Fluff the sheep."
+  },
+  "1uvpuhs6fhv": {
+   "ms": 3080,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Gus the goat. And Pickles the pig."
+  },
+  "0w8za63lzq4": {
+   "ms": 2940,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Gus the goat. And Penny the hen."
+  },
+  "0mdx9shqnpx": {
+   "ms": 3190,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Pickles the pig. And Gus the goat."
+  },
+  "1i78bc7jqwz": {
+   "ms": 3260,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Pickles the pig. And Biscuit the dog."
+  },
+  "1eq31130tfo": {
+   "ms": 2890,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Daisy the cow. And Dot the duck."
+  },
+  "225hrig6sv5": {
+   "ms": 3040,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Doug the donkey. And Fluff the sheep."
+  },
+  "292779tqm5k": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Doug the donkey. And Biscuit the dog."
+  },
+  "1frug6ckoii": {
+   "ms": 3180,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Doug the donkey. And Pickles the pig."
+  },
+  "0xme0o8tbjb": {
+   "ms": 3010,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Biscuit the dog. And Dot the duck."
+  },
+  "0l79ypy5pt2": {
+   "ms": 3050,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Dot the duck. And Fluff the sheep."
+  },
+  "1fxhb30p7wc": {
+   "ms": 2960,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Gus the goat. And Daisy the cow."
+  },
+  "0but2k8pxub": {
+   "ms": 2960,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Gus the goat. And Doug the donkey."
+  },
+  "1ztcsqh5rud": {
+   "ms": 2990,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Gus the goat. And Fluff the sheep."
+  },
+  "1bp04sw7sx2": {
+   "ms": 3150,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Fluff the sheep. And Biscuit the dog."
+  },
+  "0yh6tc3t3mk": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Pickles the pig. And Dot the duck."
+  },
+  "0akkedbyzf7": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Daisy the cow. And Gus the goat."
+  },
+  "0i3gnbz42id": {
+   "ms": 3070,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Daisy the cow. And Biscuit the dog."
+  },
+  "2bnaf19rhov": {
+   "ms": 2920,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Doug the donkey. And Dot the duck."
+  },
+  "1r2npryxv4r": {
+   "ms": 3070,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Doug the donkey. And Daisy the cow."
+  },
+  "07se50ski9a": {
+   "ms": 3180,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Biscuit the dog. And Doug the donkey."
+  },
+  "22qc7xby7x5": {
+   "ms": 3200,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Biscuit the dog. And Fluff the sheep."
+  },
+  "1jl31gl5b9a": {
+   "ms": 3040,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Dot the duck. And Fluff the sheep."
+  },
+  "0ac37ocujx2": {
+   "ms": 2910,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Gus the goat. And Biscuit the dog."
+  },
+  "0545xjes3uc": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Gus the goat. And Penny the hen."
+  },
+  "0h3vqd3jea7": {
+   "ms": 2940,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Fluff the sheep. And Dot the duck."
+  },
+  "1wbxpyuqfdd": {
+   "ms": 3170,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Daisy the cow. And Pickles the pig."
+  },
+  "0mv587sv3sw": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Doug the donkey. And Biscuit the dog."
+  },
+  "0tf2adfkfuc": {
+   "ms": 3040,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Biscuit the dog. And Dot the duck."
+  },
+  "29wgkwgnhi2": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Penny the hen. And Gus the goat."
+  },
+  "0jjfj1pvmxe": {
+   "ms": 3080,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Fluff the sheep. And Biscuit the dog."
+  },
+  "1632bypf8qw": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Fluff the sheep. And Pickles the pig."
+  },
+  "02pz5ddkez7": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Fluff the sheep. And Dot the duck."
+  },
+  "27t4drtrjjy": {
+   "ms": 3150,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Pickles the pig. And Doug the donkey."
+  },
+  "06hq8fsw1fr": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Daisy the cow. And Penny the hen."
+  },
+  "1hdtooe8yq6": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Doug the donkey. And Daisy the cow."
+  },
+  "1cx7pqzis1l": {
+   "ms": 2960,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Doug the donkey. And Gus the goat."
+  },
+  "11a8vzy4jln": {
+   "ms": 3070,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Biscuit the dog. And Penny the hen."
+  },
+  "0du55ftrgn3": {
+   "ms": 3150,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Biscuit the dog. And Pickles the pig."
+  },
+  "11strong2dy": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Penny the hen. And Pickles the pig."
+  },
+  "14pkdzsh5y1": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Gus the goat. And Biscuit the dog."
+  },
+  "0s11w1zj6eq": {
+   "ms": 2880,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Gus the goat. And Biscuit the dog."
+  },
+  "23jsvcmdwww": {
+   "ms": 3010,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Fluff the sheep. And Daisy the cow."
+  },
+  "2974jkwc4p8": {
+   "ms": 3070,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Fluff the sheep. And Doug the donkey."
+  },
+  "0r6foqq1w82": {
+   "ms": 3080,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Pickles the pig. And Dot the duck."
+  },
+  "09kibht4jej": {
+   "ms": 3080,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Daisy the cow. And Gus the goat."
+  },
+  "18ox68rtvpq": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Biscuit the dog. And Daisy the cow."
+  },
+  "1tlca9s6gyh": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Penny the hen. And Biscuit the dog."
+  },
+  "0bw021wfnw2": {
+   "ms": 2980,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Gus the goat. And Dot the duck."
+  },
+  "2981debxvst": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Fluff the sheep. And Pickles the pig."
+  },
+  "1ve3aiowrke": {
+   "ms": 3240,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Pickles the pig. And Daisy the cow."
+  },
+  "0cfcsiz9vz0": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Daisy the cow. And Penny the hen."
+  },
+  "1g2li383ai6": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Doug the donkey. And Biscuit the dog."
+  },
+  "2emsg0e2m6t": {
+   "ms": 3010,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Penny the hen. And Gus the goat."
+  },
+  "0m0zu2bxqlp": {
+   "ms": 3260,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Fluff the sheep. And Daisy the cow."
+  },
+  "2bn41wpuhlk": {
+   "ms": 2940,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Fluff the sheep. And Doug the donkey."
+  },
+  "109nl2tnfn3": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Pickles the pig. And Biscuit the dog."
+  },
+  "1xvj5dmu7x4": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Daisy the cow. And Penny the hen."
+  },
+  "0jv99kzb4wg": {
+   "ms": 3240,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Doug the donkey. And Pickles the pig."
+  },
+  "06e7xi0nrh7": {
+   "ms": 3040,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Biscuit the dog. And Daisy the cow."
+  },
+  "0sw8huiu1b7": {
+   "ms": 2830,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Dot the duck. And Penny the hen."
+  },
+  "1ttkakljujl": {
+   "ms": 3000,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Pickles the pig. And Dot the duck."
+  },
+  "055r2d6r9ft": {
+   "ms": 3180,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Daisy the cow. And Biscuit the dog."
+  },
+  "1dov7uncmli": {
+   "ms": 3070,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Daisy the cow. And Gus the goat."
+  },
+  "0ve6o979uat": {
+   "ms": 3090,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Biscuit the dog. And Penny the hen."
+  },
+  "2fezbmz7m7s": {
+   "ms": 2920,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Biscuit the dog. And Dot the duck."
+  },
+  "01faxhct4tn": {
+   "ms": 2990,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Biscuit the dog. And Daisy the cow."
+  },
+  "1r3xhgv3tc0": {
+   "ms": 2870,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Penny the hen. And Gus the goat."
+  },
+  "066p62srezq": {
+   "ms": 2980,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Penny the hen. And Gus the goat."
+  },
+  "0yoyrtf4czh": {
+   "ms": 2840,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Dot the duck. And Fluff the sheep."
+  },
+  "1pdzbx6k1jt": {
+   "ms": 3280,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Fluff the sheep. And Daisy the cow."
+  },
+  "0gzxkgrsi4w": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Fluff the sheep. And Gus the goat."
+  },
+  "04cjz6m50t4": {
+   "ms": 2910,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Daisy the cow. And Penny the hen."
+  },
+  "0r73tgai2rp": {
+   "ms": 3080,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Doug the donkey. And Penny the hen."
+  },
+  "20wns3720p3": {
+   "ms": 3000,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Biscuit the dog. And Fluff the sheep."
+  },
+  "1j6e777gb3p": {
+   "ms": 2920,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Penny the hen. And Pickles the pig."
+  },
+  "0lbihv3bf45": {
+   "ms": 2910,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Dot the duck. And Doug the donkey."
+  },
+  "06m3p59bgzf": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Fluff the sheep. And Penny the hen."
+  },
+  "15c1yukpi58": {
+   "ms": 3000,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Pickles the pig. And Gus the goat."
+  },
+  "1qtf39wlzgb": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Daisy the cow. And Fluff the sheep."
+  },
+  "0g70dlsm06d": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Daisy the cow. And Penny the hen."
+  },
+  "0tlng4iu1y8": {
+   "ms": 3000,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Penny the hen. And Dot the duck."
+  },
+  "1uqsvoqao08": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Penny the hen. And Daisy the cow."
+  },
+  "03st1kcnviu": {
+   "ms": 2810,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Dot the duck. And Penny the hen."
+  },
+  "0yxjd010caz": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Gus the goat. And Doug the donkey."
+  },
+  "0xk58g55vir": {
+   "ms": 2890,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Gus the goat. And Dot the duck."
+  },
+  "125oqq5c64i": {
+   "ms": 3220,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Pickles the pig. And Fluff the sheep."
+  },
+  "20kzkf2hhsh": {
+   "ms": 3080,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Daisy the cow. And Pickles the pig."
+  },
+  "23vl92skhdy": {
+   "ms": 2950,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Daisy the cow. And Doug the donkey."
+  },
+  "040ej3ekp1w": {
+   "ms": 3060,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Doug the donkey. And Penny the hen."
+  },
+  "0e53i15is6z": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Penny the hen. And Biscuit the dog."
+  },
+  "0dcoxh3bu33": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Penny the hen. And Fluff the sheep."
+  },
+  "1tium3tqjt6": {
+   "ms": 2910,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Dot the duck. And Pickles the pig."
+  },
+  "0yygd3bgys0": {
+   "ms": 2890,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Dot the duck. And Doug the donkey."
+  },
+  "1rzf9sto4lq": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Gus the goat. And Pickles the pig."
+  },
+  "272ag6sag54": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Daisy the cow. And Penny the hen."
+  },
+  "0erpwyp84q1": {
+   "ms": 3060,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Doug the donkey. And Gus the goat."
+  },
+  "2bucf163fnb": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Biscuit the dog. And Fluff the sheep."
+  },
+  "0gfcaxlfdyy": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Penny the hen. And Daisy the cow."
+  },
+  "1joiinvn6y6": {
+   "ms": 3080,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Dot the duck. And Doug the donkey."
+  },
+  "01zmzspdzwa": {
+   "ms": 2920,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Dot the duck. And Daisy the cow."
+  },
+  "1l3h4gc4uke": {
+   "ms": 2810,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Dot the duck. And Penny the hen."
+  },
+  "116urausgg8": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Gus the goat. And Biscuit the dog."
+  },
+  "2fe3f76nhrq": {
+   "ms": 3060,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Fluff the sheep. And Gus the goat."
+  },
+  "09f062z4j1m": {
+   "ms": 2960,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Daisy the cow. And Gus the goat."
+  },
+  "1ykb3eixdgi": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Doug the donkey. And Daisy the cow."
+  },
+  "2bvu9qczg5u": {
+   "ms": 2980,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Dot the duck. And Gus the goat."
+  },
+  "1xmxrxv44m1": {
+   "ms": 2900,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Gus the goat. And Fluff the sheep."
+  },
+  "0eluig41vvg": {
+   "ms": 3010,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Gus the goat. And Daisy the cow."
+  },
+  "2bq49y3su7e": {
+   "ms": 3110,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Fluff the sheep. And Doug the donkey."
+  },
+  "0i94is4nb5b": {
+   "ms": 3280,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Pickles the pig. And Fluff the sheep."
+  },
+  "1sm9aae2sd3": {
+   "ms": 3050,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Doug the donkey. And Fluff the sheep."
+  },
+  "1y0r8rbvygh": {
+   "ms": 2990,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Doug the donkey. And Penny the hen."
+  },
+  "2g3bq1h9flz": {
+   "ms": 3200,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Biscuit the dog. And Pickles the pig."
+  },
+  "1h1cuhq70k6": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Dot the duck. And Pickles the pig."
+  },
+  "08g8d1aj1rl": {
+   "ms": 2710,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Gus the goat. And Dot the duck."
+  },
+  "12fgmostz74": {
+   "ms": 3090,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Fluff the sheep. And Penny the hen."
+  },
+  "1op2lqc211t": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Biscuit the dog. And Doug the donkey."
+  },
+  "0gwnewkq1td": {
+   "ms": 3070,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Penny the hen. And Biscuit the dog."
+  },
+  "1mkdhyd6jox": {
+   "ms": 2990,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Dot the duck. And Gus the goat."
+  },
+  "287k7sst43y": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Fluff the sheep. And Penny the hen."
+  },
+  "0hvmhe65e21": {
+   "ms": 3300,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Daisy the cow. And Pickles the pig."
+  },
+  "0l8au9kk7ar": {
+   "ms": 2990,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Doug the donkey. And Penny the hen."
+  },
+  "1z293h7cuwx": {
+   "ms": 3050,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Biscuit the dog. And Dot the duck."
+  },
+  "1ovscecmavd": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Gus the goat. And Daisy the cow."
+  },
+  "2823fw4ambb": {
+   "ms": 2850,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Gus the goat. And Fluff the sheep."
+  },
+  "1lhvf8f2ay4": {
+   "ms": 3090,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Pickles the pig. And Dot the duck."
+  },
+  "0ruwjfn0tmy": {
+   "ms": 3060,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Penny the hen. And Daisy the cow."
+  },
+  "0e00n0q7ziw": {
+   "ms": 3050,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Gus the goat. And Penny the hen."
+  },
+  "24b641aj2j0": {
+   "ms": 3100,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Penny the hen. And Pickles the pig."
+  },
+  "12qwt22tfgb": {
+   "ms": 3030,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Fluff the sheep. And Pickles the pig."
+  },
+  "14rjf7kzblu": {
+   "ms": 3070,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Biscuit the dog. And Gus the goat."
+  },
+  "0o3wj2evst9": {
+   "ms": 3160,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Doug the donkey. And Penny the hen."
+  },
+  "0tveeda9hdp": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Penny the hen. And Fluff the sheep."
+  },
+  "2c9yg2xmizx": {
+   "ms": 3070,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Biscuit the dog. And Pickles the pig."
+  },
+  "1sge1dbmxhu": {
+   "ms": 2940,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Daisy the cow. Dot the duck. And Fluff the sheep."
+  },
+  "16jm2b1mpec": {
+   "ms": 3090,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Fluff the sheep. And Dot the duck."
+  },
+  "0sxwatr3cgl": {
+   "ms": 2960,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Fluff the sheep. And Doug the donkey."
+  },
+  "0tf743yq0yl": {
+   "ms": 3130,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Pickles the pig. And Daisy the cow."
+  },
+  "27wrrpp7lu8": {
+   "ms": 3250,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Doug the donkey. Biscuit the dog. And Pickles the pig."
+  },
+  "0581zuael3d": {
+   "ms": 2930,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Penny the hen. And Biscuit the dog."
+  },
+  "0g2s1uoowgs": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Pickles the pig. And Daisy the cow."
+  },
+  "1qxaqppbbdj": {
+   "ms": 2930,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Penny the hen. And Fluff the sheep."
+  },
+  "1u42enjbncw": {
+   "ms": 3080,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Pickles the pig. And Biscuit the dog."
+  },
+  "1rhqke4b7zf": {
+   "ms": 3020,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Gus the goat. And Biscuit the dog."
+  },
+  "0xw4siwil6o": {
+   "ms": 3300,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Pickles the pig. And Doug the donkey."
+  },
+  "1k2ssknk0wb": {
+   "ms": 2940,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Daisy the cow. And Fluff the sheep."
+  },
+  "0hcvbemv4t5": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Doug the donkey. And Biscuit the dog."
+  },
+  "1d6u376dltf": {
+   "ms": 2760,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Dot the duck. And Doug the donkey."
+  },
+  "1ixnrg7lwqw": {
+   "ms": 2970,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Gus the goat. Dot the duck. And Pickles the pig."
+  },
+  "0ked1f4sp2p": {
+   "ms": 2850,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Dot the duck. And Penny the hen."
+  },
+  "0lb5tyu2hmo": {
+   "ms": 3070,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Gus the goat. And Daisy the cow."
+  },
+  "2bnk3cutf0c": {
+   "ms": 2930,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Dot the duck. Daisy the cow. And Doug the donkey."
+  },
+  "0tntpjph66g": {
+   "ms": 2830,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Fluff the sheep. Gus the goat. And Dot the duck."
+  },
+  "1moy5ao1y3p": {
+   "ms": 3120,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Biscuit the dog. And Gus the goat."
+  },
+  "182esh4424e": {
+   "ms": 3140,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Pickles the pig. Fluff the sheep. And Doug the donkey."
+  },
+  "13m2m88iiuk": {
+   "ms": 3080,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Biscuit the dog. Daisy the cow. And Dot the duck."
+  },
+  "12hd8y5kbbv": {
+   "ms": 2990,
+   "words": 10,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "Penny the hen. Pickles the pig. And Gus the goat."
+  },
+  "19aofsy37jw": {
+   "ms": 1420,
+   "words": 3,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "Very, very quiet."
+  },
+  "25f59nfcep3": {
+   "ms": 5890,
+   "words": 19,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "Everybody found a cosy spot in the soft grass. (You can move them, if they want a different spot.)"
+  },
+  "0opn4m48b7f": {
+   "ms": 2490,
+   "words": 8,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "They shut their eyes. The pond went quiet."
+  },
+  "1e3ew50sih6": {
+   "ms": 5760,
+   "words": 19,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "Everybody found a cosy spot in the soft snow. (You can move them, if they want a different spot.)"
+  },
+  "1w4nfxw8pkz": {
+   "ms": 2520,
+   "words": 8,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "They shut their eyes. The snow went quiet."
+  },
+  "0kwbh91tme9": {
+   "ms": 5760,
+   "words": 19,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "Everybody found a cosy spot in the soft sand. (You can move them, if they want a different spot.)"
+  },
+  "1ruozwyttxr": {
+   "ms": 2870,
+   "words": 9,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "They shut their eyes. Even the waves went quiet."
+  },
+  "0qm05a31eod": {
+   "ms": 5900,
+   "words": 19,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "Everybody found a cosy spot on the soft moss. (You can move them, if they want a different spot.)"
+  },
+  "1h52mtp09kc": {
+   "ms": 2440,
+   "words": 8,
+   "screen": "1·1·4",
+   "kind": "line",
+   "text": "They shut their eyes. The woods went quiet."
+  },
+  "0ysoce9ng8p": {
+   "ms": 2180,
+   "words": 8,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "Then, out of the quiet, came a noise."
+  },
+  "05sejmp9mth": {
+   "ms": 1680,
+   "words": 2,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "MOOO-zzz… MOOO-zzz…"
+  },
+  "08m6gnht10w": {
+   "ms": 2240,
+   "words": 6,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "It was Daisy. Daisy was snoring!"
+  },
+  "1rpfng83auo": {
+   "ms": 1640,
+   "words": 6,
+   "screen": "1·2·1",
+   "kind": "ask",
+   "text": "How can we stop the snoring?"
+  },
+  "1l7prcvv5qa": {
+   "ms": 1140,
+   "words": 2,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "OINK-shoo… OINK-shoo…"
+  },
+  "0pr9scffm0x": {
+   "ms": 2230,
+   "words": 6,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "It was Pickles. Pickles was snoring!"
+  },
+  "1ce57soa5xv": {
+   "ms": 1800,
+   "words": 2,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "HEE-HAW-zzz… HEE-HAW-zzz…"
+  },
+  "0w8ds1p1qqb": {
+   "ms": 1970,
+   "words": 6,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "It was Doug. Doug was snoring!"
+  },
+  "0v4tpyai1nl": {
+   "ms": 1610,
+   "words": 2,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "WOOF-zzz… WOOF-zzz…"
+  },
+  "00lwiysvxdd": {
+   "ms": 2200,
+   "words": 6,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "It was Biscuit. Biscuit was snoring!"
+  },
+  "1fothphppyt": {
+   "ms": 1520,
+   "words": 2,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "CLUCK-zzz… CLUCK-zzz…"
+  },
+  "0mmeoi0av5s": {
+   "ms": 2040,
+   "words": 6,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "It was Penny. Penny was snoring!"
+  },
+  "0jv6ejveo6e": {
+   "ms": 1530,
+   "words": 2,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "QUACK-zzz… QUACK-zzz…"
+  },
+  "1z4xh6i71y2": {
+   "ms": 1850,
+   "words": 6,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "It was Dot. Dot was snoring!"
+  },
+  "113se1hztk2": {
+   "ms": 1540,
+   "words": 2,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "MEHHH-zzz… MEHHH-zzz…"
+  },
+  "1h8sdcktb8k": {
+   "ms": 1940,
+   "words": 6,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "It was Gus. Gus was snoring!"
+  },
+  "05g5r87zktu": {
+   "ms": 1660,
+   "words": 2,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "BAAA-zzz… BAAA-zzz…"
+  },
+  "1pty93gdu29": {
+   "ms": 2010,
+   "words": 6,
+   "screen": "1·2·1",
+   "kind": "line",
+   "text": "It was Fluff. Fluff was snoring!"
+  },
+  "1iti1ac7zm4": {
+   "ms": 5700,
+   "words": 13,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gently, gently, everybody rolled Daisy over. “Mmf,” said Daisy, and the snoring stopped."
+  },
+  "1sh7bt6yclp": {
+   "ms": 2000,
+   "words": 6,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Quiet again. But not for long."
+  },
+  "06bx72p1vtu": {
+   "ms": 1430,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "HIC! Oink! HIC! Oink!"
+  },
+  "10z8c2fzml6": {
+   "ms": 1440,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Pickles had the hiccups!"
+  },
+  "1j7214lahfa": {
+   "ms": 1610,
+   "words": 6,
+   "screen": "1·2·2",
+   "kind": "ask",
+   "text": "How can we stop the hiccups?"
+  },
+  "0vat4c1lwup": {
+   "ms": 5220,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Daisy put a soft pillow on Pickles’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "2864t55vzrh": {
+   "ms": 1360,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "HIC! Woof! HIC! Woof!"
+  },
+  "1yapo5wo9cj": {
+   "ms": 1440,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Biscuit had the hiccups!"
+  },
+  "0xfry6pm9al": {
+   "ms": 4850,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gus put a soft pillow on Daisy’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0iyuaale88q": {
+   "ms": 5450,
+   "words": 15,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Everybody leaned in and whispered, “Shhhh.” Doug smiled in a dream, and the snoring stopped."
+  },
+  "11k8ners7rf": {
+   "ms": 1450,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "HIC! Quack! HIC! Quack!"
+  },
+  "1m02t57y60n": {
+   "ms": 1330,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Dot had the hiccups!"
+  },
+  "1ayjhcix9kp": {
+   "ms": 5540,
+   "words": 15,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Everybody leaned in and whispered, “Shhhh.” Biscuit smiled in a dream, and the snoring stopped."
+  },
+  "0bfp1zq4hhq": {
+   "ms": 5630,
+   "words": 13,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gently, gently, everybody rolled Penny over. “Mmf,” said Penny, and the snoring stopped."
+  },
+  "1isesifio65": {
+   "ms": 1280,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "HIC! Meh! HIC! Meh!"
+  },
+  "1fenbwihbxc": {
+   "ms": 1330,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gus had the hiccups!"
+  },
+  "09jv79twpgd": {
+   "ms": 5460,
+   "words": 13,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gently, gently, everybody rolled Dot over. “Mmf,” said Dot, and the snoring stopped."
+  },
+  "17nh18kngtj": {
+   "ms": 4750,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Dot put a soft pillow on Gus’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0fbuwnvzm4k": {
+   "ms": 1350,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "HIC! Baa! HIC! Baa!"
+  },
+  "1rqmdv5uyfm": {
+   "ms": 1350,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Fluff had the hiccups!"
+  },
+  "2aiyfa8as9y": {
+   "ms": 4980,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Biscuit put a soft pillow on Fluff’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1d1eeg12ilo": {
+   "ms": 5550,
+   "words": 15,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Everybody leaned in and whispered, “Shhhh.” Fluff smiled in a dream, and the snoring stopped."
+  },
+  "294smhqsqqq": {
+   "ms": 5450,
+   "words": 15,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Everybody leaned in and whispered, “Shhhh.” Pickles smiled in a dream, and the snoring stopped."
+  },
+  "2arh1ob4tpo": {
+   "ms": 5470,
+   "words": 15,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Everybody leaned in and whispered, “Shhhh.” Daisy smiled in a dream, and the snoring stopped."
+  },
+  "100nxcte67s": {
+   "ms": 5460,
+   "words": 13,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gently, gently, everybody rolled Doug over. “Mmf,” said Doug, and the snoring stopped."
+  },
+  "1u39t7gfphr": {
+   "ms": 1350,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "HIC! Moo! HIC! Moo!"
+  },
+  "0oavqig9dvh": {
+   "ms": 1420,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Daisy had the hiccups!"
+  },
+  "2d1ao5smztc": {
+   "ms": 5810,
+   "words": 13,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gently, gently, everybody rolled Biscuit over. “Mmf,” said Biscuit, and the snoring stopped."
+  },
+  "1b4xx237b6y": {
+   "ms": 4800,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Dot put a soft pillow on Penny’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1qkgl0zamsy": {
+   "ms": 1570,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "HIC! Hee-haw! HIC! Hee-haw!"
+  },
+  "1dyf1xwt4kr": {
+   "ms": 1340,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Doug had the hiccups!"
+  },
+  "1qdy9ydv83k": {
+   "ms": 4800,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Daisy put a soft pillow on Dot’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "21fw3qhmd6i": {
+   "ms": 4730,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gus put a soft pillow on Dot’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1v3mc4ed4zt": {
+   "ms": 5400,
+   "words": 15,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Everybody leaned in and whispered, “Shhhh.” Gus smiled in a dream, and the snoring stopped."
+  },
+  "28gqw227ic3": {
+   "ms": 5880,
+   "words": 13,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gently, gently, everybody rolled Pickles over. “Mmf,” said Pickles, and the snoring stopped."
+  },
+  "1lgmqftntqc": {
+   "ms": 1480,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "HIC! Cluck! HIC! Cluck!"
+  },
+  "1u8zoc2d8g2": {
+   "ms": 1350,
+   "words": 4,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Penny had the hiccups!"
+  },
+  "0qe54d9brpx": {
+   "ms": 4850,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Daisy put a soft pillow on Doug’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "27yhept6b1b": {
+   "ms": 4910,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Fluff put a soft pillow on Biscuit’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1ihqvhp5hdb": {
+   "ms": 4880,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Doug put a soft pillow on Biscuit’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1n7xh1ljhjz": {
+   "ms": 5410,
+   "words": 15,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Everybody leaned in and whispered, “Shhhh.” Penny smiled in a dream, and the snoring stopped."
+  },
+  "12c0jj8tt5h": {
+   "ms": 5390,
+   "words": 15,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Everybody leaned in and whispered, “Shhhh.” Dot smiled in a dream, and the snoring stopped."
+  },
+  "1q3g2i5kfka": {
+   "ms": 5550,
+   "words": 13,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gently, gently, everybody rolled Gus over. “Mmf,” said Gus, and the snoring stopped."
+  },
+  "1lctwnk2b2d": {
+   "ms": 5600,
+   "words": 13,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gently, gently, everybody rolled Fluff over. “Mmf,” said Fluff, and the snoring stopped."
+  },
+  "1z4hkkcaiek": {
+   "ms": 5060,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Biscuit put a soft pillow on Daisy’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "2653mpdbuid": {
+   "ms": 4910,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Fluff put a soft pillow on Daisy’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "2dpyocbpzes": {
+   "ms": 4650,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Dot put a soft pillow on Doug’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "12gjtstps6r": {
+   "ms": 5000,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Daisy put a soft pillow on Fluff’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1foyzsn64ed": {
+   "ms": 4820,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gus put a soft pillow on Fluff’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0fd2mfm72s5": {
+   "ms": 5080,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Doug put a soft pillow on Pickles’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1gbwn3b4jlw": {
+   "ms": 4820,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Biscuit put a soft pillow on Dot’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "2dsmuxci9lf": {
+   "ms": 4780,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Fluff put a soft pillow on Gus’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0g74p5pueu9": {
+   "ms": 5020,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Daisy put a soft pillow on Biscuit’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0uewc33ttlr": {
+   "ms": 4830,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Fluff put a soft pillow on Penny’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "08ldz4azt29": {
+   "ms": 4710,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Doug put a soft pillow on Dot’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0wrp0ywmd8t": {
+   "ms": 4770,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Penny put a soft pillow on Doug’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0htwglijss9": {
+   "ms": 5020,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Pickles put a soft pillow on Biscuit’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "00n83jqjo7t": {
+   "ms": 5080,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Fluff put a soft pillow on Pickles’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "2gohstm3eak": {
+   "ms": 4950,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Penny put a soft pillow on Daisy’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "02v7r8x0g91": {
+   "ms": 4810,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Biscuit put a soft pillow on Doug’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0go0r3lnm3j": {
+   "ms": 4870,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Penny put a soft pillow on Gus’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0zksfm81md3": {
+   "ms": 4780,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Doug put a soft pillow on Gus’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "28hue37225k": {
+   "ms": 4860,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Doug put a soft pillow on Penny’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "04zfts8pynt": {
+   "ms": 5040,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Pickles put a soft pillow on Penny’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "00ejxtiwtk8": {
+   "ms": 4820,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Pickles put a soft pillow on Doug’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1ns73hjagsx": {
+   "ms": 4770,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Dot put a soft pillow on Fluff’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "12iiij48y16": {
+   "ms": 4960,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Pickles put a soft pillow on Gus’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "02rn1st4krs": {
+   "ms": 4850,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gus put a soft pillow on Penny’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0dea8464pct": {
+   "ms": 4710,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gus put a soft pillow on Doug’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1xm9s3jbapj": {
+   "ms": 4830,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Doug put a soft pillow on Fluff’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "2dbd96zp0jo": {
+   "ms": 5100,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Penny put a soft pillow on Pickles’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1kcg0vqp822": {
+   "ms": 4820,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Pickles put a soft pillow on Dot’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "09zwb2bbuin": {
+   "ms": 4700,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Fluff put a soft pillow on Doug’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "16f9y6d5d4j": {
+   "ms": 4920,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Penny put a soft pillow on Biscuit’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1kezniqzla3": {
+   "ms": 5160,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Biscuit put a soft pillow on Pickles’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "2dbvqk72mex": {
+   "ms": 4990,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Pickles put a soft pillow on Daisy’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0fwdvf53ncm": {
+   "ms": 4920,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Daisy put a soft pillow on Gus’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "08hcvutauzz": {
+   "ms": 4920,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Penny put a soft pillow on Fluff’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1nmwpoxejt7": {
+   "ms": 4830,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Dot put a soft pillow on Daisy’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1h0sqvhan1w": {
+   "ms": 4960,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Pickles put a soft pillow on Fluff’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "132kbwl5s63": {
+   "ms": 5010,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Biscuit put a soft pillow on Penny’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1t4kpej1uaf": {
+   "ms": 4730,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Penny put a soft pillow on Dot’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "11w05za8fgk": {
+   "ms": 4810,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Dot put a soft pillow on Biscuit’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "02eut1ixc0k": {
+   "ms": 4860,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gus put a soft pillow on Biscuit’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1orqff8bsul": {
+   "ms": 4870,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Doug put a soft pillow on Daisy’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "04oznmk75df": {
+   "ms": 4910,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Biscuit put a soft pillow on Gus’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1ejej0wb43t": {
+   "ms": 4930,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Dot put a soft pillow on Pickles’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "0rxpzgaltqw": {
+   "ms": 5000,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Daisy put a soft pillow on Penny’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "1a9xtbf34cu": {
+   "ms": 4690,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Fluff put a soft pillow on Dot’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "2be58uwyf6t": {
+   "ms": 5080,
+   "words": 14,
+   "screen": "1·2·2",
+   "kind": "line",
+   "text": "Gus put a soft pillow on Pickles’s nose. The snoring went “mmmf”, and stopped."
+  },
+  "058m23llx3m": {
+   "ms": 5310,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "“BOO!” shouted everybody at once. Pickles jumped so high that the hiccups fell right out."
+  },
+  "21vqazsu17s": {
+   "ms": 1690,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Now only Fluff was awake."
+  },
+  "255p0z3xpql": {
+   "ms": 3810,
+   "words": 12,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "It’s very dark,” said Fluff in a small voice. “I can’t sleep."
+  },
+  "1fvirbs926b": {
+   "ms": 1410,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "ask",
+   "text": "What will help Fluff sleep?"
+  },
+  "1rp0mdhbwo3": {
+   "ms": 5380,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Biscuit drank a whole bucket of water. Glug, glug, glug! And the hiccups were gone."
+  },
+  "0gekw4zkivg": {
+   "ms": 1730,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Now only Daisy was awake."
+  },
+  "2deqkno7hir": {
+   "ms": 3880,
+   "words": 12,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "It’s very dark,” said Daisy in a small voice. “I can’t sleep."
+  },
+  "02sa5flkbn0": {
+   "ms": 1510,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "ask",
+   "text": "What will help Daisy sleep?"
+  },
+  "1654xvd8h5z": {
+   "ms": 5360,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "“BOO!” shouted everybody at once. Biscuit jumped so high that the hiccups fell right out."
+  },
+  "0nykpscrct4": {
+   "ms": 1630,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Now only Gus was awake."
+  },
+  "18055eyxpow": {
+   "ms": 3780,
+   "words": 12,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "It’s very dark,” said Gus in a small voice. “I can’t sleep."
+  },
+  "17v69iqzemx": {
+   "ms": 1380,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "ask",
+   "text": "What will help Gus sleep?"
+  },
+  "21jisqm9s0y": {
+   "ms": 5040,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Dot drank a whole bucket of water. Glug, glug, glug! And the hiccups were gone."
+  },
+  "06meuw97muk": {
+   "ms": 1770,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Now only Biscuit was awake."
+  },
+  "1exqzxe10oi": {
+   "ms": 3900,
+   "words": 12,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "It’s very dark,” said Biscuit in a small voice. “I can’t sleep."
+  },
+  "24ikyr7kn29": {
+   "ms": 1510,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "ask",
+   "text": "What will help Biscuit sleep?"
+  },
+  "0i4uekf9ag6": {
+   "ms": 5040,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "“BOO!” shouted everybody at once. Dot jumped so high that the hiccups fell right out."
+  },
+  "0eeohjoae45": {
+   "ms": 1750,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Now only Pickles was awake."
+  },
+  "0gyfre27u19": {
+   "ms": 3890,
+   "words": 12,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "It’s very dark,” said Pickles in a small voice. “I can’t sleep."
+  },
+  "1s3h9hy2taa": {
+   "ms": 1480,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "ask",
+   "text": "What will help Pickles sleep?"
+  },
+  "0jzqsnykc8n": {
+   "ms": 1670,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Now only Penny was awake."
+  },
+  "12n7b99gjot": {
+   "ms": 3840,
+   "words": 12,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "It’s very dark,” said Penny in a small voice. “I can’t sleep."
+  },
+  "03p6qdc0drr": {
+   "ms": 1430,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "ask",
+   "text": "What will help Penny sleep?"
+  },
+  "1pebdgbtwo0": {
+   "ms": 5220,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "“BOO!” shouted everybody at once. Gus jumped so high that the hiccups fell right out."
+  },
+  "04upatokl4f": {
+   "ms": 4400,
+   "words": 14,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Gus held a big breath and counted to ten. Puff! The hiccups were gone."
+  },
+  "1bq6qiu3zw3": {
+   "ms": 1650,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Now only Doug was awake."
+  },
+  "14bqdgpp8q3": {
+   "ms": 3800,
+   "words": 12,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "It’s very dark,” said Doug in a small voice. “I can’t sleep."
+  },
+  "1vuzr66imac": {
+   "ms": 1340,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "ask",
+   "text": "What will help Doug sleep?"
+  },
+  "0n3n1e2w1vi": {
+   "ms": 4400,
+   "words": 14,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Fluff held a big breath and counted to ten. Puff! The hiccups were gone."
+  },
+  "06ygtj4op3g": {
+   "ms": 1650,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Now only Dot was awake."
+  },
+  "1d4oges5np7": {
+   "ms": 3800,
+   "words": 12,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "It’s very dark,” said Dot in a small voice. “I can’t sleep."
+  },
+  "08rvsus3wsh": {
+   "ms": 1370,
+   "words": 5,
+   "screen": "1·3·1",
+   "kind": "ask",
+   "text": "What will help Dot sleep?"
+  },
+  "2bcxkg6bjev": {
+   "ms": 4500,
+   "words": 14,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Pickles held a big breath and counted to ten. Puff! The hiccups were gone."
+  },
+  "27xvv9k447u": {
+   "ms": 5220,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "“BOO!” shouted everybody at once. Fluff jumped so high that the hiccups fell right out."
+  },
+  "24vj28hp1x1": {
+   "ms": 5230,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "“BOO!” shouted everybody at once. Daisy jumped so high that the hiccups fell right out."
+  },
+  "23q100ao0ow": {
+   "ms": 4560,
+   "words": 14,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Daisy held a big breath and counted to ten. Puff! The hiccups were gone."
+  },
+  "12axapb7nhv": {
+   "ms": 4400,
+   "words": 14,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Doug held a big breath and counted to ten. Puff! The hiccups were gone."
+  },
+  "0i6z7gkctoq": {
+   "ms": 5100,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Doug drank a whole bucket of water. Glug, glug, glug! And the hiccups were gone."
+  },
+  "1kp3xjiknzm": {
+   "ms": 4540,
+   "words": 14,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Biscuit held a big breath and counted to ten. Puff! The hiccups were gone."
+  },
+  "070x6ueyyrx": {
+   "ms": 4410,
+   "words": 14,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Penny held a big breath and counted to ten. Puff! The hiccups were gone."
+  },
+  "1zvp9761zf7": {
+   "ms": 5170,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Penny drank a whole bucket of water. Glug, glug, glug! And the hiccups were gone."
+  },
+  "1mgbn0s0jx9": {
+   "ms": 4410,
+   "words": 14,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Dot held a big breath and counted to ten. Puff! The hiccups were gone."
+  },
+  "1uj83jq1jbd": {
+   "ms": 5040,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Gus drank a whole bucket of water. Glug, glug, glug! And the hiccups were gone."
+  },
+  "1icmln9l2nj": {
+   "ms": 5150,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Fluff drank a whole bucket of water. Glug, glug, glug! And the hiccups were gone."
+  },
+  "20vtp9unj8w": {
+   "ms": 5380,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Pickles drank a whole bucket of water. Glug, glug, glug! And the hiccups were gone."
+  },
+  "1fkeq53e40k": {
+   "ms": 5110,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "“BOO!” shouted everybody at once. Doug jumped so high that the hiccups fell right out."
+  },
+  "14kupuylfau": {
+   "ms": 5090,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "“BOO!” shouted everybody at once. Penny jumped so high that the hiccups fell right out."
+  },
+  "1yj72pekjmh": {
+   "ms": 5270,
+   "words": 15,
+   "screen": "1·3·1",
+   "kind": "line",
+   "text": "Daisy drank a whole bucket of water. Glug, glug, glug! And the hiccups were gone."
+  },
+  "180lx6oosih": {
+   "ms": 5390,
+   "words": 17,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Everybody squeezed in close for a great big hug. It was warm, and soft, and just right."
+  },
+  "1m7sb0z7pnm": {
+   "ms": 1500,
+   "words": 6,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Even the moon shut one eye."
+  },
+  "0bpiszwnllx": {
+   "ms": 2060,
+   "words": 7,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "At last, the whole pond was asleep."
+  },
+  "04ev12zu3cv": {
+   "ms": 6050,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Pickles lit the little lamp, and warm light glowed all around. “Oh,” said Daisy. “That’s better.”"
+  },
+  "1qdecknawo3": {
+   "ms": 2060,
+   "words": 7,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "At last, the whole hill was asleep."
+  },
+  "1dv8b6ba1xe": {
+   "ms": 7000,
+   "words": 19,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Everybody looked up at the sky and counted. One star, two stars, three stars… Pickles was asleep by seven."
+  },
+  "10btnmve9bd": {
+   "ms": 5920,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Biscuit lit the little lamp, and warm light glowed all around. “Oh,” said Penny. “That’s better.”"
+  },
+  "19sim7tx7hd": {
+   "ms": 5940,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Penny lit the little lamp, and warm light glowed all around. “Oh,” said Daisy. “That’s better.”"
+  },
+  "060mrp50mbq": {
+   "ms": 6820,
+   "words": 19,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Everybody looked up at the sky and counted. One star, two stars, three stars… Dot was asleep by seven."
+  },
+  "09o54y9xfrr": {
+   "ms": 6050,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Fluff lit the little lamp, and warm light glowed all around. “Oh,” said Biscuit. “That’s better.”"
+  },
+  "0zyzwqok3ys": {
+   "ms": 5800,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Fluff lit the little lamp, and warm light glowed all around. “Oh,” said Gus. “That’s better.”"
+  },
+  "10cv5pwutdq": {
+   "ms": 2010,
+   "words": 7,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "At last, the whole beach was asleep."
+  },
+  "1lwmykztee1": {
+   "ms": 6840,
+   "words": 19,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Everybody looked up at the sky and counted. One star, two stars, three stars… Gus was asleep by seven."
+  },
+  "2g2gfg3ups6": {
+   "ms": 5940,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Doug lit the little lamp, and warm light glowed all around. “Oh,” said Biscuit. “That’s better.”"
+  },
+  "1scqzh8pnmg": {
+   "ms": 5940,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Biscuit lit the little lamp, and warm light glowed all around. “Oh,” said Fluff. “That’s better.”"
+  },
+  "22exgz8rg8x": {
+   "ms": 6940,
+   "words": 19,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Everybody looked up at the sky and counted. One star, two stars, three stars… Daisy was asleep by seven."
+  },
+  "1hp3ym7uwgj": {
+   "ms": 5660,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Gus lit the little lamp, and warm light glowed all around. “Oh,” said Doug. “That’s better.”"
+  },
+  "19zlm1lincl": {
+   "ms": 6840,
+   "words": 19,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Everybody looked up at the sky and counted. One star, two stars, three stars… Fluff was asleep by seven."
+  },
+  "0krk5dqsu9l": {
+   "ms": 2280,
+   "words": 7,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "At last, the whole forest was asleep."
+  },
+  "29ugy1y491j": {
+   "ms": 5810,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Doug lit the little lamp, and warm light glowed all around. “Oh,” said Daisy. “That’s better.”"
+  },
+  "1xzqquk68hy": {
+   "ms": 6870,
+   "words": 19,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Everybody looked up at the sky and counted. One star, two stars, three stars… Penny was asleep by seven."
+  },
+  "1r8n0o2q22k": {
+   "ms": 5810,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Gus lit the little lamp, and warm light glowed all around. “Oh,” said Daisy. “That’s better.”"
+  },
+  "1aem6h4mlyo": {
+   "ms": 7020,
+   "words": 19,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Everybody looked up at the sky and counted. One star, two stars, three stars… Biscuit was asleep by seven."
+  },
+  "02m6j967hg2": {
+   "ms": 6010,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Daisy lit the little lamp, and warm light glowed all around. “Oh,” said Fluff. “That’s better.”"
+  },
+  "0x2u499dr5h": {
+   "ms": 5860,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Dot lit the little lamp, and warm light glowed all around. “Oh,” said Pickles. “That’s better.”"
+  },
+  "1eb57sd2pym": {
+   "ms": 5850,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Pickles lit the little lamp, and warm light glowed all around. “Oh,” said Doug. “That’s better.”"
+  },
+  "0444wry2ylf": {
+   "ms": 5760,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Penny lit the little lamp, and warm light glowed all around. “Oh,” said Doug. “That’s better.”"
+  },
+  "0ngajnxezvm": {
+   "ms": 5810,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Dot lit the little lamp, and warm light glowed all around. “Oh,” said Gus. “That’s better.”"
+  },
+  "08kzcpdjdtn": {
+   "ms": 5780,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Pickles lit the little lamp, and warm light glowed all around. “Oh,” said Dot. “That’s better.”"
+  },
+  "1m5arxt8i80": {
+   "ms": 6020,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Biscuit lit the little lamp, and warm light glowed all around. “Oh,” said Daisy. “That’s better.”"
+  },
+  "0s9fitaz6v5": {
+   "ms": 5810,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Penny lit the little lamp, and warm light glowed all around. “Oh,” said Fluff. “That’s better.”"
+  },
+  "29njs7r50hb": {
+   "ms": 5960,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Fluff lit the little lamp, and warm light glowed all around. “Oh,” said Daisy. “That’s better.”"
+  },
+  "09u6ndsyw0x": {
+   "ms": 6000,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Biscuit lit the little lamp, and warm light glowed all around. “Oh,” said Pickles. “That’s better.”"
+  },
+  "1vs942w95ql": {
+   "ms": 6820,
+   "words": 19,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Everybody looked up at the sky and counted. One star, two stars, three stars… Doug was asleep by seven."
+  },
+  "1yvtd2mqygw": {
+   "ms": 5680,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Doug lit the little lamp, and warm light glowed all around. “Oh,” said Fluff. “That’s better.”"
+  },
+  "1817w15m2zv": {
+   "ms": 5730,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Dot lit the little lamp, and warm light glowed all around. “Oh,” said Doug. “That’s better.”"
+  },
+  "0cvl0njoudy": {
+   "ms": 5750,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Gus lit the little lamp, and warm light glowed all around. “Oh,” said Fluff. “That’s better.”"
+  },
+  "0wr3s1rr24i": {
+   "ms": 6010,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Daisy lit the little lamp, and warm light glowed all around. “Oh,” said Pickles. “That’s better.”"
+  },
+  "08oevzj0ebe": {
+   "ms": 5880,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Dot lit the little lamp, and warm light glowed all around. “Oh,” said Daisy. “That’s better.”"
+  },
+  "1ig3k6h3jhf": {
+   "ms": 5710,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Gus lit the little lamp, and warm light glowed all around. “Oh,” said Penny. “That’s better.”"
+  },
+  "0ag5wiyw1n7": {
+   "ms": 5930,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Daisy lit the little lamp, and warm light glowed all around. “Oh,” said Gus. “That’s better.”"
+  },
+  "1paefpnwk57": {
+   "ms": 5910,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Daisy lit the little lamp, and warm light glowed all around. “Oh,” said Dot. “That’s better.”"
+  },
+  "0g5j0s5bqgl": {
+   "ms": 5890,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Penny lit the little lamp, and warm light glowed all around. “Oh,” said Pickles. “That’s better.”"
+  },
+  "08xsgqq64ms": {
+   "ms": 5900,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Pickles lit the little lamp, and warm light glowed all around. “Oh,” said Gus. “That’s better.”"
+  },
+  "2b46ppbb2wy": {
+   "ms": 5810,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Penny lit the little lamp, and warm light glowed all around. “Oh,” said Gus. “That’s better.”"
+  },
+  "17pa7gvht2j": {
+   "ms": 5940,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Fluff lit the little lamp, and warm light glowed all around. “Oh,” said Pickles. “That’s better.”"
+  },
+  "0bw5sry9iq7": {
+   "ms": 5770,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Fluff lit the little lamp, and warm light glowed all around. “Oh,” said Dot. “That’s better.”"
+  },
+  "0uvlg8yfswl": {
+   "ms": 5970,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Biscuit lit the little lamp, and warm light glowed all around. “Oh,” said Gus. “That’s better.”"
+  },
+  "0g730dmwr1s": {
+   "ms": 5780,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Gus lit the little lamp, and warm light glowed all around. “Oh,” said Pickles. “That’s better.”"
+  },
+  "0u83kxfu94e": {
+   "ms": 5810,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Doug lit the little lamp, and warm light glowed all around. “Oh,” said Pickles. “That’s better.”"
+  },
+  "1lur2tnbk16": {
+   "ms": 5630,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Gus lit the little lamp, and warm light glowed all around. “Oh,” said Dot. “That’s better.”"
+  },
+  "1zlathzl0tl": {
+   "ms": 5980,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Gus lit the little lamp, and warm light glowed all around. “Oh,” said Biscuit. “That’s better.”"
+  },
+  "0vexmsyabo8": {
+   "ms": 5810,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Dot lit the little lamp, and warm light glowed all around. “Oh,” said Fluff. “That’s better.”"
+  },
+  "09m0ok5flat": {
+   "ms": 5940,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Daisy lit the little lamp, and warm light glowed all around. “Oh,” said Penny. “That’s better.”"
+  },
+  "0tgul6zdrwz": {
+   "ms": 5840,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Dot lit the little lamp, and warm light glowed all around. “Oh,” said Penny. “That’s better.”"
+  },
+  "07bud2xnzzy": {
+   "ms": 5920,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Pickles lit the little lamp, and warm light glowed all around. “Oh,” said Fluff. “That’s better.”"
+  },
+  "1j8ydwdhng4": {
+   "ms": 5900,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Pickles lit the little lamp, and warm light glowed all around. “Oh,” said Penny. “That’s better.”"
+  },
+  "1hrohvmvnzj": {
+   "ms": 6020,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Penny lit the little lamp, and warm light glowed all around. “Oh,” said Biscuit. “That’s better.”"
+  },
+  "07zsf3r0jnr": {
+   "ms": 6090,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Pickles lit the little lamp, and warm light glowed all around. “Oh,” said Biscuit. “That’s better.”"
+  },
+  "13k80lezac6": {
+   "ms": 5680,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Doug lit the little lamp, and warm light glowed all around. “Oh,” said Gus. “That’s better.”"
+  },
+  "1cci56krltz": {
+   "ms": 5730,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Doug lit the little lamp, and warm light glowed all around. “Oh,” said Penny. “That’s better.”"
+  },
+  "0blgkf824n0": {
+   "ms": 5900,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Daisy lit the little lamp, and warm light glowed all around. “Oh,” said Doug. “That’s better.”"
+  },
+  "1w8pzpq0e3o": {
+   "ms": 5760,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Penny lit the little lamp, and warm light glowed all around. “Oh,” said Dot. “That’s better.”"
+  },
+  "1famipvd8gt": {
+   "ms": 5740,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Fluff lit the little lamp, and warm light glowed all around. “Oh,” said Doug. “That’s better.”"
+  },
+  "28ff3k8rjgd": {
+   "ms": 5610,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Doug lit the little lamp, and warm light glowed all around. “Oh,” said Dot. “That’s better.”"
+  },
+  "0jk6xp5hhl5": {
+   "ms": 5870,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Biscuit lit the little lamp, and warm light glowed all around. “Oh,” said Doug. “That’s better.”"
+  },
+  "08qx0cghm24": {
+   "ms": 6020,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Dot lit the little lamp, and warm light glowed all around. “Oh,” said Biscuit. “That’s better.”"
+  },
+  "22lifn4xlp8": {
+   "ms": 6140,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Daisy lit the little lamp, and warm light glowed all around. “Oh,” said Biscuit. “That’s better.”"
+  },
+  "2fsnjjlvtsg": {
+   "ms": 5850,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Biscuit lit the little lamp, and warm light glowed all around. “Oh,” said Dot. “That’s better.”"
+  },
+  "0x69p04spgj": {
+   "ms": 5820,
+   "words": 16,
+   "screen": "1·3·2",
+   "kind": "line",
+   "text": "Fluff lit the little lamp, and warm light glowed all around. “Oh,” said Penny. “That’s better.”"
+  },
+  "0sl1nx99a9x": {
+   "ms": 1850,
+   "words": 7,
+   "screen": "1·4·1",
+   "kind": "line",
+   "text": "Then came the loudest noise of all."
+  },
+  "2af82d8s108": {
+   "ms": 1330,
+   "words": 2,
+   "screen": "1·4·1",
+   "kind": "line",
+   "text": "HONK-SHOOOO! HONK-SHOOOO!"
+  },
+  "26ljio3h9xg": {
+   "ms": 3700,
+   "words": 11,
+   "screen": "1·4·1",
+   "kind": "line",
+   "text": "Everybody sat up. It was the farmer, snoring in the farmhouse!"
+  },
+  "1kiuc6oaodb": {
+   "ms": 1390,
+   "words": 5,
+   "screen": "1·4·1",
+   "kind": "ask",
+   "text": "What should the friends do?"
+  },
+  "0kug3i515en": {
+   "ms": 5800,
+   "words": 17,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "They tiptoed to the farmhouse and rolled the farmer over. “Mmf,” said the farmer, just like Daisy."
+  },
+  "148ugx5sqn6": {
+   "ms": 1920,
+   "words": 5,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "And at last, everybody slept."
+  },
+  "2bn2yt22oyw": {
+   "ms": 3290,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Pickles. Goodnight, Fluff."
+  },
+  "26hijhnoknv": {
+   "ms": 1110,
+   "words": 2,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, barn."
+  },
+  "1qodddwpkda": {
+   "ms": 7050,
+   "words": 23,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Biscuit found three pairs of fluffy earmuffs. Now they could not hear the farmer at all. They could not hear anything at all!"
+  },
+  "0wym6easkm2": {
+   "ms": 3500,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Biscuit. Goodnight, Daisy."
+  },
+  "1j3f1taknqy": {
+   "ms": 6480,
+   "words": 20,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "They tiptoed to the farmhouse and put a soft pillow on the farmer’s nose. “Mmmf,” went the snoring, and stopped."
+  },
+  "1qtpku1vw8s": {
+   "ms": 3370,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Biscuit. Goodnight, Gus."
+  },
+  "047kx01q9zn": {
+   "ms": 7150,
+   "words": 21,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "They sang the softest song they knew. “Hush now, farmer, close your eyes…” The snoring went soft, and softer, and stopped."
+  },
+  "17viuga315a": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Dot. Goodnight, Biscuit."
+  },
+  "2bwyx8qk5az": {
+   "ms": 6760,
+   "words": 23,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Dot found three pairs of fluffy earmuffs. Now they could not hear the farmer at all. They could not hear anything at all!"
+  },
+  "00sf9rid1pq": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Dot. Goodnight, Pickles."
+  },
+  "03tdsrabx45": {
+   "ms": 5980,
+   "words": 17,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "They tiptoed to the farmhouse window and whispered, “Shhhh.” The farmer smiled in a dream, and stopped."
+  },
+  "2gldsvya6yb": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Dot. Goodnight, Penny."
+  },
+  "1ny2c377lqk": {
+   "ms": 3060,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Gus. Goodnight, Daisy."
+  },
+  "21oo98nyvg7": {
+   "ms": 6850,
+   "words": 23,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Gus found three pairs of fluffy earmuffs. Now they could not hear the farmer at all. They could not hear anything at all!"
+  },
+  "1paqvy0wprn": {
+   "ms": 2970,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Gus. Goodnight, Penny."
+  },
+  "28rbx6e7a5g": {
+   "ms": 5710,
+   "words": 17,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "They tiptoed to the farmhouse and rolled the farmer over. “Mmf,” said the farmer, just like Dot."
+  },
+  "2fdvvrl1ise": {
+   "ms": 2910,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Gus. Goodnight, Doug."
+  },
+  "0id7c61ynht": {
+   "ms": 2930,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Fluff. Goodnight, Dot."
+  },
+  "15pldigsu27": {
+   "ms": 3110,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Gus. Goodnight, Biscuit."
+  },
+  "0v44e7qtzvz": {
+   "ms": 3110,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Pickles. Goodnight, Gus."
+  },
+  "13piu6gxpvh": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Fluff. Goodnight, Penny."
+  },
+  "0du7i4gknjv": {
+   "ms": 3370,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Fluff. Goodnight, Pickles."
+  },
+  "1e600a543on": {
+   "ms": 7060,
+   "words": 23,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Daisy found three pairs of fluffy earmuffs. Now they could not hear the farmer at all. They could not hear anything at all!"
+  },
+  "1x47i2hiztj": {
+   "ms": 3230,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Daisy. Goodnight, Gus."
+  },
+  "011saewtr04": {
+   "ms": 5690,
+   "words": 17,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "They tiptoed to the farmhouse and rolled the farmer over. “Mmf,” said the farmer, just like Doug."
+  },
+  "1ppxi142h5p": {
+   "ms": 3310,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Daisy. Goodnight, Biscuit."
+  },
+  "144uwnbsfqg": {
+   "ms": 3440,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Daisy. Goodnight, Fluff."
+  },
+  "09dt28521ot": {
+   "ms": 6840,
+   "words": 23,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Doug found three pairs of fluffy earmuffs. Now they could not hear the farmer at all. They could not hear anything at all!"
+  },
+  "0kdtod0chky": {
+   "ms": 2980,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Doug. Goodnight, Dot."
+  },
+  "17ws22ciy0l": {
+   "ms": 3090,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Doug. Goodnight, Daisy."
+  },
+  "22ph57059jv": {
+   "ms": 2970,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Doug. Goodnight, Gus."
+  },
+  "2ffzsa32206": {
+   "ms": 3140,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Biscuit. Goodnight, Doug."
+  },
+  "18tlcabslag": {
+   "ms": 3270,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Biscuit. Goodnight, Gus."
+  },
+  "0n7h3vr0hd9": {
+   "ms": 3400,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Biscuit. Goodnight, Penny."
+  },
+  "1ckixgc0hye": {
+   "ms": 6870,
+   "words": 23,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Penny found three pairs of fluffy earmuffs. Now they could not hear the farmer at all. They could not hear anything at all!"
+  },
+  "0kry4wbbatc": {
+   "ms": 3260,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Penny. Goodnight, Fluff."
+  },
+  "1fil5paie1y": {
+   "ms": 2990,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Penny. Goodnight, Dot."
+  },
+  "2ewv79tgwsh": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Dot. Goodnight, Daisy."
+  },
+  "0yxmth8rlgy": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Gus. Goodnight, Fluff."
+  },
+  "02iid44o1i7": {
+   "ms": 3070,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Gus. Goodnight, Doug."
+  },
+  "140waop2z5d": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Gus. Goodnight, Pickles."
+  },
+  "06odx0sgis0": {
+   "ms": 2990,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Fluff. Goodnight, Penny."
+  },
+  "0l9x1b4h7tl": {
+   "ms": 6880,
+   "words": 23,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Fluff found three pairs of fluffy earmuffs. Now they could not hear the farmer at all. They could not hear anything at all!"
+  },
+  "1z9ukzxqr9t": {
+   "ms": 2980,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Fluff. Goodnight, Daisy."
+  },
+  "0pqngrs7z03": {
+   "ms": 5740,
+   "words": 17,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "They tiptoed to the farmhouse and rolled the farmer over. “Mmf,” said the farmer, just like Gus."
+  },
+  "2g5trs73jvd": {
+   "ms": 3060,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Pickles. Goodnight, Doug."
+  },
+  "1e0j8poumzh": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Fluff. Goodnight, Gus."
+  },
+  "2g5w794kzai": {
+   "ms": 3230,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Fluff. Goodnight, Biscuit."
+  },
+  "0c816w5b6ls": {
+   "ms": 3230,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Daisy. Goodnight, Dot."
+  },
+  "26abei6882v": {
+   "ms": 3300,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Daisy. Goodnight, Doug."
+  },
+  "1qt2ebisdob": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Doug. Goodnight, Fluff."
+  },
+  "0u0pghs0a1j": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Doug. Goodnight, Pickles."
+  },
+  "1gj0wgmrlad": {
+   "ms": 3210,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Biscuit. Goodnight, Dot."
+  },
+  "21kbsr2li65": {
+   "ms": 3440,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Biscuit. Goodnight, Daisy."
+  },
+  "2f2vg6dqdw7": {
+   "ms": 3110,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Penny. Goodnight, Doug."
+  },
+  "1nw17ibsg1n": {
+   "ms": 3070,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Penny. Goodnight, Fluff."
+  },
+  "04wx37wz706": {
+   "ms": 3020,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Dot. Goodnight, Penny."
+  },
+  "1vpnje61vjo": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Gus. Goodnight, Daisy."
+  },
+  "2g91k8lwgpm": {
+   "ms": 3060,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Gus. Goodnight, Dot."
+  },
+  "0mx8zwknq8r": {
+   "ms": 2980,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Gus. Goodnight, Doug."
+  },
+  "1nir9zkdyea": {
+   "ms": 3010,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Fluff. Goodnight, Gus."
+  },
+  "0s5j9ua62xc": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Fluff. Goodnight, Biscuit."
+  },
+  "0jwtl6i4eqc": {
+   "ms": 3200,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Pickles. Goodnight, Fluff."
+  },
+  "02gb2m6m4lr": {
+   "ms": 6930,
+   "words": 23,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Pickles found three pairs of fluffy earmuffs. Now they could not hear the farmer at all. They could not hear anything at all!"
+  },
+  "1j75eechaeq": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Pickles. Goodnight, Penny."
+  },
+  "0x91sirrtz1": {
+   "ms": 3220,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Fluff. Goodnight, Daisy."
+  },
+  "216o67415ys": {
+   "ms": 3340,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Daisy. Goodnight, Dot."
+  },
+  "0n314ml9cxq": {
+   "ms": 3420,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Pickles. Goodnight, Biscuit."
+  },
+  "26wedj9wp0r": {
+   "ms": 3350,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Daisy. Goodnight, Fluff."
+  },
+  "0iu2b120v6g": {
+   "ms": 3150,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Doug. Goodnight, Gus."
+  },
+  "26usraayxbk": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Doug. Goodnight, Daisy."
+  },
+  "05pymtbg33m": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Biscuit. Goodnight, Doug."
+  },
+  "11f65khkdjx": {
+   "ms": 3370,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Biscuit. Goodnight, Pickles."
+  },
+  "03geykzvkq6": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Biscuit. Goodnight, Penny."
+  },
+  "1w4ulokuzxr": {
+   "ms": 3090,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Penny. Goodnight, Daisy."
+  },
+  "1ddzd5k692f": {
+   "ms": 3140,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Penny. Goodnight, Dot."
+  },
+  "00vmpqwrmsh": {
+   "ms": 2940,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Penny. Goodnight, Doug."
+  },
+  "2fd90v4we09": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Dot. Goodnight, Gus."
+  },
+  "07mqpsp6w4c": {
+   "ms": 3030,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Gus. Goodnight, Penny."
+  },
+  "0ww1s3meoue": {
+   "ms": 3270,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Gus. Goodnight, Pickles."
+  },
+  "1928kjejjnu": {
+   "ms": 2990,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Fluff. Goodnight, Dot."
+  },
+  "1b28bnw50xm": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Fluff. Goodnight, Daisy."
+  },
+  "1vydzi33srd": {
+   "ms": 3110,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Pickles. Goodnight, Doug."
+  },
+  "0i1p1vca62u": {
+   "ms": 3320,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Pickles. Goodnight, Biscuit."
+  },
+  "02bbctcbzpy": {
+   "ms": 3430,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Daisy. Goodnight, Fluff."
+  },
+  "0eshiqybk7b": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Pickles. Goodnight, Penny."
+  },
+  "0al0ra0ise1": {
+   "ms": 3350,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Biscuit. Goodnight, Fluff."
+  },
+  "0kc5kaybr0f": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Doug. Goodnight, Dot."
+  },
+  "0fkxpr270ew": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Doug. Goodnight, Pickles."
+  },
+  "0b3vayp1hk2": {
+   "ms": 3200,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Biscuit. Goodnight, Gus."
+  },
+  "1dv6o2xzxnh": {
+   "ms": 3360,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Biscuit. Goodnight, Fluff."
+  },
+  "25uumswtg6p": {
+   "ms": 3100,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Penny. Goodnight, Biscuit."
+  },
+  "0nk0k822hs3": {
+   "ms": 3300,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Dot. Goodnight, Pickles."
+  },
+  "2anuwz3gscf": {
+   "ms": 3110,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Gus. Goodnight, Fluff."
+  },
+  "0ifs836edyc": {
+   "ms": 3380,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Fluff. Goodnight, Pickles."
+  },
+  "29jcvmhl2zl": {
+   "ms": 3090,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Fluff. Goodnight, Biscuit."
+  },
+  "2133joh8af5": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Pickles. Goodnight, Daisy."
+  },
+  "0017y358mjk": {
+   "ms": 3150,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Pickles. Goodnight, Penny."
+  },
+  "1i44gexqojw": {
+   "ms": 3210,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Daisy. Goodnight, Dot."
+  },
+  "0kq2bitoqsw": {
+   "ms": 3490,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Daisy. Goodnight, Biscuit."
+  },
+  "22106r9sw9f": {
+   "ms": 3200,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Pickles. Goodnight, Gus."
+  },
+  "2a83anq3te4": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Doug. Goodnight, Dot."
+  },
+  "23ip6uvid4l": {
+   "ms": 3390,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Biscuit. Goodnight, Daisy."
+  },
+  "1ntdvlpw22u": {
+   "ms": 3250,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Doug. Goodnight, Fluff."
+  },
+  "0e5ev5wpnqw": {
+   "ms": 3200,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Biscuit. Goodnight, Doug."
+  },
+  "2190fw6ytb4": {
+   "ms": 3460,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Biscuit. Goodnight, Pickles."
+  },
+  "0rn5ybr3wvl": {
+   "ms": 3200,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Biscuit. Goodnight, Penny."
+  },
+  "19gh9br13dc": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Penny. Goodnight, Daisy."
+  },
+  "0tfm5z85a1o": {
+   "ms": 2900,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Penny. Goodnight, Dot."
+  },
+  "0d582j3or5i": {
+   "ms": 2860,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Penny. Goodnight, Doug."
+  },
+  "2069mzr3ve3": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Dot. Goodnight, Gus."
+  },
+  "1w9jv075b0y": {
+   "ms": 3220,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Dot. Goodnight, Biscuit."
+  },
+  "0g3arrogi30": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Gus. Goodnight, Pickles."
+  },
+  "2euh8q7c76f": {
+   "ms": 3020,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Fluff. Goodnight, Dot."
+  },
+  "288vxzletum": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Fluff. Goodnight, Doug."
+  },
+  "0iykyi9d8n9": {
+   "ms": 2980,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Fluff. Goodnight, Gus."
+  },
+  "29znu2nq4z9": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Pickles. Goodnight, Biscuit."
+  },
+  "1dpppqtoq49": {
+   "ms": 3160,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Pickles. Goodnight, Fluff."
+  },
+  "0q3csm8b32l": {
+   "ms": 3400,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Daisy. Goodnight, Pickles."
+  },
+  "2958ugz9fwo": {
+   "ms": 3310,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Daisy. Goodnight, Doug."
+  },
+  "1qm0ardiult": {
+   "ms": 3220,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Doug. Goodnight, Fluff."
+  },
+  "128u508tvy5": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Biscuit. Goodnight, Dot."
+  },
+  "0zir8rosjd3": {
+   "ms": 3030,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Penny. Goodnight, Gus."
+  },
+  "00nm4firtb7": {
+   "ms": 3290,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Biscuit. Goodnight, Fluff."
+  },
+  "2cuiry1djp5": {
+   "ms": 3040,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Penny. Goodnight, Biscuit."
+  },
+  "0h9zyxyc52t": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Penny. Goodnight, Pickles."
+  },
+  "20vduyuuvhd": {
+   "ms": 3320,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Dot. Goodnight, Daisy."
+  },
+  "0gq4p79suds": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Dot. Goodnight, Doug."
+  },
+  "247wdxi2fej": {
+   "ms": 3250,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Fluff. Goodnight, Pickles."
+  },
+  "0jjx0rui1i6": {
+   "ms": 3200,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Fluff. Goodnight, Penny."
+  },
+  "2gha40gxbo5": {
+   "ms": 3450,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Pickles. Goodnight, Daisy."
+  },
+  "1e3m80c75tn": {
+   "ms": 3090,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Pickles. Goodnight, Dot."
+  },
+  "0l6tz270oq5": {
+   "ms": 3040,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Pickles. Goodnight, Doug."
+  },
+  "20qfh4ir0wt": {
+   "ms": 3170,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Daisy. Goodnight, Dot."
+  },
+  "0wijjzsrbz6": {
+   "ms": 3260,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Daisy. Goodnight, Biscuit."
+  },
+  "12joithk24d": {
+   "ms": 3110,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Doug. Goodnight, Dot."
+  },
+  "1n6i7qrt96e": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Doug. Goodnight, Biscuit."
+  },
+  "1ozc444svbv": {
+   "ms": 3070,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Doug. Goodnight, Gus."
+  },
+  "02kvrc7pbtw": {
+   "ms": 3010,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Penny. Goodnight, Dot."
+  },
+  "084qbrdq8kj": {
+   "ms": 3360,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Penny. Goodnight, Pickles."
+  },
+  "242yyk3yk8l": {
+   "ms": 3270,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Biscuit. Goodnight, Gus."
+  },
+  "1jisgejqm4g": {
+   "ms": 3170,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Dot. Goodnight, Daisy."
+  },
+  "13vr2aakr0e": {
+   "ms": 2990,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Penny. Goodnight, Fluff."
+  },
+  "2bkm62m21q2": {
+   "ms": 2920,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Penny. Goodnight, Doug."
+  },
+  "131ty5e56eb": {
+   "ms": 3250,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Dot. Goodnight, Pickles."
+  },
+  "2am7ik95erz": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Dot. Goodnight, Biscuit."
+  },
+  "2de7hrd3d7d": {
+   "ms": 5930,
+   "words": 17,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "They tiptoed to the farmhouse and rolled the farmer over. “Mmf,” said the farmer, just like Pickles."
+  },
+  "1h8ohg0hplu": {
+   "ms": 3040,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Gus. Goodnight, Penny."
+  },
+  "093h8yk1hxg": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Fluff. Goodnight, Biscuit."
+  },
+  "08hh5ywk8qs": {
+   "ms": 3070,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Fluff. Goodnight, Gus."
+  },
+  "15t4sem5th1": {
+   "ms": 3330,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Pickles. Goodnight, Penny."
+  },
+  "24ft74atk4p": {
+   "ms": 3210,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Pickles. Goodnight, Fluff."
+  },
+  "1eo66ywz5jb": {
+   "ms": 3090,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Pickles. Goodnight, Penny."
+  },
+  "15yen25tep7": {
+   "ms": 3330,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Daisy. Goodnight, Pickles."
+  },
+  "14k2mbox7fn": {
+   "ms": 3140,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Daisy. Goodnight, Doug."
+  },
+  "0hq2ut8otjk": {
+   "ms": 3260,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Doug. Goodnight, Fluff."
+  },
+  "1wosmz4dmdh": {
+   "ms": 3160,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Doug. Goodnight, Penny."
+  },
+  "1o3hsmd9zo4": {
+   "ms": 3280,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Doug. Goodnight, Pickles."
+  },
+  "04kjtwztzw2": {
+   "ms": 3030,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Penny. Goodnight, Gus."
+  },
+  "0qqxax2wp5m": {
+   "ms": 3040,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Penny. Goodnight, Doug."
+  },
+  "0m12jhxdma0": {
+   "ms": 5760,
+   "words": 17,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "They tiptoed to the farmhouse and rolled the farmer over. “Mmf,” said the farmer, just like Penny."
+  },
+  "23m1fkopd9z": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Dot. Goodnight, Biscuit."
+  },
+  "0budmffwir3": {
+   "ms": 3020,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Penny. Goodnight, Daisy."
+  },
+  "075kfv082l7": {
+   "ms": 2950,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Penny. Goodnight, Dot."
+  },
+  "1oy457qxywo": {
+   "ms": 2990,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Dot. Goodnight, Doug."
+  },
+  "2g3pgy6lpfn": {
+   "ms": 3100,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Dot. Goodnight, Gus."
+  },
+  "0avx3yu1hak": {
+   "ms": 3270,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Dot. Goodnight, Biscuit."
+  },
+  "2f12tzk6196": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Gus. Goodnight, Fluff."
+  },
+  "03gt21so7qx": {
+   "ms": 3250,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Pickles. Goodnight, Daisy."
+  },
+  "29q68tuj0gb": {
+   "ms": 3290,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Pickles. Goodnight, Gus."
+  },
+  "2cf189a14ga": {
+   "ms": 3090,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Pickles. Goodnight, Doug."
+  },
+  "2bsdwndx5ov": {
+   "ms": 3300,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Daisy. Goodnight, Fluff."
+  },
+  "0uwb3f5pkhp": {
+   "ms": 3230,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Daisy. Goodnight, Biscuit."
+  },
+  "0qnsypk8uu5": {
+   "ms": 3350,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Daisy. Goodnight, Pickles."
+  },
+  "091oktipg67": {
+   "ms": 3030,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Doug. Goodnight, Dot."
+  },
+  "1ofmfirl7vh": {
+   "ms": 3210,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Doug. Goodnight, Biscuit."
+  },
+  "00ads0iuywy": {
+   "ms": 3170,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Doug. Goodnight, Gus."
+  },
+  "1r6gsz0ltws": {
+   "ms": 3370,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Biscuit. Goodnight, Penny."
+  },
+  "07rbjimnk70": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Penny. Goodnight, Pickles."
+  },
+  "1dxorzcsyaq": {
+   "ms": 3290,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Dot. Goodnight, Daisy."
+  },
+  "1r2o4aqegkl": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Dot. Goodnight, Fluff."
+  },
+  "1v40zlmxc93": {
+   "ms": 2840,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Penny. Goodnight, Doug."
+  },
+  "0qlai2zesr8": {
+   "ms": 3160,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Gus. Goodnight, Pickles."
+  },
+  "0yukwlw0cts": {
+   "ms": 3090,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Dot. Goodnight, Biscuit."
+  },
+  "14yrfhvpra8": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Dot. Goodnight, Daisy."
+  },
+  "23ypau8it1e": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Gus. Goodnight, Dot."
+  },
+  "2c7v3nq0gex": {
+   "ms": 3110,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Gus. Goodnight, Doug."
+  },
+  "15omh227sc6": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Pickles. Goodnight, Penny."
+  },
+  "21ooxoy0axe": {
+   "ms": 3260,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Pickles. Goodnight, Dot."
+  },
+  "0rnmpy9p959": {
+   "ms": 3140,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Daisy. Goodnight, Doug."
+  },
+  "0z78jy985xo": {
+   "ms": 3160,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Daisy. Goodnight, Gus."
+  },
+  "0ol7g9d7ocr": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Doug. Goodnight, Pickles."
+  },
+  "16jegbam6q4": {
+   "ms": 3300,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Doug. Goodnight, Daisy."
+  },
+  "0gvx5ph8vyp": {
+   "ms": 3290,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Biscuit. Goodnight, Doug."
+  },
+  "13qlg1usz7b": {
+   "ms": 3040,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Dot. Goodnight, Gus."
+  },
+  "1jwl6f32nf7": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Dot. Goodnight, Fluff."
+  },
+  "07d8aa6wryw": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Gus. Goodnight, Pickles."
+  },
+  "25fnhos8wu6": {
+   "ms": 3150,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Gus. Goodnight, Penny."
+  },
+  "1r2t1du3f4w": {
+   "ms": 3140,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Pickles. Goodnight, Gus."
+  },
+  "1qydi4sdo2q": {
+   "ms": 3250,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Pickles. Goodnight, Biscuit."
+  },
+  "1ffkezwjkhe": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Daisy. Goodnight, Dot."
+  },
+  "0awcdyc4qdx": {
+   "ms": 3100,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Doug. Goodnight, Fluff."
+  },
+  "1aiha2c3jrp": {
+   "ms": 3100,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Doug. Goodnight, Biscuit."
+  },
+  "208gyoildml": {
+   "ms": 3230,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Doug. Goodnight, Pickles."
+  },
+  "23dh4iauz5g": {
+   "ms": 3330,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Biscuit. Goodnight, Dot."
+  },
+  "0sczfejjmnr": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Dot. Goodnight, Fluff."
+  },
+  "0b52k90dopk": {
+   "ms": 3000,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Gus. Goodnight, Daisy."
+  },
+  "0rh5rm1msrw": {
+   "ms": 5720,
+   "words": 17,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "They tiptoed to the farmhouse and rolled the farmer over. “Mmf,” said the farmer, just like Fluff."
+  },
+  "0nt34627jm4": {
+   "ms": 2980,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Gus. Goodnight, Doug."
+  },
+  "0ljf1oeawtk": {
+   "ms": 3200,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Gus. Goodnight, Fluff."
+  },
+  "0hfzmlkuhq9": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Fluff. Goodnight, Biscuit."
+  },
+  "0g0f3f1xv2n": {
+   "ms": 3150,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Pickles. Goodnight, Dot."
+  },
+  "0w2hn9tfjtl": {
+   "ms": 3360,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Daisy. Goodnight, Gus."
+  },
+  "0z2fm65yirh": {
+   "ms": 3320,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Daisy. Goodnight, Biscuit."
+  },
+  "1d3u9qpjzrj": {
+   "ms": 2960,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Doug. Goodnight, Dot."
+  },
+  "1rep1xrw6y1": {
+   "ms": 3110,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Doug. Goodnight, Daisy."
+  },
+  "0f88b9274xc": {
+   "ms": 3320,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Biscuit. Goodnight, Doug."
+  },
+  "0yl3kpsgiql": {
+   "ms": 3440,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Biscuit. Goodnight, Fluff."
+  },
+  "0q2plagycnu": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Dot. Goodnight, Fluff."
+  },
+  "1tav2bbe6il": {
+   "ms": 3040,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Gus. Goodnight, Biscuit."
+  },
+  "0momm26b6g2": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Gus. Goodnight, Penny."
+  },
+  "1za2t25r3mo": {
+   "ms": 3100,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Fluff. Goodnight, Dot."
+  },
+  "16ok6sthg0p": {
+   "ms": 3550,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Daisy. Goodnight, Pickles."
+  },
+  "0k10hrkt7f2": {
+   "ms": 3140,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Doug. Goodnight, Biscuit."
+  },
+  "24f688260ip": {
+   "ms": 3340,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Biscuit. Goodnight, Dot."
+  },
+  "0o2empszt1r": {
+   "ms": 2980,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Penny. Goodnight, Gus."
+  },
+  "14gduio3ze1": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Fluff. Goodnight, Biscuit."
+  },
+  "0jgun59vb7s": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Fluff. Goodnight, Pickles."
+  },
+  "10eg3nh2d48": {
+   "ms": 3070,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Fluff. Goodnight, Dot."
+  },
+  "1vbrinpi2iv": {
+   "ms": 3160,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Pickles. Goodnight, Doug."
+  },
+  "1189nvvi3vj": {
+   "ms": 3370,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Daisy. Goodnight, Penny."
+  },
+  "12dbztu5ms5": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Doug. Goodnight, Daisy."
+  },
+  "05ki00b2saa": {
+   "ms": 2990,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Doug. Goodnight, Gus."
+  },
+  "22n7drhjkdc": {
+   "ms": 3280,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Biscuit. Goodnight, Penny."
+  },
+  "0d986q8x1rv": {
+   "ms": 3500,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Biscuit. Goodnight, Pickles."
+  },
+  "1ff0ztqvkmb": {
+   "ms": 3220,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Penny. Goodnight, Pickles."
+  },
+  "16uscmxyzjx": {
+   "ms": 3140,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Gus. Goodnight, Biscuit."
+  },
+  "03uzeata46u": {
+   "ms": 5800,
+   "words": 17,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "They tiptoed to the farmhouse and rolled the farmer over. “Mmf,” said the farmer, just like Biscuit."
+  },
+  "1rev3ukwako": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Gus. Goodnight, Biscuit."
+  },
+  "0c2n3d0er29": {
+   "ms": 3070,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Fluff. Goodnight, Daisy."
+  },
+  "29bb27uh4g8": {
+   "ms": 2880,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Fluff. Goodnight, Doug."
+  },
+  "0bvoafqwazp": {
+   "ms": 3110,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Pickles. Goodnight, Dot."
+  },
+  "0rzwsdrn1df": {
+   "ms": 3330,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Daisy. Goodnight, Gus."
+  },
+  "24rnnxpfeox": {
+   "ms": 3350,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Biscuit. Goodnight, Daisy."
+  },
+  "227cmqepfdd": {
+   "ms": 3200,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Penny. Goodnight, Biscuit."
+  },
+  "0h08i4lzuko": {
+   "ms": 2960,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Gus. Goodnight, Dot."
+  },
+  "0tt67k3t3oo": {
+   "ms": 3230,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Fluff. Goodnight, Pickles."
+  },
+  "1tt3l6p5d8p": {
+   "ms": 3290,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Pickles. Goodnight, Daisy."
+  },
+  "1mx5diwypdp": {
+   "ms": 3280,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Daisy. Goodnight, Penny."
+  },
+  "0ppgt70rmh4": {
+   "ms": 3170,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Doug. Goodnight, Biscuit."
+  },
+  "2ezlvz91qic": {
+   "ms": 3020,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Penny. Goodnight, Gus."
+  },
+  "18migamel98": {
+   "ms": 3250,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Fluff. Goodnight, Daisy."
+  },
+  "1vvqvhehqjq": {
+   "ms": 2940,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Fluff. Goodnight, Doug."
+  },
+  "16dmu42bzcy": {
+   "ms": 3260,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Pickles. Goodnight, Biscuit."
+  },
+  "1edhf87ynol": {
+   "ms": 3400,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Daisy. Goodnight, Penny."
+  },
+  "1pas5il2651": {
+   "ms": 3280,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Doug. Goodnight, Pickles."
+  },
+  "04dga373pfy": {
+   "ms": 3360,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Biscuit. Goodnight, Daisy."
+  },
+  "1vtfsn7ssyk": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Dot. Goodnight, Penny."
+  },
+  "21597spip2l": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Pickles. Goodnight, Dot."
+  },
+  "0hdsjlh16sc": {
+   "ms": 3300,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Daisy. Goodnight, Biscuit."
+  },
+  "1t00mmvtnmf": {
+   "ms": 3150,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Daisy. Goodnight, Gus."
+  },
+  "0k05sg9uozk": {
+   "ms": 3290,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Biscuit. Goodnight, Penny."
+  },
+  "134jnh1rwj6": {
+   "ms": 3230,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Biscuit. Goodnight, Dot."
+  },
+  "0r5dwb3sd3e": {
+   "ms": 3310,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Biscuit. Goodnight, Daisy."
+  },
+  "2eptzr6frlv": {
+   "ms": 2910,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Penny. Goodnight, Gus."
+  },
+  "1jywf5qn8pr": {
+   "ms": 2900,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Penny. Goodnight, Gus."
+  },
+  "1tpbydqc55r": {
+   "ms": 3310,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Dot. Goodnight, Fluff."
+  },
+  "1sh7mo94yci": {
+   "ms": 3150,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Fluff. Goodnight, Daisy."
+  },
+  "166d2hywjg1": {
+   "ms": 3090,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Fluff. Goodnight, Gus."
+  },
+  "0zya2mqakbc": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Daisy. Goodnight, Penny."
+  },
+  "04l2t6p3tdn": {
+   "ms": 3090,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Doug. Goodnight, Penny."
+  },
+  "29chbe4yw8a": {
+   "ms": 3370,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Biscuit. Goodnight, Fluff."
+  },
+  "1jkhh6vfdl9": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Penny. Goodnight, Pickles."
+  },
+  "0pbohiiivtu": {
+   "ms": 3140,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Dot. Goodnight, Doug."
+  },
+  "00ccqplmnvx": {
+   "ms": 3040,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Fluff. Goodnight, Penny."
+  },
+  "1da6s6posw1": {
+   "ms": 3060,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Pickles. Goodnight, Gus."
+  },
+  "1qwdiqojdrg": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Daisy. Goodnight, Fluff."
+  },
+  "271du3e0fy3": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Daisy. Goodnight, Penny."
+  },
+  "0q5mflj6qnk": {
+   "ms": 3100,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Penny. Goodnight, Dot."
+  },
+  "1r0jjv08dbz": {
+   "ms": 3250,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Penny. Goodnight, Daisy."
+  },
+  "1cb4wh45z93": {
+   "ms": 3210,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Dot. Goodnight, Penny."
+  },
+  "1fv0epwm7mh": {
+   "ms": 2990,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Gus. Goodnight, Doug."
+  },
+  "2175oqqqpdh": {
+   "ms": 3040,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Gus. Goodnight, Dot."
+  },
+  "230fqw7tuom": {
+   "ms": 3310,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Pickles. Goodnight, Fluff."
+  },
+  "17tqn5v7v32": {
+   "ms": 3410,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Daisy. Goodnight, Pickles."
+  },
+  "0i7hoo7bngr": {
+   "ms": 3160,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Daisy. Goodnight, Doug."
+  },
+  "14gcq4nqwac": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Doug. Goodnight, Penny."
+  },
+  "206a6bi4gsw": {
+   "ms": 3140,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Penny. Goodnight, Biscuit."
+  },
+  "0m5hqp1kil1": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Penny. Goodnight, Fluff."
+  },
+  "2ff7aojw5n1": {
+   "ms": 3210,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Dot. Goodnight, Pickles."
+  },
+  "1g6omm0t2lm": {
+   "ms": 2990,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Dot. Goodnight, Doug."
+  },
+  "0ycygxlocd9": {
+   "ms": 3250,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Gus. Goodnight, Pickles."
+  },
+  "0541ud3cwz1": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Daisy. Goodnight, Penny."
+  },
+  "1ophxcgy8zh": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Doug. Goodnight, Gus."
+  },
+  "13d9wlefabb": {
+   "ms": 3440,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Biscuit. Goodnight, Fluff."
+  },
+  "0jpe8d3vnt5": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Penny. Goodnight, Daisy."
+  },
+  "0cd3xzqjnxp": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Dot. Goodnight, Doug."
+  },
+  "15rb82ac2fl": {
+   "ms": 3110,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Dot. Goodnight, Daisy."
+  },
+  "2g5gwiwab64": {
+   "ms": 3030,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Dot. Goodnight, Penny."
+  },
+  "1l66rueb4m0": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Gus. Goodnight, Biscuit."
+  },
+  "204qbqnydy3": {
+   "ms": 3000,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Fluff. Goodnight, Gus."
+  },
+  "2bdx6yf51wc": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Daisy. Goodnight, Gus."
+  },
+  "2elkb20qmw4": {
+   "ms": 3200,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Doug. Goodnight, Daisy."
+  },
+  "18j4i8bahks": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Dot. Goodnight, Gus."
+  },
+  "1742qgrzq7q": {
+   "ms": 3040,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Gus. Goodnight, Fluff."
+  },
+  "1iemd2ivn34": {
+   "ms": 3280,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Gus. Goodnight, Daisy."
+  },
+  "1vsvvvbk58e": {
+   "ms": 3020,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Fluff. Goodnight, Doug."
+  },
+  "1and5c62c8r": {
+   "ms": 3260,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Pickles. Goodnight, Fluff."
+  },
+  "2dr40593m12": {
+   "ms": 3060,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Doug. Goodnight, Fluff."
+  },
+  "1qu95inpfe3": {
+   "ms": 3010,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Doug. Goodnight, Penny."
+  },
+  "0pg606ply8o": {
+   "ms": 3530,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Biscuit. Goodnight, Pickles."
+  },
+  "0rf88vyrqf7": {
+   "ms": 3330,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Dot. Goodnight, Pickles."
+  },
+  "021aypkk741": {
+   "ms": 2970,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Gus. Goodnight, Dot."
+  },
+  "00jviy0yz1l": {
+   "ms": 3070,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Fluff. Goodnight, Penny."
+  },
+  "013yqghya5f": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Biscuit. Goodnight, Doug."
+  },
+  "1o3spelf1vj": {
+   "ms": 3300,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Penny. Goodnight, Biscuit."
+  },
+  "07y0haeee88": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Dot. Goodnight, Gus."
+  },
+  "0j4d87512r9": {
+   "ms": 2950,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Fluff. Goodnight, Penny."
+  },
+  "09xk7b6ftl9": {
+   "ms": 3410,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Daisy. Goodnight, Pickles."
+  },
+  "1cezx89gv26": {
+   "ms": 3010,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Doug. Goodnight, Penny."
+  },
+  "2foxgx8mpmo": {
+   "ms": 3270,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Biscuit. Goodnight, Dot."
+  },
+  "00nyh8jq8ra": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Gus. Goodnight, Daisy."
+  },
+  "0hytrevi2jt": {
+   "ms": 3020,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Gus. Goodnight, Fluff."
+  },
+  "0d2x6082779": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Pickles. Goodnight, Dot."
+  },
+  "26uc9la5mkj": {
+   "ms": 3290,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Penny. Goodnight, Daisy."
+  },
+  "13r9wn42esu": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Gus. Goodnight, Penny."
+  },
+  "0kthor1dzpj": {
+   "ms": 3180,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Penny. Goodnight, Pickles."
+  },
+  "10oaqocg8ba": {
+   "ms": 3200,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Fluff. Goodnight, Pickles."
+  },
+  "0rw66eam982": {
+   "ms": 3310,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Biscuit. Goodnight, Gus."
+  },
+  "12ivky9q2gb": {
+   "ms": 3160,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Doug. Goodnight, Penny."
+  },
+  "0fxf7o8ywgo": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Penny. Goodnight, Fluff."
+  },
+  "27gs0u68skp": {
+   "ms": 3360,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Biscuit. Goodnight, Pickles."
+  },
+  "0gnhkteogxn": {
+   "ms": 3230,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Daisy. Goodnight, Dot. Goodnight, Fluff."
+  },
+  "2gbxrif6whg": {
+   "ms": 3090,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Fluff. Goodnight, Dot."
+  },
+  "1exhrblvr5j": {
+   "ms": 2910,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Fluff. Goodnight, Doug."
+  },
+  "0v9qmobfzt8": {
+   "ms": 3230,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Pickles. Goodnight, Daisy."
+  },
+  "0pu80gh27g1": {
+   "ms": 3490,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Doug. Goodnight, Biscuit. Goodnight, Pickles."
+  },
+  "0icw5l2d1kv": {
+   "ms": 3080,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Penny. Goodnight, Biscuit."
+  },
+  "19dxj96vc7f": {
+   "ms": 3270,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Pickles. Goodnight, Daisy."
+  },
+  "1l6jqix60hs": {
+   "ms": 3020,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Penny. Goodnight, Fluff."
+  },
+  "07lhxhnc5we": {
+   "ms": 3320,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Pickles. Goodnight, Biscuit."
+  },
+  "1ejwjgnbpji": {
+   "ms": 3140,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Gus. Goodnight, Biscuit."
+  },
+  "0ursrazc63d": {
+   "ms": 3240,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Pickles. Goodnight, Doug."
+  },
+  "16vs2rdq7di": {
+   "ms": 3260,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Daisy. Goodnight, Fluff."
+  },
+  "12cep24i6se": {
+   "ms": 3300,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Doug. Goodnight, Biscuit."
+  },
+  "17pw8mkh9bk": {
+   "ms": 2990,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Dot. Goodnight, Doug."
+  },
+  "250do5rd58i": {
+   "ms": 3190,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Gus. Goodnight, Dot. Goodnight, Pickles."
+  },
+  "1b87f7t1flv": {
+   "ms": 3100,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Dot. Goodnight, Penny."
+  },
+  "1fed80peer4": {
+   "ms": 3110,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Gus. Goodnight, Daisy."
+  },
+  "1rg9dvqqbvz": {
+   "ms": 3120,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Dot. Goodnight, Daisy. Goodnight, Doug."
+  },
+  "1bwebg6p6os": {
+   "ms": 3000,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Fluff. Goodnight, Gus. Goodnight, Dot."
+  },
+  "0b281h8cbzh": {
+   "ms": 3350,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Biscuit. Goodnight, Gus."
+  },
+  "19mt5b8wvqh": {
+   "ms": 3140,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Pickles. Goodnight, Fluff. Goodnight, Doug."
+  },
+  "1e4sy2i4o9i": {
+   "ms": 3330,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Biscuit. Goodnight, Daisy. Goodnight, Dot."
+  },
+  "20gopvh32af": {
+   "ms": 3130,
+   "words": 6,
+   "screen": "1·4·2",
+   "kind": "line",
+   "text": "Goodnight, Penny. Goodnight, Pickles. Goodnight, Gus."
+  }
+ },
+ "total": {
+  "clips": 941,
+  "words": 8795,
+  "ms": 3280040,
+  "bytes": 21393477
+ }
+}

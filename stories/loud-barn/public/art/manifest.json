@@ -1,0 +1,69 @@
+{
+  "style": "soft gouache picture book",
+  "items": {
+    "bg.barn-pond": {
+      "src": "bg-barn-pond.webp",
+      "pos": "50% 72%",
+      "alt": "A red barn beside a little pond with reeds, on a meadow at night under a big moon.",
+      "ground": 60
+    },
+    "bg.barn-snow": {
+      "src": "bg-barn-snow.webp",
+      "pos": "50% 72%",
+      "alt": "A little blue barn with snow on its roof, on a snowy hill with pine trees, at night under a big moon.",
+      "ground": 58
+    },
+    "bg.barn-sea": {
+      "src": "bg-barn-sea.webp",
+      "pos": "50% 72%",
+      "alt": "A little white barn with a yellow door on the dunes by the sea, a striped lighthouse far off, at night under a big moon.",
+      "ground": 62
+    },
+    "bg.barn-woods": {
+      "src": "bg-barn-woods.webp",
+      "pos": "50% 72%",
+      "alt": "A little green barn in a clearing in a forest of big round trees, at night under a big moon.",
+      "ground": 72
+    },
+    "sticker.cow": {
+      "src": "sticker-cow.png",
+      "name": "Daisy",
+      "alt": "Daisy the cow: white with black patches and a little bell."
+    },
+    "sticker.pig": {
+      "src": "sticker-pig.png",
+      "name": "Pickles",
+      "alt": "Pickles the pig: round and pink with a curly tail."
+    },
+    "sticker.sheep": {
+      "src": "sticker-sheep.png",
+      "name": "Fluff",
+      "alt": "Fluff the sheep: a big round ball of white wool."
+    },
+    "sticker.goat": {
+      "src": "sticker-goat.png",
+      "name": "Gus",
+      "alt": "Gus the goat: brown and white, with little horns and a beard."
+    },
+    "sticker.duck": {
+      "src": "sticker-duck.png",
+      "name": "Dot",
+      "alt": "Dot the duck: small and white, with an orange beak."
+    },
+    "sticker.hen": {
+      "src": "sticker-hen.png",
+      "name": "Penny",
+      "alt": "Penny the hen: plump and brown, with a red comb."
+    },
+    "sticker.dog": {
+      "src": "sticker-dog.png",
+      "name": "Biscuit",
+      "alt": "Biscuit the dog: scruffy and golden, with floppy ears."
+    },
+    "sticker.donkey": {
+      "src": "sticker-donkey.png",
+      "name": "Doug",
+      "alt": "Doug the donkey: grey, with very big ears."
+    }
+  }
+}

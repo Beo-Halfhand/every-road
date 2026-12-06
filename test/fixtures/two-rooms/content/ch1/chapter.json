@@ -1,0 +1,68 @@
+{
+ "id": "ch1",
+ "title": "The Door",
+ "story": "story.ink",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "The door"
+  },
+  {
+   "id": "scene2",
+   "title": "The hallway"
+  }
+ ],
+ "points": [
+  {
+   "id": "door",
+   "scene": "scene1",
+   "kind": "choice",
+   "title": "The knock",
+   "road": "open",
+   "notice": {
+    "open": "Someone saw the door open.",
+    "wait": "Someone saw the door stay shut."
+   }
+  },
+  {
+   "id": "shut",
+   "scene": "scene2",
+   "kind": "choice",
+   "title": "The door again",
+   "road": "push"
+  },
+  {
+   "id": "candle",
+   "scene": "scene2",
+   "kind": "choice",
+   "title": "The candle",
+   "road": "light"
+  }
+ ],
+ "beats": [
+  {
+   "id": "candle-out",
+   "anchor": "the candle goes out"
+  },
+  {
+   "id": "rain",
+   "anchor": "the rain sounds closer"
+  }
+ ],
+ "reads": [],
+ "recap": "content/shared/recap-ch1.json",
+ "end": {
+  "kicker": "End of Chapter 1",
+  "title": "Morning comes.",
+  "next": "",
+  "hint": "Choose differently, and see what changes."
+ },
+ "games": {
+  "shut": {
+   "ring": [
+    50,
+    52
+   ]
+  }
+ }
+}

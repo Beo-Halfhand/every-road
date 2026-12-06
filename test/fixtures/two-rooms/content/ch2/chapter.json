@@ -1,0 +1,17 @@
+{
+ "id": "ch2",
+ "title": "The Morning",
+ "story": "story.ink",
+ "pov": "Neighbour",
+ "scenes": [
+  { "id": "scene1", "title": "Next door" },
+  { "id": "scene2", "title": "Your door" }
+ ],
+ "points": [
+  { "id": "tell", "scene": "scene1", "kind": "choice", "title": "Telling", "road": "tell" }
+ ],
+ "beats": [ { "id": "morning", "anchor": "the morning goes on" } ],
+ "reads": [ { "value": "answer", "from": "ch1:door", "scenes": ["scene1"] } ],
+ "recap": "content/shared/recap-ch2.json",
+ "end": { "kicker": "End of Chapter 2", "title": "Daylight.", "next": "", "hint": "" }
+}

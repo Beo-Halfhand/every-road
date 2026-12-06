@@ -1,0 +1,8 @@
+{
+  "style": "placeholder",
+  "items": {
+    "bg.door": {
+      "src": "bg-door.svg"
+    }
+  }
+}

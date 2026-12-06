@@ -1,0 +1,219 @@
+{
+ "id": "ch1",
+ "title": "The Yard",
+ "story": "story.ink",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "The yard"
+  },
+  {
+   "id": "scene2",
+   "title": "Dusk"
+  }
+ ],
+ "points": [
+  {
+   "id": "gate",
+   "scene": "scene1",
+   "kind": "interaction",
+   "title": "The gate",
+   "road": "held",
+   "verb": "hold on"
+  },
+  {
+   "id": "hen",
+   "scene": "scene1",
+   "kind": "interaction",
+   "title": "The red hen",
+   "road": "caught",
+   "verb": "chance it"
+  },
+  {
+   "id": "pots",
+   "scene": "scene1",
+   "kind": "choice",
+   "title": "Three pots",
+   "road": "middle",
+   "verb": "pick blind"
+  },
+  {
+   "id": "knot",
+   "scene": "scene2",
+   "kind": "choice",
+   "title": "The rope",
+   "road": "twice",
+   "verb": "tie"
+  },
+  {
+   "id": "chicks",
+   "scene": "scene2",
+   "kind": "interaction",
+   "title": "The chicks",
+   "road": "all",
+   "verb": "round up"
+  },
+  {
+   "id": "still",
+   "scene": "scene2",
+   "kind": "interaction",
+   "title": "Hold still",
+   "road": "calm",
+   "verb": "keep still"
+  },
+  {
+   "id": "lamp",
+   "scene": "scene2",
+   "kind": "choice",
+   "title": "The lamp",
+   "road": "on"
+  }
+ ],
+ "games": {
+  "hen": {
+   "sides": 6,
+   "bands": [
+    {
+     "upTo": 2,
+     "id": "away"
+    },
+    {
+     "upTo": 6,
+     "id": "caught"
+    }
+   ],
+   "flag": "roll",
+   "label": "Run"
+  },
+  "pots": {
+   "glint": "middle",
+   "noun": "pot",
+   "faces": {
+    "left": "An egg",
+    "middle": "A chick",
+    "right": "A snail"
+   }
+  },
+  "knot": {
+   "hint": "Draw the rope round the post.",
+   "start": "Take the rope",
+   "routes": [
+    {
+     "id": "once",
+     "label": "Once round",
+     "path": [
+      [
+       18,
+       62
+      ],
+      [
+       30,
+       36
+      ],
+      [
+       50,
+       26
+      ],
+      [
+       70,
+       36
+      ],
+      [
+       82,
+       62
+      ]
+     ]
+    },
+    {
+     "id": "twice",
+     "label": "Twice and under",
+     "path": [
+      [
+       18,
+       88
+      ],
+      [
+       34,
+       70
+      ],
+      [
+       50,
+       64
+      ],
+      [
+       66,
+       70
+      ],
+      [
+       72,
+       82
+      ],
+      [
+       50,
+       92
+      ],
+      [
+       30,
+       84
+      ],
+      [
+       50,
+       76
+      ],
+      [
+       82,
+       90
+      ]
+     ]
+    }
+   ]
+  },
+  "chicks": {
+   "items": 6,
+   "seconds": 8,
+   "noun": "chick",
+   "start": "Go",
+   "hint": "Tap each chick to bring it in.",
+   "flag": "chicks",
+   "bands": [
+    {
+     "upTo": 2,
+     "id": "few"
+    },
+    {
+     "upTo": 5,
+     "id": "most"
+    },
+    {
+     "upTo": 6,
+     "id": "all"
+    }
+   ]
+  },
+  "still": {
+   "ring": [
+    50,
+    48
+   ],
+   "pull": "Keep holding. Don't let go."
+  }
+ },
+ "beats": [
+  {
+   "id": "wind",
+   "anchor": "The wind is up"
+  },
+  {
+   "id": "dusk",
+   "anchor": "The light is going"
+  }
+ ],
+ "reads": [],
+ "recap": "content/shared/recap-ch1.json",
+ "end": {
+  "kicker": "End of Chapter 1",
+  "title": "Night in the yard.",
+  "next": "",
+  "hint": "Play it again, and see what changes."
+ }
+}

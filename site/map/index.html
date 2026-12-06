@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="__THEME_COLOR__">
+<meta name="robots" content="noindex, nofollow">
+<title>__TITLE__: choice map</title>
+<meta name="description" content="__TITLE__. One run through a chapter, drawn as a branching map.">
+<meta name="author" content="__AUTHOR__">
+<link rel="icon" href="__ICON__">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="map.css">
+<!--THEME-->
+</head>
+<body class="mapbody">
+<main class="mappage">
+  <header class="map-head">
+    <a class="map-back" href="../">← __TITLE__</a>
+    <p class="map-kicker">Choice map</p>
+    <h1 id="mapTitle" class="map-title">Chapter 1</h1>
+    <p id="mapLede" class="map-lede">Every question the chapter asked, and the way this run went. Lit: what was picked. Dim: the roads not taken.</p>
+    <nav id="mapChapters" class="map-chapters" aria-label="Chapters"></nav>
+    <p id="mapStatus" class="map-status" role="status">Reading the run…</p>
+    <p class="map-copy"><button id="mapCopy" class="map-btn" type="button" hidden>Copy my map</button> <span id="mapCopyNote" class="map-copy-note" role="status"></span></p>
+    <textarea id="mapCopyText" class="map-copy-text" hidden readonly aria-label="Your choices, in words"></textarea>
+  </header>
+  <div id="mapWrap" class="map-wrap">
+    <svg id="mapPath" class="map-path" aria-hidden="true"></svg>
+    <div id="map" class="map"></div>
+  </div>
+  <aside id="detail" class="map-detail" hidden aria-live="polite"></aside>
+  <section id="ending" class="map-ending" hidden>
+    <h2 class="end-sub">How it ended</h2>
+    <ul id="endingList" class="recap"></ul>
+  </section>
+  <p class="map-api">Read from this device only. Choices and sentences only; a chapter's hidden values open after it is finished.</p>
+  <section id="noticed" class="map-ending" hidden>
+    <h2 class="end-sub">Noticed</h2>
+    <ul id="noticedList" class="recap"></ul>
+  </section>
+  <nav id="mapFoot" class="map-foot" aria-label="Back to the game" hidden>
+    <a id="mapNext" class="map-btn next" href="../?go=next" hidden>Continue to Chapter 2</a>
+    <a id="mapBack" class="map-btn" href="../?go=story">Back to the story</a>
+  </nav>
+<!--CHANGES_MAP-->
+  <p class="credit">__CREDIT__</p>
+</main>
+<script src="map.js" defer></script>
+</body>
+</html>

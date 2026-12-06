@@ -1,0 +1,115 @@
+{
+ "sounds": [
+  {
+   "file": "evening-wind",
+   "bed": "wind",
+   "title": "Wind in dry grass (made for this story)",
+   "by": "Beo Halfhand",
+   "source": "made with ffmpeg from brown and pink noise, shaped by slow swells; see generations.jsonl",
+   "licence": "Own work, made for this story by the author",
+   "checked": "2026-11-14",
+   "note": "80 seconds; brown noise low-passed at 700 Hz for the body of the wind, pink noise band-passed round 3.2 kHz for the grass; both swell slowly at different rates; loudness -23 LUFS; no fades, so it loops"
+  },
+  {
+   "file": "thunder-far",
+   "bed": "thunder",
+   "title": "Thunderstorm after hot summer day, 17 minutes, 01 of 04 (one far peal from it)",
+   "by": "stephan",
+   "source": "https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_01_of_04.ogg",
+   "licence": "Public domain (PDSounds, by the recordist)",
+   "checked": "2026-11-14",
+   "note": "one 14-second peal cut from 2:35, mixed to mono, low-passed at 260 Hz so it sounds far off, faded in and out, set at 34 seconds into 80 seconds of silence; it plays under the wind"
+  },
+  {
+   "file": "storm-rain",
+   "bed": "storm",
+   "title": "Thunderstorm after hot summer day, 17 minutes, 01 of 04",
+   "by": "stephan",
+   "source": "https://commons.wikimedia.org/wiki/File:Thunderstorm_after_hot_summer_day_17_minutes_01_of_04.ogg",
+   "licence": "Public domain (PDSounds, by the recordist)",
+   "checked": "2026-11-14",
+   "note": "75 seconds cut from 0:26 (heavy rain with two peals of thunder); mixed to mono; high-pass below 40 Hz; loudness -23 LUFS; no fades, so it loops"
+  },
+  {
+   "file": "barn-rain",
+   "bed": "barn",
+   "title": "Rain against the Window",
+   "by": "cori",
+   "source": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg",
+   "licence": "Public domain (PDSounds, by the recordist)",
+   "checked": "2026-11-14",
+   "note": "75 seconds cut from 0:05; high-pass below 60 Hz; loudness -23 LUFS; no fades, so it loops. Rain lashing a window in gale-force gusts: it stands in for rain on the barn's tin roof"
+  },
+  {
+   "file": "morning-birds",
+   "bed": "birds",
+   "title": "Réveil des oiseaux",
+   "by": "Joseph Sardin",
+   "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9veil_des_oiseaux.ogg",
+   "licence": "CC0 1.0 Universal Public Domain Dedication",
+   "checked": "2026-11-14",
+   "note": "75 seconds cut from 0:55; mixed to mono; high-pass below 150 Hz; loudness -23 LUFS; no fades, so it loops. Sparrows and pigeons in the morning: listen for one call that gives the loop away"
+  },
+  {
+   "file": "creek-river",
+   "bed": "creek",
+   "title": "Snowmelt flowing into lake at Okanagan Mountain Provincial Park",
+   "by": "Extemporalist",
+   "source": "https://commons.wikimedia.org/wiki/File:Snowmelt_flowing_into_lake_at_Okanagan_Mountain_Provincial_Park.flac",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the author's own work, published under CC0)",
+   "checked": "2026-11-13",
+   "note": "the river bed from the earlier sample story, kept as it was: 75 seconds cut from 05:37 of a 32-minute recording; mono; high-pass below about 280 Hz; loudness -23 LUFS; no fades"
+  },
+  {
+   "file": "horse-nicker",
+   "cue": "nicker",
+   "title": "Little neighing call #1",
+   "by": "Joseph Sardin (BigSoundBank)",
+   "source": "https://bigsoundbank.com/little-neighing-call-1-s1212.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-16",
+   "note": "the whole 1.6-second call; mono; band-passed 90 Hz to 3.4 kHz so it sounds a field away; short fades; loudness -22 LUFS; AAC 56 kbit/s"
+  },
+  {
+   "file": "horse-snort",
+   "cue": "snort",
+   "title": "Breath of a horse #2",
+   "by": "Joseph Sardin (BigSoundBank)",
+   "source": "https://bigsoundbank.com/breath-of-a-horse-2-s0286.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-16",
+   "note": "the whole 0.9-second snort; mono; band-passed 120 Hz to 4.2 kHz; short fades; loudness -24 LUFS; AAC 56 kbit/s"
+  },
+  {
+   "file": "calf-low",
+   "cue": "low",
+   "title": "Cow moos",
+   "by": "Joseph Sardin (BigSoundBank)",
+   "source": "https://bigsoundbank.com/cow-moos-s0546.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-16",
+   "note": "the third of its five moos (from 5.72 s, 2.25 s long), played 10% faster so it is a younger animal; mono; band-passed 80 Hz to 3 kHz; short fades; loudness -22 LUFS; AAC 56 kbit/s"
+  },
+  {
+   "file": "dog-bark",
+   "cue": "bark",
+   "title": "Old dog barking #1",
+   "by": "Joseph Sardin (BigSoundBank)",
+   "source": "https://bigsoundbank.com/old-dog-barking-1-s2352.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-16",
+   "note": "its first two barks (from 0.14 s, 1.95 s long); mono; band-passed 110 Hz to 3.8 kHz; short fades; loudness -22 LUFS; AAC 56 kbit/s. An old dog, as Bo is"
+  },
+  {
+   "file": "rooster-far",
+   "cue": "rooster",
+   "title": "Rooster Song",
+   "by": "Joseph Sardin (BigSoundBank)",
+   "source": "https://bigsoundbank.com/song-of-rooster-s0283.html",
+   "licence": "CC0 1.0 Universal Public Domain Dedication (the whole library is published under CC0: https://bigsoundbank.com/licenses.html)",
+   "checked": "2026-11-16",
+   "note": "one crow, 2.4 seconds, from the MP3; mono; band-passed 200 Hz to 2.4 kHz so it comes from a farm away; short fades; loudness -26 LUFS; AAC 56 kbit/s"
+  }
+ ],
+ "made in the browser": "Everything else is made by the engine with the Web Audio API and has no file: the hum, the short sounds (tick, pick, beat, chime, snap, thud, hoof, miss, twang, gust, impact, rumble, thunder, latch, chain, squelch, ting, flurry, dawn, drip), the whistle and the strain of the lift. Own work, part of the engine (engine/ui/audio.js)."
+}

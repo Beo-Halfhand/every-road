@@ -1,0 +1,165 @@
+{
+ "id": "ch1",
+ "title": "Before It Breaks",
+ "story": "story.ink",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "The yard"
+  },
+  {
+   "id": "scene2",
+   "title": "The storm"
+  },
+  {
+   "id": "scene3",
+   "title": "The barn"
+  }
+ ],
+ "points": [
+  {
+   "id": "first",
+   "scene": "scene1",
+   "kind": "choice",
+   "title": "Which field first",
+   "road": "horses",
+   "verb": "choose",
+   "demo": "Pay attention to this one. Chapter 2 opens on what you leave out tonight."
+  },
+  {
+   "id": "mare",
+   "scene": "scene1",
+   "kind": "choice",
+   "title": "The mare or the hay shed",
+   "road": "free",
+   "verb": "decide in a hurry",
+   "demo": "This one carries too. Someone in Chapter 2 remembers it."
+  },
+  {
+   "id": "whistle",
+   "scene": "scene2",
+   "kind": "interaction",
+   "title": "Whistle Bo back",
+   "road": "whistle",
+   "verb": "whistle"
+  },
+  {
+   "id": "gate",
+   "scene": "scene2",
+   "kind": "interaction",
+   "title": "The gate",
+   "road": "held",
+   "verb": "hold the gate",
+   "demo": "This one carries. Chapter 2 opens at this gate."
+  },
+  {
+   "id": "wash",
+   "scene": "scene2",
+   "kind": "interaction",
+   "title": "Run for the feed",
+   "road": "made",
+   "verb": "chance it"
+  },
+  {
+   "id": "bo",
+   "scene": "scene3",
+   "kind": "choice",
+   "title": "Bo",
+   "road": "out",
+   "verb": "choose",
+   "demo": "Pay attention to this one. Chapter 2 finds Bo where you leave him tonight."
+  }
+ ],
+ "games": {
+  "wash": {
+   "sides": 6,
+   "faces": 12,
+   "label": "Run",
+   "bands": [
+    {
+     "upTo": 2,
+     "id": "soaked"
+    },
+    {
+     "upTo": 6,
+     "id": "made"
+    }
+   ]
+  },
+  "whistle": {
+   "art": [
+    "bo-fence",
+    "bo-ears",
+    "bo-turn"
+   ],
+   "weak": "short",
+   "start": "Whistle",
+   "hint": "Drag up to whistle. Let go at the top."
+  },
+  "gate": {
+   "lost": [
+    {
+     "when": {
+      "flag": "first",
+      "is": "horses"
+     },
+     "art": "gate-lost-horses"
+    },
+    {
+     "art": "gate-lost-calves"
+    }
+   ],
+   "panel": {
+    "left": 20.5,
+    "meet": 51,
+    "right": 81.5,
+    "top": 45.5,
+    "bottom": 79
+   },
+   "gusts": 3,
+   "start": "Take the gate",
+   "hint": "Press on the gate and push toward the post. Hold it there till the wind drops.",
+   "shut": "gate-storm"
+  }
+ },
+ "beats": [
+  {
+   "id": "storm-coming",
+   "anchor": "The storm is an hour off",
+   "note": "the opening: the storm is coming"
+  },
+  {
+   "id": "wind-turns",
+   "anchor": "Then the wind changes",
+   "note": "the storm arrives, on every road"
+  },
+  {
+   "id": "the-gate",
+   "anchor": "Then you see the gate",
+   "note": "the gate, before it breaks"
+  },
+  {
+   "id": "it-breaks",
+   "anchor": "The wind hits the yard all at once",
+   "note": "set piece 1"
+  },
+  {
+   "id": "the-barn",
+   "anchor": "In the barn, rain roars on the tin roof",
+   "note": "the barn, and June's story"
+  },
+  {
+   "id": "last-line",
+   "anchor": "will still be out there in the morning",
+   "note": "the last line, answered in Chapter 2"
+  }
+ ],
+ "reads": [],
+ "recap": "content/shared/recap-ch1.json",
+ "end": {
+  "kicker": "End of Chapter 1",
+  "title": "The worst has passed.",
+  "next": "Chapter 2 is the morning after.",
+  "hint": "Choose differently, and the morning will be different."
+ }
+}

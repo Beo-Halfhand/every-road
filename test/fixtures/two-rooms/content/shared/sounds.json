@@ -1,0 +1,33 @@
+{
+ "beds": {
+  "rain": {
+   "file": "rain-window",
+   "gain": 0.6
+  },
+  "near": {
+   "file": "rain-window",
+   "gain": 0.35
+  }
+ },
+ "kinds": {
+  "rain": [
+   "rain"
+  ]
+ },
+ "moodFade": 3,
+ "moods": {
+  "inside": {
+   "levels": {
+    "rain": 0.25,
+    "near": 1
+   }
+  },
+  "quiet": {
+   "fade": 2,
+   "levels": {
+    "rain": 0,
+    "near": 0.5
+   }
+  }
+ }
+}

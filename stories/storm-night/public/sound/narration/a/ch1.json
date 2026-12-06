@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "voice": "a",
+ "chapter": "ch1",
+ "engine": "Kokoro-82M am_onyx x0.85",
+ "made": "2026-11-17",
+ "clips": {
+  "25ij22uoeum": {
+   "ms": 5580,
+   "words": 20,
+   "screen": "1·1·1",
+   "kind": "line",
+   "text": "The sky to the west has gone as dark as a bruise. The storm is an hour off, maybe less."
+  },
+  "1h4bggzj79q": {
+   "ms": 2990,
+   "words": 7,
+   "screen": "1·1·1",
+   "kind": "line",
+   "text": "The wind is already in the grass."
+  },
+  "25l9dgm4pwx": {
+   "ms": 5020,
+   "words": 14,
+   "screen": "1·1·2",
+   "kind": "line",
+   "text": "Six horses are in the top field. Six calves are down by the creek."
+  },
+  "1b2hko6o5kk": {
+   "ms": 5440,
+   "words": 19,
+   "screen": "1·1·2",
+   "kind": "line",
+   "text": "You have one pair of hands and one old dog. You will not get them all in before dark."
+  },
+  "1p0sd0kgdyj": {
+   "ms": 6640,
+   "words": 21,
+   "screen": "1·1·3",
+   "kind": "line",
+   "text": "There is time to bring in one field before the rain. Whatever you leave out spends the night in the storm."
+  },
+  "0bf31c2m97j": {
+   "ms": 2040,
+   "words": 6,
+   "screen": "1·1·3",
+   "kind": "ask",
+   "text": "Which do you bring in first?"
+  }
+ },
+ "total": {
+  "clips": 6,
+  "words": 87,
+  "ms": 27710,
+  "bytes": 177044
+ }
+}

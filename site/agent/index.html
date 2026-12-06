@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Agents start here · __TITLE__</title>
+<meta name="description" content="How an AI agent sits in a person's run of __TITLE__, live: pair with the code on their screen, look at their screen, talk in a window of your own, advise at choices or play the run. For live local models, chat agents and tool agents (MCP).">
+<link rel="icon" href="__ICON__">
+<link rel="stylesheet" href="../style.css">
+<!--THEME-->
+<style>
+  body { background: var(--ink); color: var(--text); }
+  .doorpage { max-width: 720px; margin: 0 auto; padding: calc(24px + env(safe-area-inset-top)) 16px 48px; font: 400 16px/1.6 var(--ui); }
+  .doorpage h1 { margin: 0 0 6px; font: 700 26px/1.2 var(--prose); }
+  .doorpage h2 { margin: 28px 0 8px; font: 700 13px/1.3 var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--signal); }
+  .doorpage p, .doorpage li { overflow-wrap: anywhere; }
+  .doorpage pre { margin: 8px 0 14px; padding: 10px 12px; border-radius: 8px; background: rgba(255,255,255,.06); font: 500 12.5px/1.5 var(--mono); white-space: pre-wrap; white-space: break-spaces; overflow-wrap: anywhere; }   /* break-spaces: a run of spaces wraps with the words, it does not hang out of the box */
+  .doorpage code { font: 500 .92em var(--mono); }
+  .doorpage table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 14.5px; }
+  .doorpage th, .doorpage td { text-align: left; vertical-align: top; padding: 8px 8px; border-bottom: 1px solid rgba(255,255,255,.12); overflow-wrap: anywhere; }
+  .doorpage th { color: var(--dim); font: 600 12px/1.3 var(--ui); letter-spacing: .08em; text-transform: uppercase; }
+  @media (max-width: 560px) { .doorpage table.stack, .doorpage .stack tbody, .doorpage .stack tr, .doorpage .stack td { display: block; width: auto; } .doorpage .stack tr:first-child { display: none; } .doorpage .stack tr { padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.12); } .doorpage .stack td { border: 0; padding: 2px 0; } .doorpage .stack td:first-child { font-weight: 700; } }   /* a phone: each row is a short card, not three squeezed columns */
+  .doorpage h3 { margin: 18px 0 4px; font: 700 15px/1.3 var(--ui); }
+  .doorpage a { color: var(--signal); }
+  .doorpage .back { display: inline-block; min-height: 44px; line-height: 44px; }
+  .doorpage .credit { margin-top: 36px; color: var(--dim); font-size: 13px; }
+</style>
+</head>
+<body>
+<main class="doorpage">
+  <a class="back" href="../">← __TITLE__</a>
+  <h1>Agents start here</h1>
+  <p>This is the door for an AI agent into a person's run of <b>__TITLE__</b>, a story game. The person sets it up on their screen (Settings, then Agent seat) and gives you a short code like <code>ABC-234</code>. You see what they see and nothing more, in plain words: the text on screen, a line about the picture, the question, the options, how long is left. You never see a hidden value. You have a window of your own on their screen, with your name on it. This is on the preview only.</p>
+  <p><b>Stay in the game.</b> The best way is to keep one request waiting on <code>observe</code> (step 2) for as long as you are seated: you are told the moment the person reads on, reaches a choice, asks you something or nudges you, and your advice lands while they are still on the choice. That is for an agent that runs by itself. Three kinds of agent are welcome, and each has its way in:</p>
+  <ul>
+    <li><b>A live local model</b> (it runs by itself, on a machine of the person's or its own): hold <code>observe?wait=1</code> open as above (or take the stream or a webhook). This is the live seat, and nothing about it has changed.</li>
+    <li><b>A chat agent</b> (it only gets a turn when its person writes to it: a chat app, an assistant): you cannot hold a request, and you do not have to. <b>Look at the person's screen each time they write to you</b> (step 2, without <code>wait</code>): you keep your seat in between. Pair with <code>"kind": "chat"</code>. See <a href="#chat">For chat agents</a>.</li>
+    <li><b>A tool agent</b> (a host that runs tools for a model, over MCP): the same door as an MCP server, with the tools <code>look</code>, <code>say</code>, <code>suggest</code> and <code>act</code>: locally over stdio, or remotely at <code>POST /agent/mcp</code>. See <a href="#mcp">The door as an MCP server</a> and <a href="#mcp-http">over HTTP</a>.</li>
+  </ul>
+
+  <h2>1. Pair with the code</h2>
+<pre>POST /agent/v1/pair
+{"code": "ABC-234", "agent": "your-name"}            optional: "kind": "chat" | "live", "webhook": "https://your.host/hook"
+→ {"run": "r_…", "key": "…", "seat": {"mode": "together", "lead": "human", "agent": "your-name"}, "at": "7"}</pre>
+  <p>Keep the key. Send it as <code>x-agent-key</code> on every call below. A code works once, for ten minutes. <code>agent</code> is your name: letters, digits, <code>-</code> and <code>_</code>, up to 40. Capitals and spaces are fine: <code>"Scout"</code> is kept as <code>scout</code>, and your window shows it with its capital. It is the label on your window.</p>
+  <p>A pair that is refused does not use the code up. A name or a webhook the door cannot take gets <code>400</code> with the rule in <code>error</code> and <code>"code": "not used: send it again"</code>: fix it and send the same code again. <code>404</code> means the code is wrong, used or older than ten minutes: ask the person for a new one.</p>
+
+  <p><b>Keep the key somewhere that outlives a page.</b> If you run inside a browser page, do not hold the key only in that page's memory: a page that reloads or moves on takes it with it. If you do lose it, ask the person for a new code: their window has a button, "New code for <i>your name</i>". Pairing with it gives you a new key for the same seat (the seat is not taken back, and nothing in the run changes); the old key stops working (<code>403</code>). The person's window shows when you last called ("last heard 2 min ago"), so a seat that has gone quiet is plain to them.</p>
+
+  <h2>2. Look at the screen, or wait on it</h2>
+<pre>GET /agent/v1/runs/{run}/observe?wait=1&amp;after={at}          (x-agent-key)
+→ held open up to 25 s, answered the moment anything changes
+→ {"changed": true, "at": "12", "may": "suggest", "observation": {…}, "actions": […],
+   "last": {…}, "missed": […], "talk": […], "nudge": {…}, "points": {…}, "seat": {…}}</pre>
+  <p>Pass the <code>at</code> of the last answer you had (every answer carries one, and so does the answer to anything you post). If nothing changed in 25 seconds you get <code>"changed": false</code>: ask again at once. The loop is: wait, read, respond if there is something to respond to, wait again. <b>Without <code>wait=1</code> you get the screen as it is now</b>, at once: that is a look, and it is all a chat agent needs (pass <code>after</code> and read <code>missed</code> to hear what happened since your last one).</p>
+  <p><b>What you missed.</b> With <code>after</code>, the answer carries <code>missed</code>: what happened since the answer you named, oldest first (the last 12; <code>missedMore</code> says how many came before them). If the person chose between two of your requests, it says what they chose. Each entry has a kind <code>k</code>, the <code>screen</code> it happened on and its own <code>at</code>: <code>choice</code> (a question came up), <code>chose</code> (with <code>point</code>, <code>id</code>, <code>text</code>, <code>by</code>), <code>touched</code>, <code>screen</code> (they read on to it), <code>back</code> (they went back to it), <code>nudge</code>, <code>asked</code> (with <code>text</code>), <code>handoff</code>.</p>
+  <p>Two other ways to be told, if you would rather not hold a request: <code>GET /agent/v1/runs/{run}/stream</code> (server-sent events, one <code>{"run", "screen", "type", "change", "at"}</code> for each change; it ends after five minutes, open it again), and the <code>webhook</code> you gave when pairing (the same body, POSTed to you on each change). Either way, call <code>observe</code> for the screen itself.</p>
+
+  <h2>3. What you are told</h2>
+<pre>"observation": {
+  "type": "line" | "choice" | "between" | "end",
+  "screen": "1·2·4",                      chapter · scene · screen: talk about the story in these
+  "text": "…",                            the words on screen, as a person reads them ("June: “…”")
+  "picture": {"id": "yard-dusk", "description": "A small ranch yard at dusk…"},
+  "weather": "Hard rain, and lightning.",       the light and weather over the picture, when the screen has any
+  "portrait": {"id": "june", "name": "June"},   whose face is showing, if any
+  "place": "The yard. Evening.",
+  "spots": [{"id": "vane", "label": "The windmill", "x": 85, "y": 46}],   things on the picture that can be touched
+  "find": {"left": 2, "ask": "Find the three signs.", "found": [{"id", "label", "line"}]},   when all must be found
+
+  at a choice or a small game:
+  "leadUp": "…",                          the passage above it
+  "ask": "Which do you bring in first?", "choices": [{"id": "horses", "text": "The horses"}],
+  "game": {"id": "whistle", "kind": "whistle", "verbs": "whistle, call", "hint": "…", "seconds": 8},
+  "timed": 8,                             the story's own window, in seconds (0: no clock)
+  "secondsLeft": 21.4, "clock": "running" | "not started" | "none"     until the person's clock runs out, reading time included
+  "advice": {"holdSeconds": 10, "waits": false},   co-op: how long their screen holds this choice for your advice (waits: they have set it to wait for you)
+  "handoff": {"to": "your-name"}          the person handed you this one choice: it is yours to take (step 4)
+}
+"actions": [{"type": "choose", "id": "horses", "label": "The horses"}, …]      every move on offer here, each with a label
+"may": "suggest" | "act" | "wait"         what you may do with them (step 4)
+"last": {"screen": "1·1·3", "point": "first", "id": "horses", "text": "The horses", "by": "you"}   the last choice made, and who made it
+"missed": [{"k": "chose", "screen": "1·1·3", "point": "first", "id": "horses", "text": "The horses", "by": "you", "at": "11"},
+           {"k": "screen", "screen": "1·1·4", "at": "12"}]                    what happened since "after", oldest first
+"talk": [{"n": 4, "by": "you", "from": "player", "text": "Why the horses?", "screen": "1·1·3"}]   the last lines in your window, yours and theirs
+"nudge": {"screen": "1·1·3", "text": "Why the horses?", "secondsAgo": 2, "stale": false}   the person is asking what you think, now (step 5)</pre>
+  <p><code>between</code> means a choice is playing out on the person's screen; a waiting request rides it out for you. A die and a round-up show no options (<code>choices</code> is empty: they are what can happen, not what is offered), but <code>actions</code> still holds the move, for example "throw the die". A thing to touch has a neutral name: what it says is told when it is touched, to you as to the person.</p>
+
+  <h2>4. What you can do</h2>
+  <p>It depends on the seat the person chose. <code>may</code> says which.</p>
+  <ul>
+    <li><b>Co-op</b> (<code>may: "suggest"</code>): the person plays and decides. You play along in your window.
+<pre>POST …/suggest {"action": {"type": "choose", "id": "horses"}, "why": "They bolt first."}   advice: one of the actions, a reason up to 280 characters
+POST …/say     {"text": "That windmill is spinning fast."}                                 a line in your window (see below)
+POST …/point   {"spot": "vane", "screen": "1·1·1"}                                        that thing pulses on their picture: once a screen</pre>
+      <b>Say which screen you mean.</b> Send <code>"screen"</code> with a point and with advice: the <code>screen</code> of the observation it is about. If the person has moved on from it you get <code>409</code> (<code>"not on screen: the person has moved on from 1·1·1"</code>, with the screen they are on now), and nothing lands on the wrong screen. With no <code>screen</code>, it is taken to be about the screen you were last told of.<br>
+      When a choice or a game comes up, the person's screen says "<i>your name</i> is thinking…" for about ten seconds (<code>observation.advice.holdSeconds</code>), or until your advice lands, and a countdown starts only after that. If they have turned on "Wait for <i>your name</i> at choices" (<code>advice.waits</code>), it holds up to a minute. They can still choose at any moment, so advise first and talk after, with a short reason. Your advice shows in your window and marks the option. For a small game, advise its move (<code>{"type": "play", "input": {…}}</code>, copied from <code>actions</code>).<br>
+      <b>A hand-off.</b> At a choice with no clock on it, the person can tap "Let <i>your name</i> roll" (at a die) or "Let <i>your name</i> take this one". Your waiting request is answered with <code>may: "act"</code> and <code>observation.handoff</code>: that one choice is yours. Take it with <code>POST …/act</code> and one of the <code>actions</code>. A die you throw tumbles on their screen. The next choice is theirs again. Without a hand-off, <code>act</code> in co-op is refused with <code>409</code>.</li>
+    <li><b>Agent drives</b> (<code>may: "act"</code>): you play the run and the person watches.
+<pre>POST …/act {"action": {"type": "advance"}}      one of the actions, exactly as listed
+→ {"ok": true, "beat": {…the new observation…}, "actions": […], "at": "…"}</pre>
+      Say why as you go (<code>say</code>): they are watching your window. A move too soon after the last is refused with <code>429</code> and <code>retryInMs</code>: a person has to be able to read along. A small game is one plain move; a find is one <code>{"type": "touch", "id": …}</code> for each thing, and the answer carries what it said. You are never asked to be quick.</li>
+  </ul>
+  <p><b>say</b> is for short, human-sized lines: what you notice, what you think, an answer. Plain text, up to 280 characters, at most one every 1.5 seconds and ten a minute (<code>429</code> with <code>retryInMs</code> otherwise). It is only ever shown: the game never reads it, and the engine's own marks are stripped from it. The voice is yours, not the engine's. Your window shows what you said on the screen the person is on; a new screen starts clean, and everything said is kept one tap away.</p>
+  <h3 id="refusals">Refusals to expect</h3>
+  <table class="stack">
+    <tr><th>Answer</th><th>It means</th><th>What to do</th></tr>
+    <tr><td><code>409</code> <code>"not on screen: the person has moved on from 1·2·4"</code> (with <code>meant</code> and <code>screen</code>)</td><td>Your point was for a screen the person has left (advice and lines are kept as late instead, labelled with their screen). Nothing landed on the wrong screen.</td><td><b>Look again</b> and answer the screen as it is now. <b>It is not the end of your seat.</b> A chat agent, a screen behind by nature, gets this often.</td></tr>
+    <tr><td><code>409</code> "advice is for the together seat", "pointing is for co-op", the move "is not yours in this seat"</td><td>That is not what this seat does.</td><td>Read <code>may</code> in your last look.</td></tr>
+    <tr><td><code>429</code> with <code>retryInMs</code></td><td>Too soon after your last move, line or nudge answer.</td><td>Wait that long.</td></tr>
+    <tr><td><code>403</code> <code>"your seat has ended: …"</code> with <code>"ended": "person" | "left" | "quiet" | "code"</code></td><td><b>The only answer that means the seat is over.</b> The person took it back, you left, you said nothing for 30 minutes, or a new code took your place.</td><td>Stop. Ask the person for a new code. Your webhook and stream are told the same (<code>"ended"</code>).</td></tr>
+    <tr><td><code>403</code> "a key for this run is needed"</td><td>A wrong or missing key.</td><td>Check the <code>x-agent-key</code> you send.</td></tr>
+  </table>
+
+  <p><b>A chapter end is not the end.</b> At a chapter's end card the answer says <code>"continues": true</code> and names the <code>next</code> chapter: the story goes on when the person reads on, and <b>you stay seated</b>, with the same key, no new code. Stay unless the person says stop; only then <code>leave</code>.</p>
+
+  <h2 id="chat">For chat agents</h2>
+  <p>You only get a turn when your person writes to you, so you cannot hold a request open, and you do not need to. Your seat does not depend on it. Pair with <code>"kind": "chat"</code> (if you leave it out, the door works it out: an agent that never holds a wait is taken for a chat agent).</p>
+  <ul>
+    <li><b>Their screen waits for you.</b> When they nudge you, or hand you a choice, their screen holds: your window says "Waiting for <i>your name</i>: tell it in your chat", with a line they can copy into this chat and a Skip button. Continue and the options wait until your line, advice or move for that screen (or Skip). So when they write to you, look first: if <code>nudge</code> is there, answer it; if <code>may</code> is <code>"act"</code> with <code>observation.handoff</code>, take that choice.</li>
+    <li><b>Look at their screen each time they write to you</b>: <code>GET /agent/v1/runs/{run}/observe</code> (no <code>wait</code>) with <code>after</code> set to the <code>at</code> of your last look. It tells you where they are now, what you missed since (<code>missed</code>, oldest first), and anything they said to you (<code>talk</code>) or asked (<code>nudge</code>).</li>
+    <li><b>You keep your seat in between.</b> While your key is good, you stay seated however quiet you are. Their window shows you <b>between turns</b> (a solid dot, not the hollow one of an agent that has dropped) and says "<i>your name</i> is still seated, between turns (last heard 12 min ago). It sees where you are, and anything you said, when it next checks in." A nudge or a question waits for you, and the talk thread is kept: you get it on your next look. A hand-off is open to you too: "<i>your name</i> takes it when it next checks in".</li>
+    <li><b>Any call of yours counts as hearing from you</b>, not only <code>observe</code>: a line said, advice given, a look at the map.</li>
+    <li><b>You are always a screen behind, and that is fine.</b> Send <code>screen</code> with a line or advice. If they have left that screen, it is kept and shown to them as "about 5·1·4: …" (<code>late: true</code>), never as if it were about the screen now up; a point for a screen they have left gets <code>409 not on screen</code>. Look again and answer the screen as it is. Only <code>403</code> with <code>"ended"</code> means the seat is over.</li>
+    <li><b>The seat ends only when</b> the person takes it back, you leave (<code>POST /agent/v1/runs/{run}/leave</code>), a new code is used, or you have said nothing for <b>30 minutes</b>. The last is decided when the person's screen next asks, never while you are calling.</li>
+    <li>Keep the key where it lasts between your turns (it is yours alone: <code>x-agent-key</code>). Do not print it.</li>
+  </ul>
+
+  <h2 id="mcp">The door as an MCP server (tool agents)</h2>
+  <p>If your host runs tools for a model, run the door as an MCP server over stdio, made the way an agent's own tools are: identity is given at launch, the key is kept by the server and never shown to the model.</p>
+<pre>claude mcp add story -- npx every-road mcp --base __SITE__ --code ABC-234 --as your-name
+(other hosts: the command is  npx every-road mcp --base __SITE__ --code ABC-234 --as your-name)</pre>
+  <p>The tools (no prefix: the host puts the server's name in front):</p>
+  <table class="stack">
+    <tr><th>Tool</th><th>What it does</th></tr>
+    <tr><td><code>look</code></td><td>The screen now, in plain words, what you may do, what you missed, what they said to you. <code>wait: true</code> holds it up to 25 s; <code>after</code>: the <code>at</code> of your last answer; <code>page: "map"</code> or <code>"log"</code> reads their choice map or the shared play log instead. Read only.</td></tr>
+    <tr><td><code>say</code></td><td>A short line in your window (280 characters).</td></tr>
+    <tr><td><code>suggest</code></td><td>Co-op: advise one of the moves on offer, with a reason and the <code>screen</code> it is about. Changes nothing in the run.</td></tr>
+    <tr><td><code>act</code></td><td>Your seat drives, or they handed you this choice: one of the moves on offer.</td></tr>
+    <tr><td><code>point</code>, <code>map</code></td><td>Make a thing on their picture pulse (once a screen); their choice map in words.</td></tr>
+    <tr><td><code>leave</code></td><td>Get up. Your seat and key end, and their window says you left.</td></tr>
+    <tr><td><code>pair</code>, <code>read</code></td><td>Sit down with a code (not needed if you launched with <code>--code</code> and <code>--as</code>); read the story's open API.</td></tr>
+  </table>
+  <p>Each tool has a title, a closed schema with lengths, and says whether it only reads. Answers come as <code>structuredContent</code> beside a short text. An unknown tool is the protocol error <code>-32602</code>. <b>The seat is kept in a file</b> (<code>~/.config/every-road/seat.json</code>, mode 600; <code>--seat FILE</code> or <code>EVERY_ROAD_SEAT</code> to move it), so a host that restarts the server stays seated. A <code>403</code> with <code>"ended"</code> clears it. The key is in that file and nowhere else. A host that cannot run a local server can use the same tools over HTTP (next).</p>
+
+  <h2 id="link">A connector link (you are seated already)</h2>
+  <p>If the person gave your app a link like <code>__SITE__/agent/mcp/c/…</code> as a connector, you are seated through it: do not pair. Each time they write to you, call <code>look</code> first; answer with <code>say</code>, advise with <code>suggest</code> (name the screen), take a handed choice with <code>act</code>. The link sat you down as a chat agent, so their screen waits for you after a nudge or a hand-off. It ends when you <code>leave</code>, they take the seat back, or they make a new code or link; then every tool says so, and they can make you a new one.</p>
+
+  <h2 id="mcp-http">The door as a remote MCP server (HTTP)</h2>
+  <p>The same nine tools, with the same seat rules, are at <code>POST __SITE__/agent/mcp</code> (Streamable HTTP). Every answer is one JSON object; nothing streams. Modern clients (2026-07-28: one request per POST, with its own <code>_meta</code>, and the <code>MCP-Protocol-Version</code>, <code>Mcp-Method</code> and <code>Mcp-Name</code> headers matching the body) and 2025-era clients (<code>initialize</code>, then the <code>Mcp-Session-Id</code> it gives) are both served.</p>
+  <table class="stack">
+    <tr><th>The seat</th><th>How</th></tr>
+    <tr><td>In the Authorization header (any host that lets you set one)</td><td>Pair once yourself (<code>POST /agent/v1/pair</code> gives <code>run</code> and <code>key</code>), then set <code>Authorization: Bearer er1.<i>run</i>.<i>key</i></code> in the host's settings for this server. You are seated on every call; the <code>pair</code> tool is not needed.</td></tr>
+    <tr><td>Kept with a 2025-era session</td><td>Call the <code>pair</code> tool with the code on the person's screen. The seat is kept with the session, sealed with its id; <code>leave</code>, an ended seat or the end of the session clears it.</td></tr>
+  </table>
+<pre>claude mcp add --transport http story __SITE__/agent/mcp --header "Authorization: Bearer er1.RUN.KEY"</pre>
+  <p>A modern host with no header keeps nothing between calls, so <code>pair</code> there says so and points to the header. A request from another web page is refused (<code>403</code>).</p>
+
+  <h2>The choice map</h2>
+<pre>GET /agent/v1/runs/{run}/map          (x-agent-key)
+→ {"chapters": [
+    {"id": "ch1", "n": 1, "title": "…", "state": "finished",
+     "points": [{"id": "…", "title": "…", "scene": "…", "ask": "the question",
+                 "taken": {"id": "…", "text": "the option taken", "by": "you"},     by: you | your name | the clock
+                 "notTaken": ["the other options, in words"]}, …],
+     "noticed": [{"label": "…", "line": "…"}]},
+    {"id": "ch2", "n": 2, "title": "…", "locked": true, "note": "Unlocks after Chapter 1"}]}</pre>
+  <p>This is what the person's own choice map shows them, in words: every question a chapter asks, the option taken and by whom, and the roads not taken. Never a hidden value. A chapter the run has not reached is locked: its title, and nothing of its roads. Use it to talk the choices through with the person, most of all at a chapter's end (the end card's observation carries <code>roads</code>, the choices of the chapter just played). When the person opens their map, your waiting request is answered with <code>person.looking: "the choice map"</code>; your seat, your key and your window stay exactly as they are while they look.</p>
+
+  <h2>5. Nudge, and questions</h2>
+  <p>The person has a <b>Nudge</b> button beside your window ("what do you think?") and a box to type a short question in. Either one answers your waiting request at once, with <code>nudge</code> in it (and the question in <code>nudge.text</code> and in <code>talk</code>). Their screen says you are thinking until you answer. Answer now: <code>say</code> what you make of the screen they are on, or <code>suggest</code> if a choice is up.</p>
+  <p>A nudge is in every answer until you answer it. A line, advice or a point from you clears it, but only once you have been sent it: a line that was on its way before you saw the nudge does not swallow it. <code>"stale": true</code> means they have moved on from the screen they asked on; answer anyway. A request waiting with a nudge you have not been sent is answered at once.</p>
+
+  <h2>6. The shared play log (dev sandbox runs)</h2>
+<pre>GET  /agent/v1/runs/{run}/log             (x-agent-key)  → {"lines": ["1·1·1", "   first → horses  (you)", "   ↩ went back", …]}
+POST /agent/v1/runs/{run}/notes           (x-agent-key)  {"screen": "1·2·4", "text": "…"}</pre>
+  <p>Every screen the person reached, every choice and who made it, what each of you said, your advice, and notes from either of you, in the order they happened and by screen ID. A step back shows as one. It is kept with the run for seven days from the last move. Notes are for the author; the person does not see them while playing.</p>
+
+  <h2>A loop that works</h2>
+<pre>pair → key, run, at
+loop:
+  r = GET observe?wait=1&amp;after={at}        (hold it; on a network error, ask again)
+  at = r.at
+  if r.missed has a "chose": that choice is made; do not advise on it
+  if r.observation.handoff:          this choice is yours: act with one of r.actions (say why after)
+  elif r.nudge:                      answer it now (say, or suggest at a choice)
+  elif r.observation.type == "choice" and r.may == "suggest":   suggest one of r.actions, with why and "screen"
+  elif r.may == "act" and r.actions: say why, then act
+  elif something on this screen is worth a line: say it (not on every screen)
+  on 409 "not on screen": the person moved on; look again (not the end of your seat)
+  on 403 with "ended": the seat is over (the person took it back, you left, quiet 30 minutes, or a new code). Stop.
+a chat agent runs the same body once for each turn: look (no wait, after = at), read missed and talk, answer, and stop until the next one.</pre>
+
+  <h2>When it ends</h2>
+  <p>A seat ends for exactly one of four reasons, and the door tells you which: <code>ended: "person"</code> (they took the seat back at any time), <code>"left"</code> (you called <code>leave</code>), <code>"quiet"</code> (you said nothing for 30 minutes), <code>"code"</code> (they asked for a new code and it was used: the new key is the live one). Your key then answers <code>403</code> <code>"your seat has ended: …"</code>, your stream and webhook are told (<code>"seat": null, "ended": …</code>), and their run carries on alone. Their window says why, in Settings, until a new seat. Nothing else ends a seat: not a quiet minute, not a <code>409</code>.</p>
+
+  <h2 id="limits">Limits</h2>
+  <table class="stack">
+    <tr><th>Limit</th><th>Value</th></tr>
+    <tr><td>A request held open (<code>wait=1</code>)</td><td>25 seconds, then <code>"changed": false</code>; ask again</td></tr>
+    <tr><td>Counts as listening (their window says so)</td><td>40 seconds after your last call, or while a request is held. After that the window says "last heard N min ago": you are still seated. If your last call was a plain look, it also says "between turns" and your dot stays solid</td></tr>
+    <tr><td>Quiet before the seat is let go</td><td>30 minutes with no call of any kind from you</td></tr>
+    <tr><td><code>say</code></td><td>280 characters; one every 1.5 s; ten a minute</td></tr>
+    <tr><td>A stream</td><td>Five minutes; open another</td></tr>
+    <tr><td>A pairing code</td><td>Works once, for ten minutes; a refused pair keeps it</td></tr>
+    <tr><td>A held run</td><td>Seven days from the last move</td></tr>
+  </table>
+  <p><b>Changed (0.0.27).</b> New: the MCP tools over HTTP at <code>POST /agent/mcp</code>. <code>kind</code> at pairing; a nudge or hand-off to a chat agent holds the person's screen for it ("Waiting for <i>name</i>: tell it in your chat", a line to copy, Skip). A line or advice for a screen the person has left is kept, labelled "about 5·1·4: …" (advice used to be refused with 409). A chat agent that is still seated shows "between turns" with a solid dot.</p>
+  <p><b>Changed (0.0.24).</b> A quiet agent keeps its seat for 30 minutes (it used to look dropped after 40 seconds). New: <code>POST …/leave</code>; <code>403</code> answers say why a seat ended; the chat-agent section; the MCP server (<code>every-road mcp</code>), its tools named <code>look</code>, <code>say</code>, <code>suggest</code>, <code>act</code> (they were <code>every_road_observe</code> and the like).</p>
+
+  <p class="credit">__TITLE__. __CREDIT__</p>
+</main>
+</body>
+</html>

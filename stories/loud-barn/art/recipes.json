@@ -1,0 +1,219 @@
+{
+ "style": "Children's picture-book illustration in soft gouache and coloured pencil on warm cream paper, rounded friendly shapes, gentle muted colours, soft even light, visible paper grain, simple clear shapes, cosy and calm.",
+ "styleName": "soft gouache picture book",
+ "never": [
+  "text",
+  "letters",
+  "signature",
+  "watermark",
+  "border",
+  "frame"
+ ],
+ "local": {
+  "minFreeGB": 26
+ },
+ "items": [
+  {
+   "key": "bg-barn-pond",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 102,
+   "subject": "a red wooden barn with big doors beside a little pond with reeds, a soft green meadow, at night under a deep blue starry sky with a big round glowing moon, the barn's little windows glowing warm yellow, soft blue moonlight on the ground, seen from a little way off, the barn small in the upper middle of the picture, a wide empty flat open foreground filling the whole lower half of the picture, nobody there, no animals, no birds, no ducks, no people",
+   "pos": "50% 72%",
+   "alt": "A red barn beside a little pond with reeds, on a meadow at night under a big moon.",
+   "fix": [
+    {
+     "paint": {
+      "box": [
+       556,
+       494,
+       82,
+       44
+      ],
+      "from": [
+       474,
+       494
+      ]
+     }
+    },
+    {
+     "paint": {
+      "box": [
+       752,
+       582,
+       46,
+       40
+      ],
+      "from": [
+       704,
+       582
+      ]
+     }
+    }
+   ],
+   "ground": 60
+  },
+  {
+   "key": "bg-barn-snow",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 112,
+   "subject": "a little blue wooden barn with big barn doors and thick snow on its roof, on a gentle snowy hill with a few pine trees, soft snow everywhere, at night under a deep blue starry sky with a big round glowing moon, the barn's little windows glowing warm yellow, soft blue moonlight on the ground, seen from a little way off, the barn small in the upper middle of the picture, a wide empty flat open foreground filling the whole lower half of the picture, nobody there, no animals, no birds, no ducks, no people",
+   "pos": "50% 72%",
+   "alt": "A little blue barn with snow on its roof, on a snowy hill with pine trees, at night under a big moon.",
+   "ground": 58
+  },
+  {
+   "key": "bg-barn-sea",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 122,
+   "subject": "a little white wooden barn with a yellow barn door on grassy sand dunes by a calm sea, a tiny striped lighthouse far away with its light on, at night under a deep blue starry sky with a big round glowing moon, the barn's little windows glowing warm yellow, soft blue moonlight on the ground, seen from a little way off, the barn small in the upper middle of the picture, a wide empty flat open foreground filling the whole lower half of the picture, nobody there, no animals, no birds, no ducks, no people",
+   "pos": "50% 72%",
+   "alt": "A little white barn with a yellow door on the dunes by the sea, a striped lighthouse far off, at night under a big moon.",
+   "ground": 62
+  },
+  {
+   "key": "bg-barn-woods",
+   "kind": "bg",
+   "size": [
+    1280,
+    800
+   ],
+   "roll": 132,
+   "subject": "a little green wooden barn in a clearing in a friendly forest of big round trees, red-capped mushrooms at the edges, soft moss, at night under a deep blue starry sky with a big round glowing moon, the barn's little windows glowing warm yellow, soft blue moonlight on the ground, seen from a little way off, the barn small in the upper middle of the picture, a wide empty flat open foreground filling the whole lower half of the picture, nobody there, no animals, no birds, no ducks, no people",
+   "pos": "50% 72%",
+   "alt": "A little green barn in a clearing in a forest of big round trees, at night under a big moon.",
+   "fix": [
+    {
+     "paint": {
+      "box": [
+       796,
+       564,
+       60,
+       74
+      ],
+      "from": [
+       734,
+       564
+      ]
+     }
+    },
+    {
+     "crop": [
+      90,
+      0,
+      1040,
+      800
+     ]
+    }
+   ],
+   "ground": 72
+  },
+  {
+   "key": "sticker-cow",
+   "kind": "sticker",
+   "size": [
+    768,
+    768
+   ],
+   "roll": 201,
+   "name": "Daisy",
+   "subject": "one round cheerful cartoon cow, white with big black patches, pink nose, a little brass bell on a collar, standing, the whole body in view from head to feet, seen from the side facing right, alone in the middle of the picture, on a plain flat pale grey background, nothing else in the picture, no ground, no shadow, no grass",
+   "alt": "Daisy the cow: white with black patches and a little bell."
+  },
+  {
+   "key": "sticker-pig",
+   "kind": "sticker",
+   "size": [
+    768,
+    768
+   ],
+   "roll": 211,
+   "name": "Pickles",
+   "subject": "one round chubby cartoon pink pig with a curly tail and floppy ears, standing, the whole body in view from head to feet, seen from the side facing right, alone in the middle of the picture, on a plain flat pale grey background, nothing else in the picture, no ground, no shadow, no grass",
+   "alt": "Pickles the pig: round and pink with a curly tail."
+  },
+  {
+   "key": "sticker-sheep",
+   "kind": "sticker",
+   "size": [
+    768,
+    768
+   ],
+   "roll": 221,
+   "name": "Fluff",
+   "subject": "one round fluffy cartoon sheep, a big white woolly body, a dark grey face and four little dark legs, standing, the whole body in view from head to feet, seen from the side facing right, alone in the middle of the picture, on a plain flat pale grey background, nothing else in the picture, no ground, no shadow, no grass",
+   "alt": "Fluff the sheep: a big round ball of white wool."
+  },
+  {
+   "key": "sticker-goat",
+   "kind": "sticker",
+   "size": [
+    768,
+    768
+   ],
+   "roll": 231,
+   "name": "Gus",
+   "subject": "one small cheeky cartoon goat, brown and white, little curved horns and a tiny beard, standing, the whole body in view from head to feet, seen from the side facing right, alone in the middle of the picture, on a plain flat pale grey background, nothing else in the picture, no ground, no shadow, no grass",
+   "alt": "Gus the goat: brown and white, with little horns and a beard."
+  },
+  {
+   "key": "sticker-duck",
+   "kind": "sticker",
+   "size": [
+    768,
+    768
+   ],
+   "roll": 241,
+   "name": "Dot",
+   "subject": "one small round cartoon white duck with an orange beak and orange feet, standing, the whole body in view from head to feet, seen from the side facing right, alone in the middle of the picture, on a plain flat pale grey background, nothing else in the picture, no ground, no shadow, no grass",
+   "alt": "Dot the duck: small and white, with an orange beak."
+  },
+  {
+   "key": "sticker-hen",
+   "kind": "sticker",
+   "size": [
+    768,
+    768
+   ],
+   "roll": 251,
+   "name": "Penny",
+   "subject": "one plump round cartoon brown hen with a red comb, standing, the whole body in view from head to feet, seen from the side facing right, alone in the middle of the picture, on a plain flat pale grey background, nothing else in the picture, no ground, no shadow, no grass",
+   "alt": "Penny the hen: plump and brown, with a red comb."
+  },
+  {
+   "key": "sticker-dog",
+   "kind": "sticker",
+   "size": [
+    768,
+    768
+   ],
+   "roll": 261,
+   "name": "Biscuit",
+   "subject": "one scruffy friendly cartoon farm dog, golden fur, floppy ears, wagging tail, standing, the whole body in view from head to feet, seen from the side facing right, alone in the middle of the picture, on a plain flat pale grey background, nothing else in the picture, no ground, no shadow, no grass",
+   "alt": "Biscuit the dog: scruffy and golden, with floppy ears."
+  },
+  {
+   "key": "sticker-donkey",
+   "kind": "sticker",
+   "size": [
+    768,
+    768
+   ],
+   "roll": 271,
+   "name": "Doug",
+   "subject": "one friendly cartoon grey donkey with very big ears and a soft white nose, standing, the whole body in view from head to feet, seen from the side facing right, alone in the middle of the picture, on a plain flat pale grey background, nothing else in the picture, no ground, no shadow, no grass",
+   "alt": "Doug the donkey: grey, with very big ears."
+  }
+ ]
+}

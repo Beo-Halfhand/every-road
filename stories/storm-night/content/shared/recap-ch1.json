@@ -1,0 +1,65 @@
+{
+ "chapter": "ch1",
+ "sections": [
+  {
+   "label": "The first field",
+   "lines": [
+    {
+     "when": {
+      "flag": "first",
+      "is": "horses"
+     },
+     "text": "You brought the horses in first, and left the calves out."
+    },
+    {
+     "text": "You brought the calves in first, and left the horses out."
+    }
+   ]
+  },
+  {
+   "label": "The mare",
+   "lines": [
+    {
+     "when": {
+      "flag": "mare",
+      "is": "safe"
+     },
+     "text": "You freed Pip from the wire and put her in her stall."
+    },
+    {
+     "text": "Pip pulled free and ran off into the dark."
+    }
+   ]
+  },
+  {
+   "label": "The gate",
+   "lines": [
+    {
+     "when": {
+      "flag": "gate",
+      "is": "held"
+     },
+     "text": "You held the gate when the chain broke."
+    },
+    {
+     "text": "The gate tore out of your hands."
+    }
+   ]
+  },
+  {
+   "label": "Bo",
+   "lines": [
+    {
+     "when": {
+      "flag": "bo",
+      "is": "barn"
+     },
+     "text": "You kept Bo in the barn with you."
+    },
+    {
+     "text": "You sent Bo out into the rain, to the ones you left out."
+    }
+   ]
+  }
+ ]
+}

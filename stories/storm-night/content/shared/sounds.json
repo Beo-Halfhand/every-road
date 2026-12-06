@@ -1,0 +1,183 @@
+{
+ "what": "Recorded beds and the sound kinds that play them. evening is the yard before the storm (wind and far thunder); breeze is the same wind with no thunder, for the morning after; storm swaps in mid-scene at 1·2·1 (bed:storm); the two moods are June's told story (memory) and the round-up (warm). cues are short recordings played once; stirs are the things heard now and then under a kind (the animals out in the field, the dog, a drip off the roof): rare and quiet.",
+ "beds": {
+  "wind": {
+   "file": "evening-wind",
+   "gain": 0.5
+  },
+  "thunder": {
+   "file": "thunder-far",
+   "gain": 0.7
+  },
+  "storm": {
+   "file": "storm-rain",
+   "gain": 0.75
+  },
+  "barn": {
+   "file": "barn-rain",
+   "gain": 0.6
+  },
+  "birds": {
+   "file": "morning-birds",
+   "gain": 0.35
+  },
+  "creek": {
+   "file": "creek-river",
+   "gain": 0.55
+  }
+ },
+ "kinds": {
+  "evening": [
+   "wind",
+   "thunder"
+  ],
+  "breeze": [
+   "wind"
+  ],
+  "storm": [
+   "storm",
+   "wind"
+  ],
+  "barn": [
+   "barn"
+  ],
+  "morning": [
+   "birds"
+  ],
+  "creek": [
+   "creek"
+  ]
+ },
+ "moodFade": 3,
+ "moods": {
+  "memory": {
+   "levels": {
+    "barn": 0.3,
+    "storm": 0.55
+   }
+  },
+  "warm": {
+   "levels": {
+    "creek": 0.4,
+    "birds": 0.9
+   }
+  }
+ },
+ "cues": {
+  "nicker": {
+   "file": "horse-nicker",
+   "gain": 0.8
+  },
+  "snort": {
+   "file": "horse-snort",
+   "gain": 0.7
+  },
+  "low": {
+   "file": "calf-low",
+   "gain": 0.8
+  },
+  "bark": {
+   "file": "dog-bark",
+   "gain": 0.8
+  },
+  "rooster": {
+   "file": "rooster-far",
+   "gain": 0.9
+  }
+ },
+ "stirs": {
+  "evening": [
+   {
+    "cue": "nicker",
+    "every": [
+     26,
+     52
+    ],
+    "gain": 0.4,
+    "first": 9
+   },
+   {
+    "cue": "low",
+    "every": [
+     34,
+     70
+    ],
+    "gain": 0.35,
+    "first": 21
+   }
+  ],
+  "storm": [
+   {
+    "cue": "bark",
+    "every": [
+     24,
+     48
+    ],
+    "gain": 0.3,
+    "first": 14
+   }
+  ],
+  "barn": [
+   {
+    "cue": "drip",
+    "every": [
+     6,
+     13
+    ],
+    "gain": 0.5,
+    "first": 4
+   },
+   {
+    "cue": "snort",
+    "every": [
+     28,
+     60
+    ],
+    "gain": 0.4,
+    "first": 12
+   }
+  ],
+  "morning": [
+   {
+    "cue": "rooster",
+    "every": [
+     70,
+     130
+    ],
+    "gain": 0.5,
+    "first": 3
+   },
+   {
+    "cue": "drip",
+    "every": [
+     9,
+     18
+    ],
+    "gain": 0.35,
+    "first": 6
+   }
+  ],
+  "creek": [
+   {
+    "cue": "snort",
+    "every": [
+     40,
+     80
+    ],
+    "gain": 0.3,
+    "first": 18
+   }
+  ],
+  "breeze": [
+   {
+    "cue": "low",
+    "every": [
+     40,
+     80
+    ],
+    "gain": 0.25,
+    "first": 15
+   }
+  ]
+ }
+}

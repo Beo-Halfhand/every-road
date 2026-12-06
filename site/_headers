@@ -1,0 +1,8 @@
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+/art/*
+  Cache-Control: public, max-age=3600
+/social-card.jpg
+  Cache-Control: public, max-age=3600
+  ! X-Robots-Tag

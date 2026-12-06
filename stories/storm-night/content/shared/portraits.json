@@ -1,0 +1,14 @@
+{
+ "what": "Who wears which picture. The first rule whose condition holds wins. June is a voice on the radio: her face shows only beside her words.",
+ "people": {
+  "bo": [
+   { "when": { "flag": "bo", "is": "out" }, "art": "portrait.bo-mud", "look": "after a night out with the herd" },
+   { "art": "portrait.bo" }
+  ],
+  "june": [ { "art": "portrait.june" } ],
+  "june_am": [
+   { "when": { "flag": "mare", "is": "loose" }, "art": "portrait.june-tired", "look": "after a night out in the rain for your mare" },
+   { "art": "portrait.june" }
+  ]
+ }
+}

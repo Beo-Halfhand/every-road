@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+dist-public/
+.wrangler/
+.env*
+.DS_Store
+# Pictures as made: the full-size renders, rejected takes, the contact sheet (every picture beside its words, every
+# chapter) and the social crops stay on this machine. The packed pictures in public/art/ are what the game uses.
+art/render/
+art/rejected/
+art/sheet.*
+art/social/

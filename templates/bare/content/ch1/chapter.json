@@ -1,0 +1,22 @@
+{
+ "id": "ch1",
+ "title": "The Door",
+ "story": "story.ink",
+ "scenes": [
+  { "id": "scene1", "title": "The door" }
+ ],
+ "points": [
+  { "id": "door", "scene": "scene1", "kind": "choice", "title": "The knock", "road": "open" }
+ ],
+ "beats": [
+  { "id": "candle", "anchor": "the candle goes out", "note": "on every road, the candle goes out" }
+ ],
+ "reads": [],
+ "recap": "content/shared/recap-ch1.json",
+ "end": {
+  "kicker": "End of Chapter 1",
+  "title": "The candle is out.",
+  "next": "",
+  "hint": "Choose differently, and see what changes."
+ }
+}
